@@ -57,7 +57,7 @@ jobs:
             exit 0
           fi
           git commit -m "data: update $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
-          git pull --rebase --autostash origin main
+          git pull --rebase --autostash -X theirs origin main   # on a data clash, keep this run's fresher data
           git push origin HEAD:main
 
       - name: Build site folder
