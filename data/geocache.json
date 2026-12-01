@@ -1,0 +1,65 @@
+{
+ "entries": {
+  "abridge||gb": {
+   "lat": 51.651,
+   "lon": 0.1187,
+   "src": "nominatim",
+   "ts": "2026-12-01T19:30:12Z"
+  },
+  "airport||": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-01T19:30:12Z"
+  },
+  "center of crater|nasa photo|": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-01T19:30:12Z"
+  },
+  "earths sun||": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-01T19:30:12Z"
+  },
+  "erie|pennsylvania|us": {
+   "lat": 42.1292,
+   "lon": -80.0851,
+   "src": "geonames",
+   "ts": "2026-12-01T19:30:12Z"
+  },
+  "hot springs|arkansas|us": {
+   "lat": 34.5037,
+   "lon": -93.0552,
+   "src": "geonames",
+   "ts": "2026-12-01T19:30:12Z"
+  },
+  "nasa||": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-01T19:30:12Z"
+  },
+  "rahway|new jersey|us": {
+   "lat": 40.6082,
+   "lon": -74.2776,
+   "src": "geonames",
+   "ts": "2026-12-01T19:30:12Z"
+  },
+  "rotterdam||nl": {
+   "lat": 51.9225,
+   "lon": 4.4792,
+   "src": "geonames",
+   "ts": "2026-12-01T19:30:12Z"
+  },
+  "twin falls|idaho|us": {
+   "lat": 42.563,
+   "lon": -114.4609,
+   "src": "geonames",
+   "ts": "2026-12-01T19:30:12Z"
+  }
+ },
+ "schema": 1
+}

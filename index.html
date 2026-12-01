@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' https://unpkg.com; img-src 'self' data: https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://unpkg.com; connect-src 'self' https://api.coingecko.com https://api.kraken.com https://api.open-meteo.com">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="dark light">
+<title>AI OS Dashboard</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <h1>AI OS Dashboard</h1>
+    <p class="clock"><time id="clock">&nbsp;</time> <span class="muted">(Dublin)</span></p>
+    <div class="header-status">
+      <p id="data-updated" class="muted">Loading data&hellip;</p>
+      <p id="updater-warn" class="warn" hidden></p>
+    </div>
+    <button type="button" id="theme-toggle" class="btn btn-quiet">Theme: Auto</button>
+  </div>
+</header>
+
+<main id="main" class="wrap grid" tabindex="-1">
+
+  <section id="markets" class="card c-markets" aria-labelledby="markets-h">
+    <div class="card-head"><h2 id="markets-h">Markets</h2><span class="badge-slot" role="status"></span></div>
+    <div class="card-body ticker" id="markets-body"><p class="muted">Loading&hellip;</p></div>
+  </section>
+
+  <section id="weather" class="card c-weather" aria-labelledby="weather-h">
+    <div class="card-head"><h2 id="weather-h">Dublin weather</h2><span class="badge-slot" role="status"></span></div>
+    <div class="card-body" id="weather-body"><p class="muted">Loading&hellip;</p></div>
+  </section>
+
+  <section id="ufo" class="card c-ufo" aria-labelledby="ufo-h">
+    <div class="card-head">
+      <h2 id="ufo-h">UFO sightings</h2><span class="badge-slot" role="status"></span>
+      <div class="ufo-controls">
+        <div class="chips" role="group" aria-label="Show sightings from">
+          <button type="button" class="chip" data-filter="7" aria-pressed="false">7 days</button>
+          <button type="button" class="chip" data-filter="30" aria-pressed="true">30 days</button>
+          <button type="button" class="chip" data-filter="all" aria-pressed="false">All (180 days)</button>
+        </div>
+        <span id="ufo-count" class="muted small"></span>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="ufo-layout">
+        <div id="ufo-map" class="ufo-map" role="region" aria-label="Map of UFO sighting reports"></div>
+        <div class="ufo-side">
+          <ul id="ufo-list" class="ufo-list list"></ul>
+          <button type="button" class="btn show-more" data-target="ufo-list" hidden>Show more</button>
+        </div>
+      </div>
+      <p class="caption">Pins come from UFO Sightings Daily, a blog that reposts videos and claims. It is not a verified sighting database. Locations are auto-geocoded from post titles and may be wrong.</p>
+      <div class="official">
+        <span class="small muted">Official databases:</span>
+        <a class="btn btn-outline" href="https://mufon.com/ufo-news/" target="_blank" rel="noopener noreferrer">MUFON<span class="sr-only"> (opens in new tab)</span></a>
+        <a class="btn btn-outline" href="https://ufostalker.com/" target="_blank" rel="noopener noreferrer">MUFON UFO Stalker<span class="sr-only"> (opens in new tab)</span></a>
+        <a class="btn btn-outline" href="https://nuforc.org/subndx/?id=e" target="_blank" rel="noopener noreferrer">NUFORC recent reports<span class="sr-only"> (opens in new tab)</span></a>
+        <a class="btn btn-outline btn-small" href="https://app.enigmalabs.io/map" target="_blank" rel="noopener noreferrer">Enigma Labs map<span class="sr-only"> (opens in new tab)</span></a>
+      </div>
+      <p class="small muted">Report a sighting:
+        <a href="https://nuforc.org/report/" target="_blank" rel="noopener noreferrer">NUFORC<span class="sr-only"> (opens in new tab)</span></a> &middot;
+        <a href="https://mufon.com/cms-ifo-info/" target="_blank" rel="noopener noreferrer">MUFON<span class="sr-only"> (opens in new tab)</span></a></p>
+    </div>
+  </section>
+
+  <section id="arsenal" class="card c-arsenal" aria-labelledby="arsenal-h">
+    <div class="card-head"><h2 id="arsenal-h">Arsenal</h2><span class="badge-slot" role="status"></span></div>
+    <div class="card-body" id="arsenal-body"><p class="muted">Loading&hellip;</p></div>
+  </section>
+
+  <section id="betis" class="card c-betis" aria-labelledby="betis-h">
+    <div class="card-head"><h2 id="betis-h">Real Betis</h2><span class="badge-slot" role="status"></span></div>
+    <div class="card-body" id="betis-body"><p class="muted">Loading&hellip;</p></div>
+  </section>
+
+  <section id="ai_news" class="card c-ai" aria-labelledby="ai-h">
+    <div class="card-head"><h2 id="ai-h">AI news</h2><span class="badge-slot" role="status"></span></div>
+    <div class="card-body" id="ai_news-body"><p class="muted">Loading&hellip;</p></div>
+  </section>
+
+  <section id="todo" class="card c-todo" aria-labelledby="todo-h">
+    <div class="card-head"><h2 id="todo-h">To-do</h2></div>
+    <div class="card-body">
+      <form id="todo-form" class="todo-form" autocomplete="off">
+        <label for="todo-input" class="sr-only">New task</label>
+        <input id="todo-input" type="text" maxlength="200" required placeholder="Add a task&hellip;">
+        <button type="submit" class="btn btn-primary">Add</button>
+      </form>
+      <p id="todo-storage" class="small warn" hidden>Not saved: browser storage unavailable.</p>
+      <ul id="todo-list" class="todo-list"></ul>
+      <button type="button" id="todo-clear" class="btn-link" hidden></button>
+      <div id="todo-toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap small muted">
+    <p>Bitcoin: <a href="https://www.coingecko.com/">CoinGecko</a> (fallback <a href="https://www.kraken.com/">Kraken</a>)
+    &middot; Oil: <a href="https://finance.yahoo.com/">Yahoo Finance</a> (unofficial, futures) / <a href="https://fred.stlouisfed.org/">FRED</a>
+    &middot; Weather: <a href="https://open-meteo.com/">Open-Meteo.com</a>
+    &middot; Map: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>
+    &middot; Geocoding: <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0), <a href="https://nominatim.org/">Nominatim</a>
+    &middot; UFO posts: <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a>
+    &middot; News: <a href="https://www.bbc.co.uk/sport/football/teams/arsenal">BBC Sport</a>, <a href="https://news.google.com/">Google News</a>, <a href="https://techcrunch.com/">TechCrunch</a>, <a href="https://www.theverge.com/">The Verge</a>, <a href="https://arstechnica.com/">Ars Technica</a></p>
+    <p><a href="https://github.com/Markdgee/ai-os-dashboard">Source on GitHub</a> &middot; <span id="run-link"></span></p>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="assets/wmo.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
