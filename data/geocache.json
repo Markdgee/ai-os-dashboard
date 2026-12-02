@@ -12,6 +12,12 @@
    "src": "miss",
    "ts": "2026-12-01T19:30:12Z"
   },
+  "bottineau county|north dakota|us": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-02T16:05:18Z"
+  },
   "center of crater|nasa photo|": {
    "lat": null,
    "lon": null,
@@ -35,6 +41,12 @@
    "lon": -93.0552,
    "src": "geonames",
    "ts": "2026-12-01T19:30:12Z"
+  },
+  "lancaster|pennsylvania|us": {
+   "lat": 40.0379,
+   "lon": -76.3055,
+   "src": "geonames",
+   "ts": "2026-12-02T16:05:18Z"
   },
   "nasa||": {
    "lat": null,
