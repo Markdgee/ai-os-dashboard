@@ -18,6 +18,12 @@
    "src": "miss",
    "ts": "2026-12-02T16:05:18Z"
   },
+  "carlsbad state beach|california|us": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-03T18:08:44Z"
+  },
   "center of crater|nasa photo|": {
    "lat": null,
    "lon": null,
@@ -53,6 +59,12 @@
    "lon": null,
    "src": "miss",
    "ts": "2026-12-01T19:30:12Z"
+  },
+  "rabat|morocco|": {
+   "lat": 34.0132,
+   "lon": -6.8326,
+   "src": "geonames",
+   "ts": "2026-12-03T18:08:44Z"
   },
   "rahway|new jersey|us": {
    "lat": 40.6082,
