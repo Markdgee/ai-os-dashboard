@@ -48,6 +48,12 @@
    "src": "geonames",
    "ts": "2026-12-01T19:30:12Z"
   },
+  "kansas city|missouri|us": {
+   "lat": 39.0997,
+   "lon": -94.5786,
+   "src": "geonames",
+   "ts": "2026-12-04T09:49:31Z"
+  },
   "lancaster|pennsylvania|us": {
    "lat": 40.0379,
    "lon": -76.3055,
@@ -77,6 +83,12 @@
    "lon": 4.4792,
    "src": "geonames",
    "ts": "2026-12-01T19:30:12Z"
+  },
+  "trelew airport||ar": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-04T09:49:31Z"
   },
   "twin falls|idaho|us": {
    "lat": 42.563,

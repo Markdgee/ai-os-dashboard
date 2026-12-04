@@ -1,11 +1,81 @@
 {
- "generated_at": "2026-12-03T18:08:44Z",
+ "generated_at": "2026-12-04T09:49:31Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-04T00:35:52Z",
+   "source": "TechCrunch",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-04T00:14:12Z",
+   "source": "TechCrunch",
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-03T23:15:00Z",
+   "source": "The Verge",
+   "title": "Silicon Valley, is this your king?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-03T22:59:14Z",
+   "source": "The Verge",
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-03T22:22:38Z",
+   "source": "TechCrunch",
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-03T21:38:30Z",
+   "source": "Ars Technica",
+   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-03T20:22:46Z",
+   "source": "The Verge",
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-03T19:59:55Z",
+   "source": "TechCrunch",
+   "title": "The most important indicator in AI hasn’t turned red yet",
+   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-03T19:52:11Z",
+   "source": "TechCrunch",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-03T18:39:06Z",
+   "source": "Ars Technica",
+   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
+  },
   {
    "lang": "en",
    "published": "2026-12-03T18:00:00Z",
    "source": "The Verge",
-   "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
   },
   {
@@ -122,13 +192,6 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-02T19:01:43Z",
-   "source": "The Verge",
-   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-   "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-02T17:02:00Z",
    "source": "TechCrunch",
    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
@@ -147,69 +210,6 @@
    "source": "TechCrunch",
    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-02T16:00:00Z",
-   "source": "The Verge",
-   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-   "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-02T14:35:00Z",
-   "source": "TechCrunch",
-   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-02T14:30:00Z",
-   "source": "The Verge",
-   "title": "OpenAI just dropped the cost of Dots by $80 a month",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-02T14:00:00Z",
-   "source": "TechCrunch",
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-02T13:01:50Z",
-   "source": "TechCrunch",
-   "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-02T13:00:00Z",
-   "source": "TechCrunch",
-   "title": "Motional goes driverless in Las Vegas",
-   "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-02T13:00:00Z",
-   "source": "TechCrunch",
-   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-01T23:45:58Z",
-   "source": "TechCrunch",
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-01T23:25:16Z",
-   "source": "TechCrunch",
-   "title": "You can now use Claude by talking to your Apple Watch",
-   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
   }
  ],
  "schema": 1
