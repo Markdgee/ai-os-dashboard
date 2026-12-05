@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-04T18:59:28Z",
+ "generated_at": "2026-12-05T01:45:22Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-05T01:29:08Z",
+   "source": "TechCrunch",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-05T00:14:47Z",
+   "source": "TechCrunch",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-04T22:07:35Z",
+   "source": "TechCrunch",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-04T21:02:42Z",
+   "source": "TechCrunch",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-04T20:37:49Z",
+   "source": "Ars Technica",
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-04T19:48:39Z",
+   "source": "Ars Technica",
+   "title": "Ars Live: How to make sure AI benefits society",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+  },
   {
    "lang": "en",
    "published": "2026-12-04T18:52:15Z",
@@ -168,48 +210,6 @@
    "source": "TechCrunch",
    "title": "Dew’s new web browser is an Arc alternative with AI agents",
    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-03T14:20:33Z",
-   "source": "TechCrunch",
-   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-   "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-03T02:10:36Z",
-   "source": "TechCrunch",
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-02T20:46:53Z",
-   "source": "TechCrunch",
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-02T19:29:16Z",
-   "source": "TechCrunch",
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-02T19:21:36Z",
-   "source": "Ars Technica",
-   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-02T17:02:00Z",
-   "source": "TechCrunch",
-   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-   "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
   }
  ],
  "schema": 1
