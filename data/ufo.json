@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-04T18:59:28Z",
+ "generated_at": "2026-12-05T10:36:44Z",
  "schema": 1,
  "sightings": [
+  {
+   "first_seen": "2026-12-05T10:36:44Z",
+   "geo_src": null,
+   "id": "5060ed4d2190",
+   "lat": null,
+   "lon": null,
+   "place": null,
+   "published": "2026-12-05T03:22:29Z",
+   "raw_title": "Dr. Phil Asks: Will China Or Russia Disclose Aliens Before America? Dec 4, 2026, UAP Sighting News. VIDEO!!!",
+   "sighting_date": "2026-12-04",
+   "summary": "Date of video: December 4, 2026 Location of video: The Real Story, Envoy TV Source: Dr. Phil Youtube Now this is something on the minds of most UFO researhers...Dr. Phil just asked the question Washington does not want to answer ...what happens if China or Russia tells the world…",
+   "title": "Dr. Phil Asks: Will China Or Russia Disclose Aliens Before America?",
+   "url": "https://www.ufosightingsdaily.com/2026/12/dr-phil-asks-will-china-or-russia.html"
+  },
   {
    "first_seen": "2026-12-02T16:05:18Z",
    "geo_src": null,
@@ -488,6 +502,44 @@
    "summary": "Date of sighting: Nov 5, 2026 Location of sighting: Beryl, Utah, USA Source: https://www.facebook.com/groups/480529323240713/permalink/1763254644968168/ Guys I lived in Utah for a few years and can honestly say that UFOs are all over the place in that state. I would estimate the…",
    "title": "Glowing UFO Lights Up Sky Over Utah, Object Coming Out of It!",
    "url": "https://www.ufosightingsdaily.com/2026/11/glowing-ufo-lights-up-sky-over-utah.html"
+  },
+  {
+   "first_seen": "2026-12-05T10:36:44Z",
+   "geo_src": "geonames",
+   "id": "94a465eda49f",
+   "lat": 33.3703,
+   "lon": -112.5838,
+   "place": {
+    "city": "Buckeye",
+    "country": "US",
+    "region": "Arizona",
+    "text": "Buckeye, Arizona"
+   },
+   "published": "2026-12-05T02:09:27Z",
+   "raw_title": "Orange Orb Chases Aviation Expert Car For 28 Minutes Near Buckeye, Arizona, Nov 3, 2026, UAP Sighting News.",
+   "sighting_date": "2026-11-03",
+   "summary": "Computer generated image of eyewitness account. Date of sighting: November 3, 2026, 4:10 AM Location of sighting: Buckeye, Arizona, USA Source: https://nuforc.org/sighting/?id=202181 Now this is a wild one, guys! An aviation expert was driving the Phoenix bypass route toward San…",
+   "title": "Orange Orb Chases Aviation Expert Car For 28 Minutes Near Buckeye, Arizona",
+   "url": "https://www.ufosightingsdaily.com/2026/12/bright-white-and-orange-orb-chases.html"
+  },
+  {
+   "first_seen": "2026-12-05T10:36:44Z",
+   "geo_src": "geonames",
+   "id": "8a7655f0b78d",
+   "lat": 34.1356,
+   "lon": -116.0542,
+   "place": {
+    "city": "Twentynine Palms",
+    "country": "US",
+    "region": "California",
+    "text": "Twentynine Palms, California"
+   },
+   "published": "2026-12-05T02:01:03Z",
+   "raw_title": "Enormous Rectangle UFO, 1 To 2 Football Fields Long, Passes Over Twentynine Palms, California, Nov 3, 2026, UAP Sighting News.",
+   "sighting_date": "2026-11-03",
+   "summary": "Computer generated photo of UFO event, no photo in report. Date of sighting: November 3, 2026, about 6:30 PM Location of sighting: Twentynine Palms, California, USA Source: https://nuforc.org/sighting/?id=202248 Now this is a huge one guys! A family of four was out in the Mojave…",
+   "title": "Enormous Rectangle UFO, 1 To 2 Football Fields Long, Passes Over Twentynine Palms, California",
+   "url": "https://www.ufosightingsdaily.com/2026/12/enormous-rectangle-ufo-1-to-2-football.html"
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",

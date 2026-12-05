@@ -1,37 +1,37 @@
 {
  "bitcoin": {
-  "as_of": "2026-12-05T01:44:21Z",
+  "as_of": "2026-12-05T10:35:44Z",
   "eur": {
    "change_basis": "24h",
-   "change_pct": -17.4,
-   "price": 40341.0
+   "change_pct": -17.31,
+   "price": 39425.0
   },
   "source": "coingecko",
   "usd": {
    "change_basis": "24h",
-   "change_pct": -17.26,
-   "price": 43691.0
+   "change_pct": -17.06,
+   "price": 42699.0
   }
  },
- "generated_at": "2026-12-05T01:45:22Z",
+ "generated_at": "2026-12-05T10:36:44Z",
  "oil": {
   "brent": {
    "as_of": "2026-12-04T21:59:30Z",
-   "change": -1.5,
-   "change_pct": -1.61,
+   "change": -1.31,
+   "change_pct": -1.41,
    "currency": "USD",
    "kind": "futures",
-   "price": 91.44,
+   "price": 91.63,
    "source": "yahoo",
    "symbol": "BZ=F"
   },
   "wti": {
    "as_of": "2026-12-04T21:59:58Z",
-   "change": -1.29,
-   "change_pct": -1.53,
+   "change": -1.21,
+   "change_pct": -1.43,
    "currency": "USD",
    "kind": "futures",
-   "price": 83.07,
+   "price": 83.15,
    "source": "yahoo",
    "symbol": "CL=F"
   }

@@ -18,6 +18,12 @@
    "src": "miss",
    "ts": "2026-12-02T16:05:18Z"
   },
+  "buckeye|arizona|us": {
+   "lat": 33.3703,
+   "lon": -112.5838,
+   "src": "geonames",
+   "ts": "2026-12-05T10:36:44Z"
+  },
   "cabo rojo||pr": {
    "lat": null,
    "lon": null,
@@ -95,6 +101,12 @@
    "lon": null,
    "src": "miss",
    "ts": "2026-12-04T09:49:31Z"
+  },
+  "twentynine palms|california|us": {
+   "lat": 34.1356,
+   "lon": -116.0542,
+   "src": "geonames",
+   "ts": "2026-12-05T10:36:44Z"
   },
   "twin falls|idaho|us": {
    "lat": 42.563,
