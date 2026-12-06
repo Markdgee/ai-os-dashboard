@@ -84,6 +84,12 @@
    "src": "miss",
    "ts": "2026-12-01T19:30:12Z"
   },
+  "needles|california|us": {
+   "lat": 34.8383,
+   "lon": -114.6039,
+   "src": "nominatim",
+   "ts": "2026-12-06T17:49:01Z"
+  },
   "rabat|morocco|": {
    "lat": 34.0132,
    "lon": -6.8326,

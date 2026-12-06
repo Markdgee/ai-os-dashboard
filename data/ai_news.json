@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-06T00:56:14Z",
+ "generated_at": "2026-12-06T17:49:01Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-06T16:32:36Z",
+   "source": "TechCrunch",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-06T16:21:15Z",
+   "source": "The Verge",
+   "title": "YouTube is demonetizing AI music",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+  },
   {
    "lang": "en",
    "published": "2026-12-05T22:46:47Z",
@@ -192,24 +206,10 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-03T18:00:00Z",
-   "source": "The Verge",
-   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-03T17:36:34Z",
    "source": "TechCrunch",
    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-03T16:40:08Z",
-   "source": "TechCrunch",
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
   }
  ],
  "schema": 1

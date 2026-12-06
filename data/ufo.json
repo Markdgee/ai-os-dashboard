@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-06T08:48:11Z",
+ "generated_at": "2026-12-06T17:49:01Z",
  "schema": 1,
  "sightings": [
+  {
+   "first_seen": "2026-12-06T17:49:01Z",
+   "geo_src": "nominatim",
+   "id": "28ea2187fcb8",
+   "lat": 34.8383,
+   "lon": -114.6039,
+   "place": {
+    "city": "Needles",
+    "country": "US",
+    "region": "California",
+    "text": "Needles, California"
+   },
+   "published": "2026-12-06T12:31:21Z",
+   "raw_title": "Blue Glowing Egg UFO Crashes Near Needles, California, May 14, 2008, Military Helicopters Haul It Away, UAP Sighting News. VIDEOs!!!",
+   "sighting_date": null,
+   "summary": "Date of crash: May 14, 2008, about 3:00 AM Location of crash: Near Needles, California, west of the Colorado River Source: George Knapp, I-Team, KLAS-TV Las Vegas Guys, this is one of the greatest UFO crash recoveries in American history, and it happened right out in the open. I…",
+   "title": "Blue Glowing Egg UFO Crashes Near Needles, California, May 14, 2008, Military Helicopters Haul It Away",
+   "url": "https://www.ufosightingsdaily.com/2026/12/blue-glowing-egg-ufo-crashes-near.html"
+  },
   {
    "first_seen": "2026-12-05T10:36:44Z",
    "geo_src": null,
