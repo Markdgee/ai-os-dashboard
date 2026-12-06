@@ -42,6 +42,12 @@
    "src": "miss",
    "ts": "2026-12-01T19:30:12Z"
   },
+  "danbury|connecticut|us": {
+   "lat": 41.3948,
+   "lon": -73.454,
+   "src": "geonames",
+   "ts": "2026-12-06T08:48:11Z"
+  },
   "earths sun||": {
    "lat": null,
    "lon": null,
@@ -113,6 +119,12 @@
    "lon": -114.4609,
    "src": "geonames",
    "ts": "2026-12-01T19:30:12Z"
+  },
+  "us naval academy|maryland|us": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-06T08:48:11Z"
   }
  },
  "schema": 1
