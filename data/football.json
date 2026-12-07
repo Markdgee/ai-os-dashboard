@@ -1,15 +1,148 @@
 {
- "generated_at": "2026-12-07T00:08:44Z",
+ "generated_at": "2026-12-07T08:54:46Z",
  "schema": 1,
  "teams": {
   "arsenal": {
    "items": [
     {
      "lang": "en",
-     "published": "2026-12-06T23:48:03Z",
+     "published": "2026-12-07T08:11:25Z",
+     "source": "Yahoo Sports",
+     "title": "The Daily Hilario: Monday",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNREJoRTIxeDljUnp2LUcxR2w5TGw3OXRYcjJJaERMUTYtY1lUQk5TY0o2TzJhQ3QzTllLZkNJdEpJOGx0a2dXR05ESk0yTnM0aHVXZkFoaXpKTm9hZkRTSTVNN2Q1c2s2M3kxTVF4UGlVT0ZwSXBnb3NNQTJZX01GOVBR?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T08:06:24Z",
+     "source": "Sky Sports",
+     "title": "Spurs 1-1 Arsenal: Gabriel's header cancels out Mohammed Kudus stunner in north London derby draw",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaktPWG1KSDdvSEtvUnNjbkU4RjBKd00zX1dmSzhsSllqbklySTVud2FrQjBpckZpSnVfdTRLdV91QXVXNWhnU1NweWJpcnhWTmxvdXFYRDM4VnBUY3pQZDJzLTIycnNCRWs4YlVKOUpTYThFMGdjdnVIZ05ldnFKYk1zSVJkQzNRNThXdnJkaEFFLVlPVEtaekxCQldRZXF1ZzRMaUxPcG1CenpQSWlJU05MRkZJNmp4bVJXRXNab1NIYnExVFZJQjVIVm1lblZXaHZDRkMwVk5KNlQx?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T07:15:09Z",
      "source": "Sky Sports",
      "title": "Man City transfer news: Phil Foden facing fight for his future and could leave in January - Paper Talk | Football News",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TZmZIUmtyY3dUQzg4bnhkQUZpaTZsVTdPSktSVWhhNnZhLTQybXVQUnU5eVQ1MzFjc3dHMkRkbHV5bWZjSldxeFNkbzJtZ25KcGZWUmpubTI3aFBXbTZiQVlSempCZVNwQ3pZR0lvbFhBZw?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T07:00:00Z",
+     "source": "The Times",
+     "title": "Bruno Guimarães isn’t giving Arsenal enough — time for Myles Lewis-Skelly",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN3g4NEVBUHpkZEFWVUg4MDduX3cxR2h5MnpGdnREOUZSSHdXSVNGempjbi00TEZER1Zla09ZVUJHa09mRnFaNm5zTFAwVjRkZWotQzJ3UDZMVWFWMGwyRjhGVDZVekFzRks4Y0lJbG0xd2YyMjE3NFI2TmM2SVNTM2djS2QtLVNXV2Z3VGdlQ1JUYUQ5YnJKYndYY0paemR2NXdr?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T06:30:00Z",
+     "source": "The Telegraph",
+     "title": "Arteta must drop £75m Guimaraes for Lewis-Skelly",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVEowTXBieXI4LWswdWNHNWlRV1ZmdWN3OWJ2YTBidGtqVWNyQWotQnUxcHRYUUtCR0VsYUtUMXZBSGlIU1NaQXhuMUxzTGg1TDRfdXp0blJMTnFhVTJpRkhDNXd0SGlCbi1oQTd1MzJMZGhONElEYXpmWWFndmkwdkVGWlVrRU1sOE1IRzdscjVnT1F5MEswQ2o1Ml8?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T06:22:56Z",
+     "source": "Yahoo Sports",
+     "title": "'There is a bit of frustration!' - Record-equalling Gabriel Magalhaes rues missed win as Arsenal stretch unbeaten Tottenham run to nine games",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNTVvYk1fd3BBdEw4UkRBelFwaUlpbUctXzhQRTFkLUlyTWNjYWpWR01Sc3E1QWdyb282Sl95MDBIY0xOeXpweDM4SklNR05OaS1wb0xrcEZtdlBZdjVQX014Z1hkNk5JQVp3RVVGSU9wbDVMeVJfaWRQUmVpTnpEakJiWWdFaFBqYy01LWU2Rjl4QjAwdjRKU2RRS0o?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T06:10:16Z",
+     "source": "Goal.com",
+     "title": "'It was instinct!' - Mohammed Kudus explains stunning volley as lucky Arsenal deny Roberto De Zerbi's Tottenham derby glory",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZk5RMy1oOHgxaF9SZkZBRzVUQUZFWWFDYjBITXEzMmRDUlg3S1lwRTZMd3drTjFsYzRjT1ZUSzVEcWhXNVlXa2dyeTBJeFYwMVNORVJsV3FSZkg3M0RVa0JQWW83WTJVRHFXVnowNGFTaWVMUlFlb1p4Q09pbUo4Wlk3OW10bmZYSGw2UVVBVWVfdW5qUU9INnlyR0hnM2xCRm1GbVhWYkR5UmFQWEZibi11TXBsQW5wZk1CVXRBakFub2Q1?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T06:03:03Z",
+     "source": "Football London",
+     "title": "Arsenal will lose to Real Madrid if Mikel Arteta makes North London Derby mistake again",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbnpORkh2Q1lMeXYtMk11Q2NKTVhBUzFXcUxxSWpWbERCSjZkRGpFSlBXR1UyV3pTSklOa19YV0l0d2JXZExaekM2TV95MU81TWdsY213U2tyQXcyNXlqZURmRlVfeWQ4c0YwQ2p6cVB1YkNMd1U0bEVSRzRqN3o3OHQ4bDl2WkNiejZkaFdfdkRobEJlYV9jTGl3RdIBoAFBVV95cUxNOERnZ2hkNk5MR0JUdTVWS3F1VnlVM3ZCS3FybmhxYTlyYlJweTBCRkh2am1KUUNkeVFTM3JsT3FjbjJVMzVJSU8xWklvUkdFT21heW5SWUNKZTJTeUFXWmh1eHFRcHpZMkliOEplQkV5ZkRoalR3UE44SHVfTDY0SGZFOTBZV21VZC0xRDA0QnU4UXB4MXRHOUsxYWNqYUc5?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T06:01:16Z",
+     "source": "London Evening Standard",
+     "title": "Arsenal injury update: Odegaard, Saka, Zubimendi latest return dates",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONTZ4MEtpNkZURXhYMjAxbW94anotOWliQzRrN3hYM000S282RGJGS0hRNVk3Q1NDalBST25nUUVfdzN4UlhoV3VRN25rSElTeUNrTlEyRlByNDYwMERNWVZZTG9KbFpaaUxfZEZpZExoYUhaUm1KOXZ2Z3hlcWg0MkJwNGNqR3o2UzRSOFRoSU5CalZ4VWRTOEJadmVIUkF1MjRjT1c1Zlh0R0x2LWhrMmhaZVVHVzJaVHA0YlZ0ZXhaYk56cGN3NA?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T06:00:00Z",
+     "source": "The i Paper",
+     "title": "The Score: Arsenal’s big fear, Man Utd’s wake-up call and Hull’s brilliance",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSzFSOFZnTzBldF9STW9TbmNpbFFvTDRaV1JzSEtYbVBfWGtUM3V1MGZjSUJwX2lCazRrYndIcUlEaEk2dVRXYnVRRFFPSFNSbVUwV0ZKSEV0ZF9PT1RiWF9US3gzbm1YVS1kV2hYNGs2TEVEV2ZRbzdPY1d3b1lhUVNrMUg?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T05:38:36Z",
+     "source": "London Evening Standard",
+     "title": "Arteta reveals ‘incredible’ Arsenal team talk as Real Madrid await",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZzNLalFGLVpTX2JTdkVHSGxrN2owTjMzb1FRRkU0a1NYbjRsVE1MeEt0bkRseVFsV3N1eG82VHdPVWsybENQRzVUd2hTU3huQm5GZUxfbDU4UjlLaXU5YlQ1MlAxV1ZROVdpdlFXZVM0SHdQWmlZN1RjYVozanUxUUdJdmxzaG8yb2U0RXEtLW85eWM5b3BqTmlCYw?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T05:30:05Z",
+     "source": "The New York Times",
+     "title": "Tottenham did not beat Arsenal – but they showed how far they have come - The Athletic",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOEVSbmEwWlI0WTZQUFZwWU9JRW9oQWNCT3JZRXlSQk15dzRJYk9QVVprSXVvOXhFaFlSRU03dWE5S2tNUTJoVjlncjdWZFE2WFM4UDB5Skx6eUk2Y0FfVEZ3M3ZnRXk0Y2pPUDhIZ0VLQ0R4UXRBZDQ0TFlWTU1kOUdlREpxdw?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T04:32:19Z",
+     "source": "London Evening Standard",
+     "title": "Arsenal star battled illness before Spurs clash as Arteta explains triple sub",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOejVRWEZycXZuWWY5LWFRNlpPeFdMVnREdURGVDgwYy15Z0JnM3ByVWlRVFQ5UHd6MkJwcnNIYzFieGpueHBtd1gxc1BISm9ZNm1wQlFPYzRKdFJyM1kza0k3eHFhbzNLM3dnOHVmekg0QkZubW9iYUJ4VWFsOVNWWDRGRkV1MlF1REtmWUFIZ01ZYllRUUp1QkFFeHNZcF9rTHc?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T04:29:24Z",
+     "source": "London Evening Standard",
+     "title": "Arsenal must wake up - champions should be capable of so much more",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPODgtbzN2dHBBNlRTVUZzS0ZzaVh0X25JTWhmNTNJTHdWYmlPbUVmOVpTb29FbDlwQ2FBM0pUYWl3OHd3T3JoVkZTZmhpSHJkalJZLS1iWG5UUGN2WGF2R1Vpc0lzNGRYcVVlU2U1ak81a1NiWUJmTGl1cFpEVjh6MlhWMVJqVWJjVE1pS0pZbG9DdkV1X1plVXhNN2NSTTNiNnc?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T03:23:06Z",
+     "source": "London Evening Standard",
+     "title": "How Tottenham built on Chelsea win to suffocate Arsenal in north London derby",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdU5ybDJwM0lCbHN0OFIwSy0wdExhSnd1N3BqemtCeWg3WkNtbUVBV3ZDMm0tTnUwSDBhX2pCbXNNNkxIZVdQWlBSUUhCWFdNWEJocjF1VEdNMENpektaRTRLRXc5bXllRi1OaUZyLTdvUlJSM2Q3X25QTnZqM2YzalRoRWZEYlRZckpLLQ?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T02:30:00Z",
+     "source": "The Guardian",
+     "title": "Williams-Barnett’s roving menace for Spurs shakes risk-averse Arsenal | Barney Ronay",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUtjeWxoS3J5ZjZETUVPQXhHOVpLOUg1OFVMekFRd3lmTGJnZTVENXZmdERvRXFjUk4tRlp4eW9TV1ZJTnIyVFpLUFdkdjZZRUJGTkZwalU4bW8tRlpON1RXYmgxWjdsWWYwTy1SS09wNmw3UXJPMzhaMS0xZzI2ZzdFaXhkUERxVHEyZnJ0Y3BzbkU2eW1taEdEbHVSaHQxckVTZmJJQUN6SzVqTzVwTlpOY0Z2OUk?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T02:05:05Z",
+     "source": "London Evening Standard",
+     "title": "Arsenal player ratings vs Tottenham: Dismal 2/10s give Arteta problem",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2ZjWmJZZ3dqWkkwWFpUYkVZVDA1VUdRYm83ZmgwamwwRHdMandmdVhoS3pPYTJMMDRqME1DSUo2c1VzT3J2RVpBOHpwRWdZQzBXRFphSGd2RVM3cUFObEZQREVzWXVOajd4T2o3RXEyZExtT1ZTdE1YWVc0N3QtRm9ia1NCVWZqMkdod2RFeU5ZNlFNcm9kbHd3?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T00:47:07Z",
+     "source": "Arsenal.com",
+     "title": "the best decision LEAH WILLIAMSON EVER made",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGxNcDhWeEE1akZ4Zl9yakJfM3lYYjB3czlxZHVrVzRmMEJmZ3l1ZF9mLUpFR2JsSHhfeFFoUkQ3b1lSVnlJMU9HZHNhMHh4dHBCRl9wTl9qVDJlUEFKeGVwYTRPM0lxMUNMdnBySVB4b2JuaVJiVF91TnA5R0N5Y0VjUWJ5ZWNQdHY1eEFsQThDcWNa?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-06T23:55:16Z",
+     "source": "London Evening Standard",
+     "title": "Wright reveals two Arsenal players who ‘didn’t give enough’ vs Spurs",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRFBKQVF5Rm5xd0pfaF81c0lDYjRWN20ydXVBS1dGbDc2UGFfMVlwbzd3ckVwZ25BenFkVng0Q3FWYUJ4Q2p4b2ZsS2RqRHJLdnFZeUFYOHlHMUtSVkk4ZVFmcGVMRTE4V0Z4RzBLS0l0cnJaMVFZZ0E1cHo5aXNoZTJCcGZOZ3hKN2QxSlF0SVg?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-06T23:45:39Z",
+     "source": "Football London",
+     "title": "Tottenham star deletes own club from Instagram page in huge meltdown after Arsenal draw",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeXhzSTJVNFFYb2FlZ1gwbHJzM0hCcGthWGNCSlFMOWZSUjBPUXQzeXJDck5iQ2hDT2p6YVBPZHViNm1LOGJTVnN5bG1ZZ000YWJvTGdxSV9EUm5GTFNMLXIwMHZPV2tCZlRHdUQ4dWt5NWVVOGtYT2RicDF3V2ZIUF9MREl2bXlfSmlFVmxjOHdoc2RuZEhLV0lmWlVVM2ZYNXfSAacBQVVfeXFMUDBpYVRZcEFnNjNNREVVWlFWWDJUNFJjR3BNS1RMSnNkOHI1enNVSzhyWlk2eG40MVQ4Y2VpM2hNYzdraUxzM3BRcU82ck9LSnZuM0JJTkZMa3REYVRZTlhzVkR0b3VjbmZ0a0hUakNMbURRcXY0c2t3LXVrTjFxZHd4LXNlOW0yMnVCTHBIQl9MRHdwWGtHa21OWE1Fd01paHZWRkVlOFk?oc=5"
     },
     {
      "lang": "en",
@@ -34,150 +167,17 @@
     },
     {
      "lang": "en",
-     "published": "2026-12-06T23:02:16Z",
-     "source": "OneFootball",
-     "title": "Premier League - Tottenham Hotspur 1 - 1 Arsenal",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3F0b29UYzU1X2FlbnNIaXBxb2R3LURoZUtEV3FiWDN0aUg3WVRYUUp6MVg3TVhDbE1mWGhwV3UyMUl3UmNOcHZRVDZUUko2eWdtMEU0ZjR2TkxOTl8xa2p1czRwbTR5YnB2UXVRR2R5YXdvaWJ4M0R5NV9jS2NiY25pbkJSUFdaY0xXTFVjbw?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T23:01:58Z",
-     "source": "Sports Illustrated",
-     "title": "Supercomputer Predicts Premier League Table After Arsenal, Man City’s Dramatic Stumbles",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbFloV2lTb0RMRUQyU1pNa014LU1DU2l2ZHBUcERnRGpaaG9RcnpEZ0lCYUxJRTVvTWszeS0wMnNzcDFuNldJelVZN081ZXQ3ZE1GQlMweFN1bzRzVldnbUZxdjdNYWZsajZKS3gyYW90bjVpZEF1dDRGNEZjdmJnRmVDaDlES3FVRFpHdDVsNlM2UUtiQlFKRmpVcw?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T22:52:30Z",
-     "source": "Sky Sports",
-     "title": "Arsenal boss Mikel Arteta defends Gunners' five-match winless run amid calls for signings in January transfer window",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYmRIb3dxclRybXc0b1R0cEp6VUxJT2hYSnpEb2tqeGNlOG5SY1B4SmdzOERYTzZPTENod0M2SnFRcmdpallzQW9EWG1WZEtqc3dNVFRKZ2xTdVN1dDBETE8wcHlrQnVHdkdwRTdLcW05NXg1RUVUSF9kOGg5czRCbXFlVWFiTUg3bzJmc01teFBiaEhfanY1bXgyWlZiVkhJOWp1WFZwU0d5bTh4dmZDeGtGUVloY0ZWdkdrYWVDRTgtcm41UlRFWk5KQTh5U1BZdXFPSTNxdDFzMzBHdTJVN3ZhSGRlLUhrWmxmeW16cjBwZHZIMTFr?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T22:19:15Z",
-     "source": "London Evening Standard",
-     "title": "Wright reveals two Arsenal players who ‘didn’t give enough’ vs Spurs",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRFBKQVF5Rm5xd0pfaF81c0lDYjRWN20ydXVBS1dGbDc2UGFfMVlwbzd3ckVwZ25BenFkVng0Q3FWYUJ4Q2p4b2ZsS2RqRHJLdnFZeUFYOHlHMUtSVkk4ZVFmcGVMRTE4V0Z4RzBLS0l0cnJaMVFZZ0E1cHo5aXNoZTJCcGZOZ3hKN2QxSlF0SVg?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T22:13:31Z",
-     "source": "Goal.com",
-     "title": "'I made a mistake' - Spurs boss Roberto De Zerbi apologises to Mikel Arteta over Arsenal bench celebration",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOC1odDVMd3NIMlhFZ2tkUjBOd3ViU0VnanVTYTE0NFNNTUcyYk5qcGFqVmNJeUpzRnp4UGpoNExfMkY3aEtyVjlzQTZqU2hRWFprVXROaVdJS0ZHSHVsSUNXSGJETTZDYks0Vk92a2QwZ1lQOW5vaEFCY2ZkeTFhTlBnQ0ZkSGh1R3l3d09kc1lvU0dRbndmbzVSS2NjbXJPd0hDdG50V1YzeHJCNkdEXzJubGpuU2VVVWFGVm42WmVTaFMtemdibUVKZ3RUSzJlTS0zMWRwWVk?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T22:05:58Z",
-     "source": "TOD",
-     "title": "Watch Tottenham Hotspur vs Arsenal",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGdhZ0ExR2FIZEI1Ymk1R09TcllZdFB0dHpYNU9ZQWV6bDhuR0xyRjBuRUNqZS1jdzgxbGdNOGZnN1JYTWVpRjNmb2VjVUNVZXVFdkpvRFpvVmpfdUpUcnJyMFhmMDdjcDFrcUJ2emxjWG1zbTVSdjAwNHlYdjRZSmUzT0x6YmU3TXpkU01KQzN2TTVrcFVJTDJvUHN5V3pjcEZFc0lnRQ?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T22:03:03Z",
+     "published": "2026-12-06T23:13:05Z",
      "source": "London Evening Standard",
      "title": "‘Get it done’: Wright names £85m star Arsenal must sign to fix problem",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0YtSi1fbkZUdjZZSElhVUplc3ZRQXRQU0s5cXcyZ3djYU1GeTkwMG94ZjhUWWU4aWFYYTNDNnA3TUh2LVBfdlNaejR0OTc2RWlzNUVWVzM1ZHd4X19keHVrdzVnaWl5TGN0OXJNanZLYTNvS0MwM3Y2dXdncURUSFlyNFJObVdWbWlSeEZRazhNWHFYbjh2ZA?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-06T21:55:00Z",
-     "source": "The Guardian",
-     "title": "Williams-Barnett’s roving menace for Spurs shakes risk-averse Arsenal | Barney Ronay",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUtjeWxoS3J5ZjZETUVPQXhHOVpLOUg1OFVMekFRd3lmTGJnZTVENXZmdERvRXFjUk4tRlp4eW9TV1ZJTnIyVFpLUFdkdjZZRUJGTkZwalU4bW8tRlpON1RXYmgxWjdsWWYwTy1SS09wNmw3UXJPMzhaMS0xZzI2ZzdFaXhkUERxVHEyZnJ0Y3BzbkU2eW1taEdEbHVSaHQxckVTZmJJQUN6SzVqTzVwTlpOY0Z2OUk?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T21:35:46Z",
+     "published": "2026-12-06T23:02:15Z",
      "source": "OneFootball",
-     "title": "Arteta busca poner fin a la racha de empates del Arsenal ante el Real Madrid",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcHhqMTY4Z1dhZG5DbWpQaTQ5TG55bDJfQVhrdjVfc2hBS29pcUZDVUpLclRTTXBDdGNmQy1JVFJrdEFyQmQ0MkZUUHNBQWRKUS1KZm94bVJQc01ZSzU4SHhubTNYTXMwQWljRFNudmdycVZqYV9KZTJHRkFPZDZwNnZYMHVfU0QzMks2V295V1ZaQnJXUzdtX2I2T0g4UWU1RFNNWlhDUVB5RUJLNDdPUFRtbmR3WXJRQnc?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T21:31:26Z",
-     "source": "BBC Sport",
-     "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
-     "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T21:22:39Z",
-     "source": "Arsenal.com",
-     "title": "Highlights: Tottenham Hotspur 1-1 Arsenal",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzFuUGQtcUhKb1RSekZMbWx4NUtJVXFfTlpQNVBlNS1sTlRadkd1akoxMEhoRWtlc3ctMkpSX0dmNUtmUnZUM3VPaEdINmE4UDRPRm1rdllBdlZmcXRIR1QxRmFBeEs5X1VWcFZiNEx5STVWa2JkMGxnc2NXNElaelR2SXhfOW1UR2c?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T21:21:18Z",
-     "source": "NBC Sports",
-     "title": "Tottenham Hotspur show huge progress as stodgy Arsenal lucky to grab derby draw",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWXlLNUNuSTlMT3Nfd1htQzQtOWFGREluNmxLbG01NU1PbVpoVXhVNWFoZjNnWkdaWEE0cjR6S1dqbnd2RnNLYjNLSkF2R2Fpb1VjNWVqb1ZtLVVHMWlfVC1lbTJHcXU5MkY1dFV5Vl9fZnhCOVhDd3ZKNWRITGN6UVBtUWVkVGJ4LWZZTDZZOXNueUZFNEM0clpjNDdLeWh6N2lnTXJFWlJRamhyRXB1M3AzRERJNnUz?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T21:20:04Z",
-     "source": "NBC Sports",
-     "title": "Tottenham Hotspur vs Arsenal player ratings: Bentancur, Gabriel star in proper scrap",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmwzQVAwLUxuNTdJdERqeUVIZmFXMXdVblIwdDJZS2o1NGFkMFAzeC0wM3YxY2FIY1g4b0JxYUtxSjdBcEFhQmJsUjkyRWRXck1GbzRvX2RWWFhFLXVDVjc0ZnI3TlpVTnhrX0Fva1dmRFNxX0lzZ05wUy1kdEZCN2RPQVpqS05PVF9QMlVXOE5wME8yYkFrYnJuVDdpWVZ2TFBTNUszTUZNZFN5VnBHM291b3JzQmNncXNwMw?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T21:06:40Z",
-     "source": "Arsenal.com",
-     "title": "Gabriel delighted with another NLD goal and club record",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmNMYlhjbllKeVpsRlBtOEJqYzdCaVBGUmIta2kxcE1sOWZvcklzVjd0ZGUyTWdfY0txNnNPSTVUWDNYb3U3ZGxZNkgyd3l4WGV2OGdfT2FOU1pxSDNjWW5vbnV3eUg0b0tkTG5NcWhnU1NWN1RSTW51RGZHY3B4TFBNenFTeWFXbTFtdWEwOUU2QWw0UzEzZWpoWWE3Zw?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T20:58:24Z",
-     "source": "BBC Sport",
-     "title": "'I'm getting really bored of watching Arsenal'",
-     "url": "https://www.bbc.co.uk/sport/football/videos/c6e3d5l2e4qno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T20:39:27Z",
-     "source": "RTE.ie",
-     "title": "Mikel Arteta defends Arsenal's five-match winless run after draw with Tottenham",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSXI5SmtJRnZZYTl0MnhIZS00dXNqamlKWHY3YmlvdkJlZ2M2MFlIX0V4b2YxR0ZhV1BKY19DdVFOZEFOTlUzeEwtcDhXSS1HVXBWZzB2MDV1MURvUFowMHVEbk5pdTZjR3hscVhhcUNvYzJRQjFmb0RrSTZTN3ZCQ3d5OEpsN2V2UlUyWlRmRmw4ZjZfbmMzbjc0b1VDZw?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T20:37:24Z",
-     "source": "London Evening Standard",
-     "title": "Arteta reveals ‘incredible’ Arsenal team talk as Real Madrid await",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZzNLalFGLVpTX2JTdkVHSGxrN2owTjMzb1FRRkU0a1NYbjRsVE1MeEt0bkRseVFsV3N1eG82VHdPVWsybENQRzVUd2hTU3huQm5GZUxfbDU4UjlLaXU5YlQ1MlAxV1ZROVdpdlFXZVM0SHdQWmlZN1RjYVozanUxUUdJdmxzaG8yb2U0RXEtLW85eWM5b3BqTmlCYw?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T20:36:03Z",
-     "source": "Sky Sports",
-     "title": "Spurs 1-1 Arsenal: Jamie Redknapp says Tottenham behaving like a big club as Roberto De Zerbi sees signs of a top team",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPb1VrS1NWQk1ZVU5Dc3JBN1VGWFdLOE96dkYydWtqTXhRVWNRRXdqNTl4Qy1UM205S0NHTTk3aVBkR2NaMVNqSlNxWVFPQ0ptNU9ianZCMHhGZnRZVDVkc2hyOHJHNzFyM3RmN3hJWFhWUUZSX3g0RmdwVWszR25JdERsbWxhSHdycjBxVFFsemJpUURpRGpTVWNYOTVpcTE5aE5YU3lnRHU1V2d5MURqYTRIdy1rUGRYQ1ZGSUN0N3p4QWZFMnVHVlNtcFJDczJpNi1LY3hDMzBRc2E0OTZOTnpjUVBDSFFKZHdwUGJKdzRYaUNJVFkxNVRR?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T20:27:40Z",
-     "source": "London Evening Standard",
-     "title": "Arsenal star battled illness before Spurs clash as Arteta explains triple sub",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOejVRWEZycXZuWWY5LWFRNlpPeFdMVnREdURGVDgwYy15Z0JnM3ByVWlRVFQ5UHd6MkJwcnNIYzFieGpueHBtd1gxc1BISm9ZNm1wQlFPYzRKdFJyM1kza0k3eHFhbzNLM3dnOHVmekg0QkZubW9iYUJ4VWFsOVNWWDRGRkV1MlF1REtmWUFIZ01ZYllRUUp1QkFFeHNZcF9rTHc?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T20:24:27Z",
-     "source": "Arsenal.com",
-     "title": "How to watch Tottenham Hotspur v Arsenal live on TV",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzFfOFVFQkFudVZLT3RQNzVTOUFTSWNCRFZkejUxSGg3cEdtRjFUT05NbDdRTnYyTkJEREVzRUYyTDhfV3ZXN0lEaHE2TXRITVV6MG1FdW41eTJtbW5GOWtYbm9zSHlNZVJ1TGJNbDU1RWlPd2FBa3ZlV3ZpYVdVWWxENU9vRWVGMzEtei10MUtHQnV5VEF0OA?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T20:20:26Z",
-     "source": "Arsenal.com",
-     "title": "Every word from Arteta's post-Tottenham press conference",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3Y4RHdzNkx5WG9nMUFJaEFlcnQtYWdlWURZZkVHcU9lX3R4UWljQi04bUljRFVzcWpaNUtLTXA4RkNCNkx0OHhCQ09BdTBqRklxYTREcDB3c3dPcXV5OXNWWHZnTmd1TTM2bTFEcVJjdGx6eWdTM1JydmpGVzdrbE5YajNPZlV2ZnhFclFuaC1SMXJuQm82U3lLVUtkZw?oc=5"
+     "title": "Premier League - Tottenham Hotspur 1 - 1 Arsenal",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd3pRdzAwQTdfN0dacmE4dDRibTJqZlh4T3VZNklnRFo2MldILXNLSGFqUlhGdG5pdkpWaklfVno2VEFIT093M3Vac0dhNlhBUGRKV3A0d1FJTjZIWWotNjd6XzRfcUJVVnl6WTJWUC1zRDRIVzdPWXZZc0VCNURlSkh3RktNRHdHaWRMZzFsWQ?oc=5"
     }
    ],
    "label": "Arsenal"
@@ -185,179 +185,179 @@
   "betis": {
    "items": [
     {
-     "lang": "en",
-     "published": "2026-12-07T00:02:36Z",
+     "lang": "es",
+     "published": "2026-12-07T08:48:03Z",
+     "source": "Diario AS",
+     "title": "El Betis exhibe su fortaleza mental de récord en récord",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOekZuR0ZWSUF0amZ6VnNjZWhNNGdpUzJScFNjc1FvTHBNM3NFTzFhX3JxRTJMX2JtZEdzVVVZbFF1b2tRVk1fNFVmZXJfUmMwdDVnWHB1Z1lsM29EcUFDS2ZVNnR1YVJrMFNuT04weDFsTDVJMEhZWE81SGtpREdfbDBvQkMwRHFrcy1lcndTTFRSZ9IBpgFBVV95cUxObEtMTlJOWHlGQ0hWakl0cjR4SnNIN3RsZ1pDeW1qMU1iNkJmZS1aRlFINU1hbEdGdDVGQXFnT25POXhkcS1XY2FHMi0wYmRwb2JsZTdjZXRxclFEYmJlSEZoa096bzhOVVNrT3RSYnhlcDZpVkkxLWNGZWYxZjhTVm00dHc4QVZlazhZTmtISXpoRGgxVXJkbW5FdjhsYmo5S3J5YTJ3?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-07T08:43:14Z",
      "source": "Vietnam.vn",
-     "title": "Atletico suffered an unbelievable defeat in a high-scoring match with 11 goals.",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR1FsZHRiWER2ZXI1eElhZHJkaThSSVFXY0xrdlRfdVZkU1NGMld3WXAxaVZRNC0telBHNTZtOGREVnFCWG14ZGdLRk5oYUtmSlJIOWp3Z2Y3WW1kcnZvTjJCdUhZSnJYaWlLUVdOZklNd1Q4bG51Tm0zbU5zNDBUQUtwd3c0UQ?oc=5"
+     "title": "Las posibilidades del Atlético de Madrid de ganar el título se esfuman tras su increíble derrota ante el Real Betis.",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZU5laXF5enR2YTR6bGI2TGZZdllQTERtV01rNkJTcjVlY2plSGUybV9YOUNwaGVRZkdpM1BIQTJ1b1NqUTZqSFoxM1d2Wk91aWs2WW1WZHkyTnNqWTRRMTR5dDhHS1NmV0R0VXNvN2lLWEhjNWxqOHFQSlc1eHh3eG5aaEZuTjNLbzQyV1dwdHFSRERjNU9iTzlFU0ZmMWc?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-06T23:54:11Z",
-     "source": "NST Online",
-     "title": "Real Madrid held, Betis beat Atletico in 11-goal thriller",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVWhhQW9Xak4yVnhQOXhkVkRxLVFpekZ0d2NiWXN6V1h4LXpaWVFHSV81ZUlTWjRhNjUyMzc4T1pLbjNYNzBfb0M0UWtwOXRZUFNsSDFtc0YxRG00eFRmR21qSnZfWkhaaV9DWDJKTFpPUjZ1RGZZYWJIWkxfejl3OENuQXhTVTZuTWs0YkZsQ3NVaWFObC1mc0dERVB2LUw1NnpkNmJJMmVCM0JM0gGyAUFVX3lxTE1ocEpUVUE0OERRN1BqY3JvMzlIOVpiQjdJWXVuaHBBR0l1Q01BT0s2bC0yb3RGbXd3dmg1YkY3NlBDNTRGSUZ2bExGU2U2Wmd2VVRZM2dPNl9DeVd4aGhpZHFNQjkwaGhQZVcwYVdDQ216WGhUX2s1VWlPbEE5ZHBlSXI0Rnp1UWlXb2JoN2p0MnVvZ1pOX1dmYUMxT2hmb2hGNnZQckU2V3FNamtyRmVjQ2c?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T23:53:48Z",
-     "source": "OneFootball",
-     "title": "LaLiga - Atlético de Madrid 5 - 6 Real Betis",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWpIdWplcWIxQ2locEhRU3pWR1B1SmNfMDY3aXJaSmNYZjYxQWh4YnoxUGJvVnJKbE1ISVFrQ0s4NHB3UzE2YzE3dVJiTU9mY2NHSDgwYzVsb05IMDZZNV90RS1hUHZDTTQ4VEdDMDRpWGJjc09jQXQxQzl3Q1hqNlZvbHlIOFZZdkE?oc=5"
+     "published": "2026-12-07T08:39:14Z",
+     "source": "Vietnam.vn",
+     "title": "Atletico Madrid's chances of winning the title are dashed after their unbelievable defeat against Real Betis.",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZm8xbnl0aUh5TFY2eXRNdGJaUzZTTzRYZHpPYmJyUWpXbE8wUHVJYkFRcnZOaDBxQmNuQWNJeE92R3llVmVzbzJjNHA0cmhNRHIyOEc3cGttbFVkcFF4ODVaaVJDWTBheEpqenhLMHd3VEp1QUozZHFySmI1Tmo1cm9aNkNxQ2hNeEk2LXA5U05ZZHpCeEt3eHQ2bXMyUVU?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-06T23:48:54Z",
-     "source": "ABC",
-     "title": "El análisis de Ángel Cuéllar del Atlético de Madrid - Betis: «Oda al fútbol de ataque, al acierto y a la fortaleza mental en el Metropolitano»",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVEyNEhBR2hMWHhSczFpN0I1aHVsRXZyVkFSSW1kRi1iMThaOW1wWFA1VEdMd1NpSHozQUpTcGp1UUJtcFlyWVowOHBtaEpkMGZVWFRlamRSVzZyeVcxcGp4LVRrbEdUOVJhT3dIRWFfVEtmZHNDNU13RlQwM282S2pCUzA5b3FrbXRvM2k5dk10T1ZEMEtaOEVtTWlHLWRfcWk3SmxIblpfNUFlck5qdmxHeVpWdHNQTnF6Wjg5Unc3TnF1ZVVXbzBn0gHPAUFVX3lxTE5KU2cyb1hZSXJacm8xYlN6LS1VVlhmaGJuQmlwbTB3c3hzM0tSTUJRUDFSUUx0OHRudVhoTVJlLVZGbVU2N09NaFJUMTk3TXVrd0MtaFhqNHBSYnlKQmlBQ1pQVm5KengyS25ZTEFlZG96cThUaUl6Rkx3QTEzM3g2eHdQQzQ3S3pWTkhXSUwzckp5aHFHem0xcHRMdU9XTHNqSi05VU1MXzdCX1o3UXhIR3JzakR1ZlpzZmZKOGR6bXU2Z1VLLWNtWURhU0VBSQ?oc=5"
+     "published": "2026-12-07T08:28:53Z",
+     "source": "El Correo de Andalucía",
+     "title": "Vídeo | Así fue el recibimiento de los béticos a los jugadores a su llegada a la CD Luis del Sol tras vencer 5-6 al Atlético de Madrid",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQVVBaEEzNTUyMHBkTTZlMVctZmdTN001cjQ2MXFOY0hneXhUd01mYWtlMGQ2OG11VEs0VFN4bHhCRGhvZm5RUUY4TUhUTG1QSThweHBnSVJ6cERZdTRrNGphNHcxNWNOeVdsVi1Gd2FMMUQtcVdvSjFWRC12cHMxVlZLWThzdWZCY0dHRGdibG5PUTV2cjNNckJqY3pSdDhCM1BOZ2Fnc3BWbTF0UThFelZpb9IBuAFBVV95cUxNWm9id002SjFkV3V4OXFCa28xUi1tQzEyc3FfN3J4RFltUExGdk5kZjJXd1dGOTJFWUtyRDU4R2x5aU1wVXJfRGxJQWM2OW56Y0lvVzcyYm5NOUNpLW1KQm5fU296blhzTnFmeFNIakFEdU9WMHB4amZWcDdfMWhmM0lrQVlack4tNFVXRlJPQUtjNkVad1FrTVBLU0pqN3NDOFRrdXg0M3lBdG9HTlZtN0lGZkt1SUxR?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-06T23:45:20Z",
+     "published": "2026-12-07T08:25:24Z",
      "source": "El Desmarque",
-     "title": "Pedrerol le da las gracias a Pellegrini y Simeone por la locura de partido y se confiesa: \"Soy del Betis\"",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdHRXUnFvUVAyUHNhZVJwQ1hFbGJKb2NhMEhjUVpCel9IckoxRlkwY081UExXRU5sS3V2MmtsSkJQb0pWWV9WRjdSbldxVDA1akpEclA2SnBpd2lmd1NFM2lrbFkwM2ZPVXQzREN1blJwdVMwU2lqd2NiSW9nV2toWVlkaWlfblRRUjNhZmRlaXJJNkRWV0lNNTZNdEVFemhCV3Q5TF9WZWMxcl90Ny1vZHJZRlpURlZSSmNZdENFRFhfTlhPYk9jeFlB?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-06T23:41:43Z",
-     "source": "extratime.com",
-     "title": "Spain boss de la Fuente praises Parrott prior to striker’s goal in incredible 6-5 Real Betis win over Atleti",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcW5qUXRoZkY0U05jb2xvR2FmbTlpMmVwS1EzNThOQjJvNWE3eTdBLTctUUlnbXdtU2tWSnpPaGh6QjJTaDFWaWZxM1Nwb0p2ZWp1d2d0VDlpUE4zaTl0YmdkZTNwQm5PTFlja1M5UW03ZlJjR2dONTZxTTJySGdnemNkLUhhaXVSei1oNlQwQ01hTFFyWExCcm1ybjBwRUlfTGdSYjVSRFFxcmNGZHZEZ2ZpX1Q3TTZVY0FuUm5tbWI0QUZwb2RVSE5icmQwUjdabHZqaGkyRzBWdXlPZUZ0UklJTQ?oc=5"
+     "title": "Cristóbal Soria se ríe del Real Madrid y Pedrerol responde cantándole en la cara: \"¡Betis, Betis!\"",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ0FmSm00YXNGdkN3NjZ2Ql9uZUhRckFCaDMwWllGWFJMRTUxQTVKTDJETkdVeFBYZnFnRFdyLTZkTS12Vmk2TW1ycmM2cGY5dG1lT2s0Y20yNjJIZUxHakNfYUQyQmJHNGpIdkJ1d0F6Skk0SlBIa0EyTUUyWS1WQUNmTzdjcHI3bHpjXzc0NHl6aXJMN29lUFBuVUtaQjUwUEFTUG1haG9McC1TUUhSMXI4SURWZUk3Si1zNk8xSXJTZUtFU0c4TzRIRDJ0SHc1MkhOZ0dfNG5rQkxRMnNrTXRLNUM?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-06T23:35:35Z",
+     "published": "2026-12-07T07:57:40Z",
      "source": "El Desmarque",
-     "title": "Así se vivió el 5-6 del Betis al Atlético de Madrid en la grada de los béticos",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1Nva3NYZkRVZW9WcEZDbW9aQlJjd29UQllIUDYxeFdIYWlONU1mcVNsRjRDRXZ0aG9mSmlzZXNxVzlPcDMxd2stRWE3UG81SkdhbmRpVDVJdERnR2RWWEMwd0NNTTVvTHVobDd5d05RaHliRjVQcEFUNVVxdnV0ajRBTGhlb0JiQmgtUFhIdzVQSExjODFVXzBTMk45SU9ycncxaEhzSzBHWExkMDFmRjN5Sko?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-06T23:31:03Z",
-     "source": "ABC",
-     "title": "La fiesta en el vestuario del Betis tras el triunfo en el Metropolitano",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOUg2a3RwTEV1LVdNUEZSd2FsUlBITGtMUTZ4aU00cnI1LTFMUzAwcG9uWWlqYVJDblE4TzdkcnVjZ1hhRFNZd0o1QmVId2JucUtqcUI2SG1QQkJlSEg1NF8xV29GS3Ntam9vZThVUFVnRlZCZnlhcDV3cmEtXzNwMnVWU1hGc1Bob1NRZEZIT2U5NFRnOFNSRl9uQnVxbmljenhBLVp0ZFRpZ2t3V2dfcDEyY0c4TjNFSXZGZUlXOUozM0dma0dseEp0T05VOUY10gHWAUFVX3lxTE1QMUdzN18ySURKRTNLTTAyMG91TVViMGtpSXJQY1JrdFdDS3RJbTlpSTRJZTZfOHdPYkNpWUxXTWdNaWh0Tnljb3VhcnFaSncwZC1oQzJ2eVNzM2c4RGdMQzQwUUk3M1lmWVZZUmd3NjJwazRXSjItMHJKT1NxOGpsWXJGNWR0dm5zalpmNkF6MkpyN0F2ekhvS18tc1lTSnN5S3MzNGk1d2Z1Mk1WM3FlcEFHbVdaTUg0LU54V3R2NUY1NF9pUU5GaDRPMTJwd2pfNGRMakE?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-06T23:28:01Z",
-     "source": "101tv Sevilla",
-     "title": "El 5-6 del Betis en el Metropolitano deja varios registros históricos",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHMtX3BIb2F3Nk9VTzMxblpYQzJTaXNlOWlEcHhjNmkwZm8yZjRyQjJ4Zk84TEtSMHJyblRDNEZ6RF9oV2JpejlDelFrM2pWS1RSNHNiSGlfWTBnRGE2TkhWRzVnOWVFUlY2akdXNGJpQTl6S1pDcndwNEZEdTBPOXNRN25UcDRKRGNKNElCMWFObGU1T1JqaGtn?oc=5"
+     "title": "El palo de Cristóbal Soria a Oblak por los seis goles del Betis: \"No está ni entre los 20 mejores\"",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY1VLb3NEMXpJRnpUTnc2cXlnVmJMajk0VUtIVzE1V3BXN2hnTW5jbXJrY0lRckV2SHRiNDhZVVZjc1hzYlBwU056MC0wdVVWZDBod0hLSndKRFhPeXpHNWluZVBCckJtVS1qS3dSMlVpSDRHZnJIdmhqVXBpcmJUbzg2bzh3bzlheXJURXRvSTNCTnVoZ09mNWM3dVdxRjBVbGhQaGpIaGhlSldSenc4dU1Vd2l1dDhGazMwcG1BaG1NUkFjeG10b1AzTQ?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-06T23:27:42Z",
-     "source": "beIN SPORTS",
-     "title": "Atletico Madrid 5-6 Real Betis: Ezzalzouli's last-gasp winner settles LaLiga thriller",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRjFIeHB1cnZWcWZUUU1HbGJRQ3otME9tVmdpb0RFNEJHMGxYUlowTzc5ekMxSGJwUjRhYXA4VmFybC1BSzF4ZTBKLTJvR19FMUc4d1RuczZjRjFuUFRoejdLOTNpcF9KRGNoLUhwM2h0Z0NoNk1GSXlnalJNVExVVUh2b1lVeEFETm91a1RSNGMzOE9vN05NZ3FYbWh3bU5jeVBBQU5tU1hhWk9oMEV3VkptQjdKdmhmTmFkR1JWc1I0SVUtTmRvUjBOZTVabU1oa3pVdjBRU2tqSHBldDk1MFFGZWNTTDFXUE1STlk3eGk0ZnI2TGxJ?oc=5"
+     "published": "2026-12-07T07:49:19Z",
+     "source": "Sky Sports",
+     "title": "Atletico Madrid 5-6 Real Betis - La Liga highlights",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR29pTE85WV94dDVveU1ScmFWRWU5X21JN0NublRmVXpVdExha29seGlRTkJBX0xlNjczR0h5YkFWejhRT0dDUVJLa0FxY2t2eUl4MUJnc1dhM1ktRFY1V2ZGUkxKTnRjMDhQeldTTTk2YjBvRlBLaUU4dmlKZXNhbW9ITk14Y2VjbElOU0lJQTBhSE1XRlB2Ukl2VnBCVGRM?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-06T23:25:00Z",
-     "source": "101TV",
-     "title": "La épica victoria del Betis en el Metropolitano rompe varios récords de LaLiga",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQXzV1WGk0STZTWWZaTzQ4VHQwS0tHVDBGZXU5OXJiZ3ZqbUZ4Rk1ETl9JOWtaWVdDbUNlVjViQjJsX29NMGY3cVVWaDhWSzMxdXo4WjBUdFpoTTNKTVBXQ0tibl9weXZHLWlYVnVHVDA3OTVQSzdjNzB2VVRkcUlrbHB5bWJMQ21lSWpZN3V6bmx1cGh5OTVLblZRTmlhZUJ5cTlKUzI3LUdZWXVweS1n?oc=5"
+     "published": "2026-12-07T07:30:48Z",
+     "source": "Diario AS",
+     "title": "“¿Lo has visto, Cesc?",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByeEtuWExqNFlISGp6bTBYWTd5RTR4Y3RtdjFfQ25mWnd4TEQ5OTBzRm8zUFpFOWhOb1c3UllGWHJWUFU5bE9xS291QnlmYXAyeGpIZW9jQ1A2R2wzV2FQNThObzVKTWpLdlHSAX5BVV95cUxQVzctTWVENnR5MElwdGdvX2NmRWRvX29vY3o3dTNvd0JJMFpNYkhSckI1bmNkeWN1ZGJlWWpDUE1xRGhHU1lyT1FJS0hrT0VYVjNfZHNPRklfOVEtZVl2UzFUd3A5azFDbUJ4czNFLVVaRDllUUJNSkFqNG43eWc?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-07T07:15:00Z",
+     "source": "Yahoo",
+     "title": "«¡No podía más!»: Abde revela el secreto de su gol de la victoria en el último suspiro e Isco celebra el histórico 6-5 del Betis ante el Atlético de Madrid",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcmFOU2VQcVpoVVpSU1F4OUQ0b0pwX0tveUJqekh0M0NmNGdIbHNBNXBXbU9UMGtxOFh2UVdsNXdpOW5YRHF4VnlHUlY5V29IZ3o0dS1seWR1NDZ4TEV0T1V1TF96S0ZTeDZJSkI5Z2twa3ZJOU9wMENPbzVJSFhDQmNnclROOGhZXzlrbnpaN25FaDI4dlE?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-07T07:12:23Z",
+     "source": "وكالة سبأ",
+     "title": "Real Betis derrota al Atlético de Madrid, Real Madrid empata con Athletic de Bilbao en La Liga",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zTVFNdDc3Z01PVXREZG1ic1VLeDJKWlNoeEI1LWtTaVgtZGFrNjA5SHVneU1wNDhCNzFkOUVDMEZpQXpndTVpX3BuakRmbzA?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-06T23:24:44Z",
-     "source": "news.sbs.co.kr",
-     "title": "Lee Kang-in Records 2nd League Assist... Atletico Loses 5-6 to Real Betis in Goal Fest",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hR0VtdUN4LWd6X3g5Ql8zb2dqY3R6cFM4MHNzOEhETURzd3BlYjdmTGtZcXhJakRHT2pkd3RzVE5Ga0liYjlBNXJEOVdSdGpRMnlEYnk1QU10TWhoTVhtalBlamVJTnlqc1lfWEF3?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-06T23:16:02Z",
+     "published": "2026-12-07T07:07:21Z",
      "source": "Goal.com",
-     "title": "Dónde ver hoy en directo el Atlético de Madrid vs. Real Betis: ¿quién lo emite por TV y streaming?",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX09aelpZMGVCWDF1cG1xZXF3TWJyRE8xNTFXZTRGdHdTaFpEN21ZTmVRcWt2QlJvNExqZks0bzNLaXF6eWRrTkRIOTZaZjlWWGtVenA2dVdBdkdvdzZXN2lLQXhYV0N2cXhBeE9kNXZScFJPMjNuaWQyTWhla2hRWExXMnBxSHhOejFFTTdxTGRTSUlOQW5mNkZGRTR6ZDl1YzBGMVcxeW5rM1JmLUx3MkROYTBMM0s4eHkzVlZxYUlrMVVUWmhGcGg5WHAtZURtaDBDQk5BX1d4QWJnZTdWcQ?oc=5"
+     "title": "'I couldn't take it anymore!' - Abde reveals secret behind last-gasp winner as Isco hails Real Betis' historic 6-5 miracle at Atletico Madrid",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeHAyNzFKUlNNbjV1STdmWVZ0alpZV0V6ejNmdDFzLVNybC1YNEIzU0NFZ2xlRVN6SGQ0d0FxaFJYOGVfVlZtMUZ3SEpCaXlYVmM4LUk1MWJpOGxtMVRfbWEzbEs1X2tQLVZyUVNIUmFaOTFqaEd2T2VUcy01dWNEV0ZGMEtCZjZNRWdVZGU3UjBlZFg2N29nWGVoVW84cnhyTjhUWW1IS2ZDLVNTaVE?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-07T07:07:21Z",
+     "source": "Goal.com",
+     "title": "«¡No podía más!»: Abde revela el secreto de su gol decisivo e Isco celebra el histórico 6-5 del Betis ante el Atlético de Madrid",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPdXoteV9hS2w4ekpKUlZOZFdiUnJFTlBQeXczbkR1SjAtWEpFemtVSmtJbE5ZS2JpU3JZeXZBdVJtVEVZYjBaQlZfTEI0aVl5d0NEc0JqSUk4N2RlZGNtLWdnYzZ4blBocTdUQ0Rwa1dmLTFmN0s0TzlmR2RSY1dlWmRzMDB3SnMwZXkwdzhPZkJmanBsNXp1eVkzdjUxSFZVNUZBWVgzM1pldFBtZmlGWmNWVzdBLWw5WnRCUUIyb2J0bmFBTnktaWJJX3NXTHNBMnp4OC1oOGhRVERpal83UUR3MTMyVHpUakxXLWZuWkpINV9qOUJiNGJOWU5vbFdZVjh3d1JlOA?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-07T06:55:42Z",
+     "source": "ABC",
+     "title": "El Betis reina en la locura y gana los puntos que se dejó ante el Rayo",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWZmVG4xQU8xZFNuX2xuQUc4dE5zWnhoR2lFZEdoQzVZUHNUUDFXeUJZMEdsZk1jU040UEtXRnlFZmo2N3dDazVaZVgzZkFlMlVWWW9MLUdlMkgzZElQS1lOQ05BS1FqaGxUcjVfWnBhU2NPLUhNYzR6THh1bm40aHFHS0FoVlpOYk5pTVhscFJXT0VNdFNnNW1tM0NVUWFKSUVNaEFNX1ZPZ29ONXJnWTRPUEpTVkpYMmRuQ1E4Y1dmYmJG0gHKAUFVX3lxTE9UYi1mSHJoS1c3dWlUMmsteUMteFFaMVotenNlYzhPdVNfSWdNeUpfQ1BOdWthcFNMaHZNTTd0bHFLMnFQME9qeFJyRTdOV1lhMklIVUhERmJHXzgxUFhWSl9yb3BNbUFQZGhWTldxcEpaejVIc2JwX3dPbG5aR3E3VFQyaDJBaVB5d0NxeTdEV0lZS1RMRUZFSVJ6Nko5YlhaLUQ4QWx6UncyZmVXcXMySTRiRjFEWUVpUnd1UzNZcmxqRFhRTUpXNlE?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-06T23:14:38Z",
+     "published": "2026-12-07T06:32:38Z",
      "source": "Reuters",
      "title": "Ezzalzouli strikes at the death as Betis beat Atletico 6-5 in thriller",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTmpVRGxvRlVCMEZDdUxkTTBMb1dVUmFhVUhlT09GSnRtRmthUm1BdWktYVktcmNuczBqM0xicklEQ2pmVXgtakVxeVV3WE9pM2NGZnZFc0J4NUJ6WW9mdVV2cDBUY19tRDM4ZVY4bnpMRTdzQkdNc1NtblRTUnF2aWxjU0J3aWR6VHpRMl9MMWpMSFNGYmx3SDhRYnFkbmtZWXFoWXpEeWdyajRNQnhNVw?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-06T23:13:32Z",
-     "source": "DAZN",
-     "title": "Abde desata la euforia en el Betis tras un partido histórico: \"La he puesto al segundo palo y gracias a Dios ha entrado\"",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcm9XcmtNMkZncGZNNUtFU241NGE0dkxSVWRXWUM2U3NGb1lfMGZpcE5DQlZzRFhFaFNBNEZ6ZndZMzVPWlhxMnpuY3JXOWJ2ZEdlRGZMRUNxWFZHLUJFbWlhaC1ua0FaOTlzQXFWeGVOZkIzZ1NEN1pkTkdhLUp6Y3l1MHpfcWpOZEJMNndQU29ESm5OQmFhZ0s2R2tWVHhCNzU3SF9YaURHckxjU1g0RGtDLWdtNlkwR0hBT2hqalpCSnBzenl6YXpqZmQzd0dsajB3dU9hV1BxY29jZ3k4bTFWV19LOHptRW1oVjdPS1Judw?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-06T23:11:09Z",
+     "published": "2026-12-07T06:32:34Z",
      "source": "El Desmarque",
-     "title": "Lo que le dijo Pellegrini a Ez Abde con el 5-4 y que fue clave para la remontada del Betis",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQTJDX0k1cE51TTVIYUVDM3EzZWl2cWN2TS1BTGtBNGNNN1NJZjVJSndCbFVkQ1ZwdWFzWGl5WUJIMU1QV24tWkhHQVB0eUI4ZEtzLXIyby1pTlVzdnRCdEhKMXAtMTRJSHRUeFdTODRiZk95Ym5Ga1d4b3RqMkkwQm83SjcwRmlQOXRGaG5JVEdGVGIzbEtRZVJlalRWbGx1ZHFNbHJJQ1BRNXhybDV0RXZPSmFOb05Yd0JBMDhvU3hvblJZT1FSZUpRSjB0T2FjaFVUN2RR?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-06T23:10:24Z",
-     "source": "24-horas",
-     "title": "Atlético y Betis regalan duelo de locura; Real Madrid se aleja del liderato en La Liga",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEh4M1lRYTYzblc4bTFhME1TUmJQVUFnU1MwWm1ybXNlTS1vRndfYkViNmU2UU4tZGZrSWl2MjJSR2xuZTA4RXA4M0I4REhIbWtuT1VFWERUNTI2U2p4ajlPVkFtTmFlSV9Pc0N3UW5WOHZXN0w4Q0Vrd05WcjR0NFhPSDBlYWlLQmtmQ3pmQnUtT1loVWhGQm9CS1lheGtMcWFucU5uMjNjSnpBNVFz?oc=5"
+     "title": "El Real Betis regresa a Sevilla y Marc Bartra sigue \"en shock\": \"Ha sido épico\"",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeGJRTUktTnF0dXlaZHQ5dW9naFc1d3hvaktwbk92LTgtU3NzeTRKLV8wSm44dHBidC1PNFJtNWMwcVVDUzRncHZfeG9lVW5wWFNGclRHMXoyM25MT2tTRTU3RVZOS2tmMnpKT09fNEtLcFRnQkdZQzQ1RWJXQlhYanpVenQtcEozR2QwVWt5bnhyUWN5ei00VDRDUkRmNWZENlR3NDV2QjlYcnM3d0JxR3E2OEZ3ZWd5ZVdVMmxpM2o2V1VwOVUtOHpDcmJVMEU?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-06T23:10:00Z",
-     "source": "Chosunbiz",
-     "title": "Atlético lose 6-5 to Betis in 11-goal thriller as Lee Kang-in assists",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jZGtRQ19hSm5qcTFxVjdpNlN4ZHBBZ1hfb255Z3l1aEZtVDktWE92SVp6Yi1IdzRwNW1LMDhnLU5saV9LaXAxLWNQUUZIZ2lSRmwtZmJaQzYwV0VYeWdWbXBfMEtqX3dxNHFNTFRsY21nSHZCbE9TcmVuQkdTSWfSAZMBQVVfeXFMT2NkZ1pYX21DRWVVQno4a3Q5bWxTTjhfN0ljbGVySlpHMnY2c2Q5UDRWVlBtWnFGdkFGR0wzX2RycmMzbmxTREdFa3otYUhtdnVGUGxDTmNvY2VabEgyTk9za1BzMTBWZGdZVHJOYVZOcGNQVDNwQ2VjYzV6S3N1UVJvT2NiUmY5QnZxZXRUb3FhMWdv?oc=5"
+     "published": "2026-12-07T06:23:29Z",
+     "source": "blue News",
+     "title": "Crazy 11-Goal Thriller: Real Betis Celebrates Dramatic Victory Over Atlético Madrid",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZG1Za0I4S1YyMlN3NVYzZU5rUzJ2UVNHUERIVlNrTHVwVlFZY05ZR0d1LTdCUHVNZEZWZ2lvNWl0SW9BMnprbTdHQUpJdTcwSFA4ejRHUWZTbHRFUXpBWl9hR3FlYVZwZUxvY3p3R3YzMnRHcGs3alVCVVg1VEt0WnhoMkU0N3dsNzVOLVE0OV9jbkVaNnkyclVQbmhMRE9ocFgxV1pfZ1BfOC0zcmctaW5TNU5ZRVJMQjBZb2JCZVhVaVl6ek1XWXRRelpZaEE?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-06T23:06:30Z",
+     "published": "2026-12-07T06:00:22Z",
+     "source": "Al Jazeera",
+     "title": "Athletic Bilbao vs Real Madrid ends in draw as Atletico lose 6-5 to Betis",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDhHeGt6UUFvdzRJckxpaEhTUVIyTWY1X2Y2MFhyQWVkeWhncGxFdHB5OU4wYW16WThMY2ZaR1lOcUxGbEMxX1pWaThURkZ0dzdmcWY2STBaMGxWam9kNU1qb2NYLVAwZlV5NUFaVGtMMVJyMV9jOUhKeGgxSVJZS051RmJBT0VPNy1UaDB1VVJ6dDBmUTJfTWlfNU1MN3lwekx3dXUtVmJsT21WeDk5ZjhobzAwOGvSAbwBQVVfeXFMT19ZbHBtSUE2eWZZWV9CR29oMUxTSVhKZng3MVJ1N05rbEJLWmU0QVp2UnZONFdadThOeWZnd0d1c095dFp0cTkxTERNRWthN09WVk42QjNlTlpXYVZpejBIUWRpVjV2b2cyU0I3ZlRFeUYtSFFXTXgtbGxJLWJNdm52bWp6X3IzYzctMHZSQVB0Y0g4WXNoaUZwbkpvZndJb1lic0kwaWQ1T2dwdnlyTkZhdDRLWWpkS1UyX1o?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T05:50:52Z",
      "source": "조선일보",
-     "title": "Lee Kang-in Subbed Early as Atlético Madrid Falls 5-6 to Real Betis",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUTM4bDV0dVNqWUpoZlpaRFNhWUNGVXlnUkstTWxSLTdaNFNUMGJUVHBxZkVuOHNTR25wUzVXZ2RULS1BMmcxUDVBS0I0Sk1JM2d6THJFa2ppUklQT2JnS3NpLTY0YWJDY2dkMWNVWVU3VmlkRVhUeFgzN3lYQlZHejkzV21wUQ?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-06T23:02:58Z",
-     "source": "Muchodeporte",
-     "title": "Pellegrini explica la clave del 5-6: \"Este equipo sabe sobrepasar esos momentos complicados\"",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUdmd2xCY3EwSUh6YWN6UFI0eUFWN1ZsVWtDb1g4ZjgxTUttVmdOVEgwX2NmOWVPVFh6ZnFqeC05NVBHb3N0dWduOHJ1cDZldVFNVDhxZ2pOTGgxN2JnMVRzNVVjSkZ5ZF9aVTYzUmJUeFViRzduWjN5a0JpdWdtR05wbExaZHNuTXNnZVFOWGw3NG9WUW1hdm1Tc0oxTW9oNlV6Mlo2bWFOZjNPWEQ2MkNKbFYyRllzUXpQZ21sOUxSQmJ6VzRqSmRR?oc=5"
+     "title": "Isco Waits for Lee Kang-in After Real Betis Beats Atlético Madrid 6-5",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGhWZEdxUFdaS1pDczZienpBM1l5ZDFDMTFnOGVUTFBSVlEzTmNBVUhvUjQxREVwNmZzbURfVFFKeVJqVHBSd0U3X3R1Q2Z5eFFPZV9qMmIwUTFVZ25pU0hkdjd3MWp2NDE4Snc2S2QtUm4zWm45aEpUWE5WTGZaZzZyZHk5UQ?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-06T23:00:47Z",
-     "source": "RTE.ie",
-     "title": "Late, late Troy show saves Betis in 11-goal thriller",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQakJRMXJ5NkJNQkdyV3J2UlBKU1R0Y3dMeWZFVWEybVVXSHVGZk5PTFlnUVdKYVpXZjVJVzM5OW1fb05Xc2NRd1EyZV9BaTNVVVNFbFczTVJDU3FHdlM1V2t4d0FZRGNhU2w5eXpOV3FUMnc3WFJ6UWJEVkk1TFV6azJvN1JTaDNZU2ktbVZsNmlfazBNLXcyUk5kaWxjUFAweDBEeg?oc=5"
+     "published": "2026-12-07T05:40:08Z",
+     "source": "شبكة تواصل الإخبارية",
+     "title": "'I feel euphoria!' - Morocco winger Abde Ezzalzouli nets stoppage-time winner as Real Betis stun Atletico Madrid in crazy 6-5 La Liga clash",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92cWdTenByLWtyLXhvekRxRmZUMldDWlBzWmd5VlpqS2t0aUlfOFBMQ044blVQYzJ2ZE1xWUJSVUZkNEJIb0ZDc3RXSmtXbHdITWln?oc=5"
     },
     {
-     "lang": "es",
-     "published": "2026-12-06T23:00:15Z",
-     "source": "El Correo de Andalucía",
-     "title": "Manuel Pellegrini felicita al Atlético de Madrid y a Simeone: \"Realmente ninguno merecía perder, hace tiempo que no veía un partido de esta categoría\"",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLVI4MHA5VVZ6bWFSMDRXaEJscnBHTzIzNlE4YTlNbW1wWG9SanVLRmFLVURGMmxvWGQ4emI0ZmxJWUMtZzkxS3hLX3U5TTV3S1pxOE1LODJDdzNOUWFLa0hlNFJVbnNURFY0TW5PNHpCaXRqRmRIZXJudHdyOHlDZFB1MzRvbzN0UllGT1lXc29ZOXRWRWNJbWhKOFNCenFlajhWa9IBqgFBVV95cUxOZ283QW4zNUZkdWotTG1JSHVHMFVzU2FENFdpM3NEVDNtcGpGLVRHQjVZM3laMmdIb0Q2QVhJbmJsc2RpSWtkeFVaZW1URVBWazBRYjJNUnU1anFacnNOeHBTS1h5R0hjMjNKVjVyYkpsVzdPcEstWm9XajBfNW1Vd0VNeFRDaHlkLVNrWW1PTGlRQWNud2NCZlZ3Yy1uZ1lFdDRINmp0TlgwQQ?oc=5"
+     "lang": "en",
+     "published": "2026-12-07T05:13:57Z",
+     "source": "شبكة تواصل الإخبارية",
+     "title": "'We had no structure!' - Diego Simeone slams Atletico Madrid 'disorganisation' after crazy 6-5 Real Betis defeat leaves side 11 points off Barca",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvYnVYbWgwX0R4WHFxY280WVc3b28xSnlabEUxTHZzSHp1d1pfSFYyQlA5OF9Gb05hMkhXeGNkc0lPbWVvS28yM0FpYzczOW1yZHlv?oc=5"
     },
     {
-     "lang": "es",
-     "published": "2026-12-06T22:55:25Z",
-     "source": "El Desmarque",
-     "title": "Simeone señala hasta cuatro veces el gran error del Atlético en la locura con el Betis: \"No nos había pasado nunca\"",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVFYydExlbzNnTlJfNmRGQnB3bTVhdjhncC1KSzJ1TEI2eEx2RVNpdU1sX3dJWnUwM0dUbG84LUhzbFZqRERWUXJhQTJCWjBkTFVRdV9jdC1SalMzVmNYekR1Um5yTHRfaV9tMkx0eFc2am9hZHpoR19vMFFiaUw4Z1p6akhqalRfdGc2NFlxMlVQRTcyTFh6c2ZleVIwbW5PeDVNVmpYclFmVW54aGJqZlN6QXhYUXdFcDJQenJQOWgyd1gz?oc=5"
+     "lang": "en",
+     "published": "2026-12-07T04:48:00Z",
+     "source": "懂球帝",
+     "title": "Real Betis beat Atletico Madrid 6-5 as La Liga sees first such score in 75 years",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81aUJfWVY1RUhjYjRTbi13RXhVdUlkOTJaRmtnNVcxV19uV2dsWVpXdzZDS3RKUWFvV2lwTmJsOS04bTFKTjU3UjBrWURENjA?oc=5"
     },
     {
-     "lang": "es",
-     "published": "2026-12-06T22:54:14Z",
-     "source": "Muchodeporte",
-     "title": "El videoblog de Javier León tras el histórico asalto al Metropolitano: \"Oioioioioioi\"",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVEUxalcyQ3NUR2ljODZ4TnNOT2g1LTZPWjBQSnc4bl92bjFJOGZoSG1qOWptTjFMcEJPQjVJa2FlSDhkdFFDVkg1a2gxa3Jkdy1MZHB2OUUybDlfdmoxaWhHbkZIbjVNdmIwLTAyaFdkTnJnNGFSRU9sQ3daMDZQaWRTS1FEc053UGhJbmJ0aThRWGoxNHF4LW10dGdCcW1hVkVrUGZJWU1pcnJ6TENwWG9OV2pCcmFaejJtaVhraU0?oc=5"
+     "lang": "en",
+     "published": "2026-12-07T04:48:00Z",
+     "source": "懂球帝",
+     "title": "Simeone admits Atletico chaos after 5-6 Real Betis defeat, La Liga's first such score in 75 years",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01YjJWcjVsVHhkR0l1WXRpeC11NWJPOTg5N181aUFqRnFKSm0yRnd4Y0E4Qi16ZnE2Ni1heXJyRFJSeHlJd1FxSUxQekc5ekk?oc=5"
     },
     {
-     "lang": "es",
-     "published": "2026-12-06T22:54:01Z",
-     "source": "Cadena SER",
-     "title": "Los goles del Atlético de Madrid 5-6 Real Betis | Partido para la historia",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xVE9DTUNxbWpGTFVZeEN5RjlEQTlvbGlXX2l5RTE0OTlhaGE0cEhpWmpCMkJ1RzhLTEJ0anFCaUFST19haHo2a09SeXZmdmk5RDJyQQ?oc=5"
+     "lang": "en",
+     "published": "2026-12-07T04:17:48Z",
+     "source": "365Scores",
+     "title": "Atletico Madrid 5 - 6 Real Betis (12/06) - Game Report",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3FGQ3dKWUU1TGxzQVg2eFpNMTVWcUhVdnAyYXQ3dnNoOG1Cb0hXUUZIYzBMRXZpU3ZmN0ZVNzQwRVprenQyemNtVkV3RUhINnlxMHNVNnVJbUE1YlRSWGhSd3U5c2l1NTlnUDVadktucVQ3Tmhua3dxSVlXamRKalFPOXllR3NzWTRYLUtRVXFEcVV2LWRSTHhZaHRiYVViTWc?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T04:07:00Z",
+     "source": "Modern Ghana",
+     "title": "La Liga: Real Betis score 99th minute winner at Atletico Madrid in 6-5 thriller",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWJiZzl2VDlJTWFxTWxuZ0oxQWNVdl8yczhndjBrc3FoSFBFeVd2c0VaeHhLSTlRVW16Mm4zdE1ZZ2hyM295UW04WVIzZUpRc1NJaWp0aEYxLWIxc0hjcGU2ek9Fa0NoSzk3MGZ1V3M4bTB2Q2ZmazdRLXFXSUhFbnhkV0FUZ3JBMDhSY05UamtNWTFGT1JLQtIBmAFBVV95cUxNdWJiZzl2VDlJTWFxTWxuZ0oxQWNVdl8yczhndjBrc3FoSFBFeVd2c0VaeHhLSTlRVW16Mm4zdE1ZZ2hyM295UW04WVIzZUpRc1NJaWp0aEYxLWIxc0hjcGU2ek9Fa0NoSzk3MGZ1V3M4bTB2Q2ZmazdRLXFXSUhFbnhkV0FUZ3JBMDhSY05UamtNWTFGT1JLQg?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-07T04:03:00Z",
+     "source": "懂球帝",
+     "title": "Troy Parrott equalises in 85th as Real Betis beat Atletico Madrid 6-5",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZMVBVQUplLWhBWHZuSDFhenJaQ2N3VFlmQlk4elpoTWhIaklzREI1UEV2bzllWGFIQmdIMzRxU25XekZuejJyWWIwNzlzdms?oc=5"
     }
    ],
    "label": "Real Betis"

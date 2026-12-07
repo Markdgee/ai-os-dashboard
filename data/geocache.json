@@ -90,6 +90,12 @@
    "src": "nominatim",
    "ts": "2026-12-06T17:49:01Z"
   },
+  "newest nasa sun photo||": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-07T08:54:46Z"
+  },
   "rabat|morocco|": {
    "lat": 34.0132,
    "lon": -6.8326,

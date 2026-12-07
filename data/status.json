@@ -1,35 +1,35 @@
 {
- "last_run_at": "2026-12-07T00:08:44Z",
- "run_url": "https://github.com/Markdgee/ai-os-dashboard/actions/runs/47720403559",
+ "last_run_at": "2026-12-07T08:54:46Z",
+ "run_url": "https://github.com/Markdgee/ai-os-dashboard/actions/runs/47784737424",
  "schema": 1,
  "sections": {
   "ai_news": {
    "error": null,
-   "last_success_at": "2026-12-07T00:08:44Z",
+   "last_success_at": "2026-12-07T08:54:46Z",
    "ok": true,
    "source_used": "techcrunch+verge+ars"
   },
   "arsenal": {
    "error": null,
-   "last_success_at": "2026-12-07T00:08:44Z",
+   "last_success_at": "2026-12-07T08:54:46Z",
    "ok": true,
    "source_used": "bbc+gnews"
   },
   "betis": {
    "error": null,
-   "last_success_at": "2026-12-07T00:08:44Z",
+   "last_success_at": "2026-12-07T08:54:46Z",
    "ok": true,
    "source_used": "gnews"
   },
   "bitcoin": {
    "error": null,
-   "last_success_at": "2026-12-07T00:08:44Z",
+   "last_success_at": "2026-12-07T08:54:46Z",
    "ok": true,
    "source_used": "coingecko"
   },
   "oil": {
    "error": null,
-   "last_success_at": "2026-12-07T00:08:44Z",
+   "last_success_at": "2026-12-07T08:54:46Z",
    "ok": true,
    "source_used": "yahoo"
   },
@@ -38,15 +38,15 @@
    "geocode": {
     "mapped": 13,
     "nominatim_calls": 0,
-    "unmapped": 24
+    "unmapped": 26
    },
-   "last_success_at": "2026-12-07T00:08:44Z",
+   "last_success_at": "2026-12-07T08:54:46Z",
    "ok": true,
    "source_used": "ufosightingsdaily"
   },
   "weather": {
    "error": null,
-   "last_success_at": "2026-12-07T00:08:44Z",
+   "last_success_at": "2026-12-07T08:54:46Z",
    "ok": true,
    "source_used": "open-meteo"
   }
