@@ -1,6 +1,90 @@
 {
- "generated_at": "2026-12-07T00:08:44Z",
+ "generated_at": "2026-12-07T22:46:57Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-07T21:23:35Z",
+   "source": "TechCrunch",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-07T20:00:00Z",
+   "source": "TechCrunch",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-07T19:02:43Z",
+   "source": "Ars Technica",
+   "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+   "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-07T18:26:12Z",
+   "source": "The Verge",
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-07T17:52:54Z",
+   "source": "Ars Technica",
+   "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+   "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-07T16:00:39Z",
+   "source": "Ars Technica",
+   "title": "Ars Live: How to make sure AI benefits society",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-07T15:47:33Z",
+   "source": "TechCrunch",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-07T14:27:44Z",
+   "source": "Ars Technica",
+   "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+   "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-07T14:09:15Z",
+   "source": "TechCrunch",
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-07T14:00:00Z",
+   "source": "TechCrunch",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-07T13:00:00Z",
+   "source": "TechCrunch",
+   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-07T12:30:00Z",
+   "source": "The Verge",
+   "title": "Welcome to the age of AI paranoia",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+  },
   {
    "lang": "en",
    "published": "2026-12-06T21:42:49Z",
@@ -12,7 +96,7 @@
    "lang": "en",
    "published": "2026-12-06T21:03:40Z",
    "source": "TechCrunch",
-   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
   },
   {
@@ -122,94 +206,10 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-04T19:48:39Z",
-   "source": "Ars Technica",
-   "title": "Ars Live: How to make sure AI benefits society",
-   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-04T18:52:15Z",
    "source": "TechCrunch",
    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-04T18:45:03Z",
-   "source": "The Verge",
-   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-04T13:57:34Z",
-   "source": "The Verge",
-   "title": "DoorDash systems were hacked using ‘automated AI tools’",
-   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-04T13:00:00Z",
-   "source": "TechCrunch",
-   "title": "The biggest obstacle to runaway AI is paying for compute",
-   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-04T12:00:00Z",
-   "source": "The Verge",
-   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-04T00:35:52Z",
-   "source": "TechCrunch",
-   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-04T00:14:12Z",
-   "source": "TechCrunch",
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-03T23:15:00Z",
-   "source": "The Verge",
-   "title": "Silicon Valley, is this your king?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-03T22:59:14Z",
-   "source": "The Verge",
-   "title": "Rumors of the encryption AI apocalypse keep coming",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-03T22:22:38Z",
-   "source": "TechCrunch",
-   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-03T21:38:30Z",
-   "source": "Ars Technica",
-   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-03T19:59:55Z",
-   "source": "TechCrunch",
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
   }
  ],
  "schema": 1
