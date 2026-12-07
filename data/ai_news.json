@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-06T17:49:01Z",
+ "generated_at": "2026-12-07T00:08:44Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-06T21:42:49Z",
+   "source": "TechCrunch",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-06T21:03:40Z",
+   "source": "TechCrunch",
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-06T20:29:22Z",
+   "source": "TechCrunch",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-06T19:11:59Z",
+   "source": "The Verge",
+   "title": "Apple could build an App Store for AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+  },
   {
    "lang": "en",
    "published": "2026-12-06T16:32:36Z",
@@ -178,38 +206,10 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-03T20:22:46Z",
-   "source": "The Verge",
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-03T19:59:55Z",
    "source": "TechCrunch",
    "title": "The most important indicator in AI hasn’t turned red yet",
    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-03T19:52:11Z",
-   "source": "TechCrunch",
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-03T18:39:06Z",
-   "source": "Ars Technica",
-   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-03T17:36:34Z",
-   "source": "TechCrunch",
-   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
   }
  ],
  "schema": 1
