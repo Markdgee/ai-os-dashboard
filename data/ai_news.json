@@ -1,6 +1,188 @@
 {
- "generated_at": "2026-12-08T08:09:31Z",
+ "generated_at": "2026-12-08T20:50:20Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-08T20:32:13Z",
+   "source": "TechCrunch",
+   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T20:08:46Z",
+   "source": "TechCrunch",
+   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T19:53:50Z",
+   "source": "Ars Technica",
+   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T19:45:07Z",
+   "source": "TechCrunch",
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T19:44:47Z",
+   "source": "Ars Technica",
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T19:22:29Z",
+   "source": "Ars Technica",
+   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T18:21:20Z",
+   "source": "The Verge",
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T18:04:02Z",
+   "source": "TechCrunch",
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T18:00:00Z",
+   "source": "TechCrunch",
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T18:00:00Z",
+   "source": "The Verge",
+   "title": "Canva’s new AI agent can design across its entire platform",
+   "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T17:53:05Z",
+   "source": "Ars Technica",
+   "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+   "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T17:14:00Z",
+   "source": "Ars Technica",
+   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+   "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T17:00:38Z",
+   "source": "TechCrunch",
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T17:00:00Z",
+   "source": "TechCrunch",
+   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T17:00:00Z",
+   "source": "The Verge",
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T16:00:00Z",
+   "source": "TechCrunch",
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T16:00:00Z",
+   "source": "TechCrunch",
+   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+   "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T16:00:00Z",
+   "source": "The Verge",
+   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+   "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T15:47:40Z",
+   "source": "TechCrunch",
+   "title": "Nvidia keeps finding out about chip diversion from journalists",
+   "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T15:41:08Z",
+   "source": "TechCrunch",
+   "title": "Roblox brings its AI game creation tool Build to the US",
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T15:01:22Z",
+   "source": "TechCrunch",
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T14:30:39Z",
+   "source": "Ars Technica",
+   "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T14:00:00Z",
+   "source": "TechCrunch",
+   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T13:35:49Z",
+   "source": "The Verge",
+   "title": "The Verge’s 2026 in review",
+   "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T11:35:34Z",
+   "source": "The Verge",
+   "title": "New York Times sues SpaceX over Grok copyright infringement",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-08T11:00:00Z",
+   "source": "TechCrunch",
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+  },
   {
    "lang": "en",
    "published": "2026-12-07T23:21:34Z",
@@ -28,188 +210,6 @@
    "source": "Ars Technica",
    "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
    "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-07T18:26:12Z",
-   "source": "The Verge",
-   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-07T17:52:54Z",
-   "source": "Ars Technica",
-   "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-   "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-07T16:00:39Z",
-   "source": "Ars Technica",
-   "title": "Ars Live: How to make sure AI benefits society",
-   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-07T15:47:33Z",
-   "source": "TechCrunch",
-   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-07T14:27:44Z",
-   "source": "Ars Technica",
-   "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-   "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-07T14:09:15Z",
-   "source": "TechCrunch",
-   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-07T14:00:00Z",
-   "source": "TechCrunch",
-   "title": "Cohere updates its open source transcription model, launches a nano version",
-   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-07T13:00:00Z",
-   "source": "TechCrunch",
-   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-07T12:30:00Z",
-   "source": "The Verge",
-   "title": "Welcome to the age of AI paranoia",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-06T21:42:49Z",
-   "source": "TechCrunch",
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-06T21:03:40Z",
-   "source": "TechCrunch",
-   "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-06T20:29:22Z",
-   "source": "TechCrunch",
-   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-06T19:11:59Z",
-   "source": "The Verge",
-   "title": "Apple could build an App Store for AI agents",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-06T16:32:36Z",
-   "source": "TechCrunch",
-   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-06T16:21:15Z",
-   "source": "The Verge",
-   "title": "YouTube is demonetizing AI music",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-05T22:46:47Z",
-   "source": "The Verge",
-   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-05T20:22:40Z",
-   "source": "TechCrunch",
-   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-05T19:49:32Z",
-   "source": "The Verge",
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-05T18:51:03Z",
-   "source": "TechCrunch",
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-05T16:45:11Z",
-   "source": "TechCrunch",
-   "title": "Jensen Huang does not recall",
-   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-05T15:00:00Z",
-   "source": "The Verge",
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-05T01:29:08Z",
-   "source": "TechCrunch",
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-05T00:14:47Z",
-   "source": "TechCrunch",
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-04T22:07:35Z",
-   "source": "TechCrunch",
-   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-04T21:02:42Z",
-   "source": "TechCrunch",
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-04T20:37:49Z",
-   "source": "Ars Technica",
-   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
   }
  ],
  "schema": 1
