@@ -1,6 +1,104 @@
 {
- "generated_at": "2026-12-09T05:38:56Z",
+ "generated_at": "2026-12-09T20:43:51Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-09T20:04:30Z",
+   "source": "TechCrunch",
+   "title": "AI’s Jevons paradox may be losing steam",
+   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T19:00:00Z",
+   "source": "TechCrunch",
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T18:20:18Z",
+   "source": "The Verge",
+   "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+   "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T17:50:19Z",
+   "source": "TechCrunch",
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T17:47:47Z",
+   "source": "TechCrunch",
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T17:34:17Z",
+   "source": "The Verge",
+   "title": "The transition to post-quantum cryptography is urgent but confusing",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T17:00:00Z",
+   "source": "TechCrunch",
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T16:30:00Z",
+   "source": "TechCrunch",
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T15:25:26Z",
+   "source": "TechCrunch",
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T14:30:00Z",
+   "source": "TechCrunch",
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T14:30:00Z",
+   "source": "The Verge",
+   "title": "Google is rolling out its Gemini AI agent for work",
+   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T14:00:00Z",
+   "source": "TechCrunch",
+   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T12:00:00Z",
+   "source": "TechCrunch",
+   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-09T12:00:00Z",
+   "source": "The Verge",
+   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+  },
   {
    "lang": "en",
    "published": "2026-12-08T23:54:44Z",
@@ -12,7 +110,7 @@
    "lang": "en",
    "published": "2026-12-08T23:06:51Z",
    "source": "TechCrunch",
-   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
   },
   {
@@ -112,104 +210,6 @@
    "source": "Ars Technica",
    "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
    "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T17:00:38Z",
-   "source": "TechCrunch",
-   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T17:00:00Z",
-   "source": "TechCrunch",
-   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T17:00:00Z",
-   "source": "The Verge",
-   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T16:00:00Z",
-   "source": "TechCrunch",
-   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-   "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T16:00:00Z",
-   "source": "TechCrunch",
-   "title": "Nori launches an AI agent to help families manage their everyday lives",
-   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T16:00:00Z",
-   "source": "The Verge",
-   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-   "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T15:47:40Z",
-   "source": "TechCrunch",
-   "title": "Nvidia keeps finding out about chip diversion from journalists",
-   "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T15:41:08Z",
-   "source": "TechCrunch",
-   "title": "Roblox brings its AI game-creation tool Build to the US",
-   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T15:01:22Z",
-   "source": "TechCrunch",
-   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T14:30:39Z",
-   "source": "Ars Technica",
-   "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
-   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T14:00:00Z",
-   "source": "TechCrunch",
-   "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
-   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T13:35:49Z",
-   "source": "The Verge",
-   "title": "The Verge’s 2026 in review",
-   "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T11:35:34Z",
-   "source": "The Verge",
-   "title": "New York Times sues SpaceX over Grok copyright infringement",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T11:00:00Z",
-   "source": "TechCrunch",
-   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
   }
  ],
  "schema": 1
