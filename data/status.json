@@ -1,35 +1,35 @@
 {
- "last_run_at": "2026-12-10T09:30:01Z",
- "run_url": "https://github.com/Markdgee/ai-os-dashboard/actions/runs/48515115142",
+ "last_run_at": "2026-12-11T02:53:10Z",
+ "run_url": "https://github.com/Markdgee/ai-os-dashboard/actions/runs/48701591818",
  "schema": 1,
  "sections": {
   "ai_news": {
    "error": null,
-   "last_success_at": "2026-12-10T09:30:01Z",
+   "last_success_at": "2026-12-11T02:53:10Z",
    "ok": true,
    "source_used": "techcrunch+verge+ars"
   },
   "arsenal": {
    "error": null,
-   "last_success_at": "2026-12-10T09:30:01Z",
+   "last_success_at": "2026-12-11T02:53:10Z",
    "ok": true,
    "source_used": "bbc+gnews"
   },
   "betis": {
    "error": null,
-   "last_success_at": "2026-12-10T09:30:01Z",
+   "last_success_at": "2026-12-11T02:53:10Z",
    "ok": true,
    "source_used": "gnews"
   },
   "bitcoin": {
    "error": null,
-   "last_success_at": "2026-12-10T09:30:01Z",
+   "last_success_at": "2026-12-11T02:53:10Z",
    "ok": true,
    "source_used": "coingecko"
   },
   "oil": {
    "error": null,
-   "last_success_at": "2026-12-10T09:30:01Z",
+   "last_success_at": "2026-12-11T02:53:10Z",
    "ok": true,
    "source_used": "yahoo"
   },
@@ -40,13 +40,13 @@
     "nominatim_calls": 0,
     "unmapped": 28
    },
-   "last_success_at": "2026-12-10T09:30:01Z",
+   "last_success_at": "2026-12-11T02:53:10Z",
    "ok": true,
    "source_used": "ufosightingsdaily"
   },
   "weather": {
    "error": null,
-   "last_success_at": "2026-12-10T09:30:01Z",
+   "last_success_at": "2026-12-11T02:53:10Z",
    "ok": true,
    "source_used": "open-meteo"
   }

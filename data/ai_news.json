@@ -1,6 +1,125 @@
 {
- "generated_at": "2026-12-10T09:30:01Z",
+ "generated_at": "2026-12-11T02:53:10Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-11T00:55:42Z",
+   "source": "TechCrunch",
+   "title": "Nvidia’s stock gives back its Huang bump entirely",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T21:59:56Z",
+   "source": "The Verge",
+   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T21:28:16Z",
+   "source": "The Verge",
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T21:20:03Z",
+   "source": "TechCrunch",
+   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T21:14:59Z",
+   "source": "TechCrunch",
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T19:48:22Z",
+   "source": "Ars Technica",
+   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T19:29:32Z",
+   "source": "The Verge",
+   "title": "Google’s new Gemini transcription models are built right into the app",
+   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T18:49:39Z",
+   "source": "TechCrunch",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T17:37:01Z",
+   "source": "The Verge",
+   "title": "Cryptography for normies",
+   "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T17:25:57Z",
+   "source": "Ars Technica",
+   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T16:39:55Z",
+   "source": "TechCrunch",
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T16:00:00Z",
+   "source": "TechCrunch",
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T15:20:13Z",
+   "source": "TechCrunch",
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T15:00:00Z",
+   "source": "The Verge",
+   "title": "Meet the man who designed Anthropic’s wild corporate structure",
+   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T14:58:02Z",
+   "source": "TechCrunch",
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T14:00:00Z",
+   "source": "The Verge",
+   "title": "I wore Google’s trendy new AI glasses for a week",
+   "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-10T13:00:00Z",
+   "source": "TechCrunch",
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+  },
   {
    "lang": "en",
    "published": "2026-12-10T02:00:00Z",
@@ -91,125 +210,6 @@
    "source": "TechCrunch",
    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T17:47:47Z",
-   "source": "TechCrunch",
-   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T17:34:17Z",
-   "source": "The Verge",
-   "title": "The transition to post-quantum cryptography is urgent but confusing",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T17:00:00Z",
-   "source": "TechCrunch",
-   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T16:30:00Z",
-   "source": "TechCrunch",
-   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T15:25:26Z",
-   "source": "TechCrunch",
-   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T14:30:00Z",
-   "source": "TechCrunch",
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T14:30:00Z",
-   "source": "The Verge",
-   "title": "Google is rolling out its Gemini AI agent for work",
-   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T14:00:00Z",
-   "source": "TechCrunch",
-   "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
-   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T12:00:00Z",
-   "source": "TechCrunch",
-   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T12:00:00Z",
-   "source": "The Verge",
-   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T23:54:44Z",
-   "source": "TechCrunch",
-   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T23:06:51Z",
-   "source": "TechCrunch",
-   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T21:31:00Z",
-   "source": "The Verge",
-   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T20:32:13Z",
-   "source": "TechCrunch",
-   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T19:53:50Z",
-   "source": "Ars Technica",
-   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-   "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T19:44:47Z",
-   "source": "Ars Technica",
-   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-08T19:40:46Z",
-   "source": "The Verge",
-   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
   }
  ],
  "schema": 1
