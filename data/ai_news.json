@@ -1,6 +1,69 @@
 {
- "generated_at": "2026-12-11T02:53:10Z",
+ "generated_at": "2026-12-11T19:22:34Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-11T19:00:00Z",
+   "source": "The Verge",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-11T16:10:27Z",
+   "source": "TechCrunch",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-11T16:05:06Z",
+   "source": "TechCrunch",
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-11T15:59:27Z",
+   "source": "TechCrunch",
+   "title": "Jensen Huang had another bad day in Congress",
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-11T15:00:00Z",
+   "source": "The Verge",
+   "title": "The minimalist phones are starting to figure it out",
+   "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-11T13:00:00Z",
+   "source": "The Verge",
+   "title": "Meta’s Muse Charm is a little too cute",
+   "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-11T13:00:00Z",
+   "source": "The Verge",
+   "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-11T09:07:13Z",
+   "source": "The Verge",
+   "title": "After outcry, Chamberlain decides it doesn’t own your data",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-11T07:41:20Z",
+   "source": "TechCrunch",
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+  },
   {
    "lang": "en",
    "published": "2026-12-11T00:55:42Z",
@@ -108,13 +171,6 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-10T14:00:00Z",
-   "source": "The Verge",
-   "title": "I wore Google’s trendy new AI glasses for a week",
-   "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-10T13:00:00Z",
    "source": "TechCrunch",
    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
@@ -136,13 +192,6 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-09T23:19:04Z",
-   "source": "The Verge",
-   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-09T22:26:39Z",
    "source": "TechCrunch",
    "title": "Former product chief at X launches trust infrastructure startup called Foil",
@@ -161,55 +210,6 @@
    "source": "TechCrunch",
    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T21:17:22Z",
-   "source": "TechCrunch",
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T21:15:28Z",
-   "source": "Ars Technica",
-   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T20:53:13Z",
-   "source": "TechCrunch",
-   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T20:04:30Z",
-   "source": "TechCrunch",
-   "title": "AI’s Jevons paradox may be losing steam",
-   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T19:00:00Z",
-   "source": "TechCrunch",
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T18:20:18Z",
-   "source": "The Verge",
-   "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-   "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T17:50:19Z",
-   "source": "TechCrunch",
-   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
   }
  ],
  "schema": 1
