@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-12T10:18:05Z",
+ "generated_at": "2026-12-13T02:17:47Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-12T20:50:56Z",
+   "source": "TechCrunch",
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-12T19:13:02Z",
+   "source": "The Verge",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-12T18:00:00Z",
+   "source": "TechCrunch",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-12T17:27:55Z",
+   "source": "TechCrunch",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-12T17:24:57Z",
+   "source": "The Verge",
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-12T12:00:00Z",
+   "source": "The Verge",
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+  },
   {
    "lang": "en",
    "published": "2026-12-12T00:11:21Z",
@@ -101,13 +143,6 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-10T21:28:16Z",
-   "source": "The Verge",
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-10T21:20:03Z",
    "source": "TechCrunch",
    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
@@ -129,24 +164,10 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-10T19:29:32Z",
-   "source": "The Verge",
-   "title": "Google’s new Gemini transcription models are built right into the app",
-   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-10T18:49:39Z",
    "source": "TechCrunch",
    "title": "Gemini in Chrome can now automatically apply saved AI skills",
    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-10T17:37:01Z",
-   "source": "The Verge",
-   "title": "Cryptography for normies",
-   "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
   },
   {
    "lang": "en",
@@ -189,27 +210,6 @@
    "source": "TechCrunch",
    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-10T02:00:00Z",
-   "source": "TechCrunch",
-   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-10T00:38:14Z",
-   "source": "TechCrunch",
-   "title": "Nvidia just issued a slew of new warnings about problems with its business",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-09T22:26:39Z",
-   "source": "TechCrunch",
-   "title": "Former product chief at X launches trust infrastructure startup called Foil",
-   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
   }
  ],
  "schema": 1

@@ -48,6 +48,12 @@
    "src": "geonames",
    "ts": "2026-12-06T08:48:11Z"
   },
+  "dartford||gb": {
+   "lat": 51.4466,
+   "lon": 0.2142,
+   "src": "geonames",
+   "ts": "2026-12-13T02:17:47Z"
+  },
   "earths sun||": {
    "lat": null,
    "lon": null,
@@ -113,6 +119,12 @@
    "lon": 4.4792,
    "src": "geonames",
    "ts": "2026-12-01T19:30:12Z"
+  },
+  "southern taiwan during vacation||": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-13T02:17:47Z"
   },
   "trelew airport||ar": {
    "lat": null,
