@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-13T02:17:47Z",
+ "generated_at": "2026-12-13T16:38:46Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-13T16:00:00Z",
+   "source": "TechCrunch",
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-13T15:00:00Z",
+   "source": "TechCrunch",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+  },
   {
    "lang": "en",
    "published": "2026-12-12T20:50:56Z",
@@ -196,20 +210,6 @@
    "source": "TechCrunch",
    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-10T14:58:02Z",
-   "source": "TechCrunch",
-   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-10T13:00:00Z",
-   "source": "TechCrunch",
-   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
   }
  ],
  "schema": 1
