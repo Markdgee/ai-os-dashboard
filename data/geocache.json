@@ -102,6 +102,12 @@
    "src": "miss",
    "ts": "2026-12-07T08:54:46Z"
   },
+  "pimpri-chinchwad||in": {
+   "lat": 18.6187,
+   "lon": 73.8037,
+   "src": "geonames",
+   "ts": "2026-12-14T07:01:54Z"
+  },
   "rabat|morocco|": {
    "lat": 34.0132,
    "lon": -6.8326,
@@ -125,6 +131,12 @@
    "lon": null,
    "src": "miss",
    "ts": "2026-12-13T02:17:47Z"
+  },
+  "toluca airport||mx": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-14T07:01:54Z"
   },
   "trelew airport||ar": {
    "lat": null,
