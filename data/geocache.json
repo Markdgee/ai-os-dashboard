@@ -84,6 +84,18 @@
    "src": "geonames",
    "ts": "2026-12-02T16:05:18Z"
   },
+  "longueuil||ca": {
+   "lat": 45.5152,
+   "lon": -73.4682,
+   "src": "geonames",
+   "ts": "2026-12-15T03:31:41Z"
+  },
+  "nasa mars trek map||": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-15T03:31:41Z"
+  },
   "nasa||": {
    "lat": null,
    "lon": null,

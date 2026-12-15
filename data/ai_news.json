@@ -1,6 +1,111 @@
 {
- "generated_at": "2026-12-14T07:01:54Z",
+ "generated_at": "2026-12-15T03:31:41Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-15T00:46:47Z",
+   "source": "TechCrunch",
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T20:41:52Z",
+   "source": "TechCrunch",
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T19:38:11Z",
+   "source": "TechCrunch",
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T19:32:28Z",
+   "source": "TechCrunch",
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T19:00:00Z",
+   "source": "The Verge",
+   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T18:32:19Z",
+   "source": "The Verge",
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T18:16:12Z",
+   "source": "The Verge",
+   "title": "Apple is delaying Siri Recap and Live Rewind",
+   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T17:37:01Z",
+   "source": "The Verge",
+   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T17:00:04Z",
+   "source": "Ars Technica",
+   "title": "The free Gemini Agent begins rolling out in Gemini app today",
+   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T17:00:00Z",
+   "source": "TechCrunch",
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T17:00:00Z",
+   "source": "TechCrunch",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T17:00:00Z",
+   "source": "The Verge",
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T15:27:04Z",
+   "source": "The Verge",
+   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T15:00:00Z",
+   "source": "The Verge",
+   "title": "Stack Overflow’s boss insists it isn’t dying",
+   "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-14T12:00:59Z",
+   "source": "Ars Technica",
+   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
+  },
   {
    "lang": "en",
    "published": "2026-12-13T21:51:05Z",
@@ -19,8 +124,8 @@
    "lang": "en",
    "published": "2026-12-13T16:00:00Z",
    "source": "TechCrunch",
-   "title": "There’s more to the AI viking slop that’s circulating the internet",
-   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+   "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/"
   },
   {
    "lang": "en",
@@ -33,7 +138,7 @@
    "lang": "en",
    "published": "2026-12-12T20:50:56Z",
    "source": "TechCrunch",
-   "title": "Google may have paused its work with data labeling startup Mercor",
+   "title": "Google may have paused its work with data-labeling startup Mercor",
    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
   },
   {
@@ -80,24 +185,10 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-11T23:13:05Z",
-   "source": "The Verge",
-   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-11T20:57:05Z",
    "source": "TechCrunch",
    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-11T19:00:00Z",
-   "source": "The Verge",
-   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
   },
   {
    "lang": "en",
@@ -119,97 +210,6 @@
    "source": "TechCrunch",
    "title": "Jensen Huang had another bad day in Congress",
    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-11T15:00:00Z",
-   "source": "The Verge",
-   "title": "The minimalist phones are starting to figure it out",
-   "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-11T13:00:00Z",
-   "source": "The Verge",
-   "title": "Meta’s Muse Charm is a little too cute",
-   "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-11T13:00:00Z",
-   "source": "The Verge",
-   "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-11T09:07:13Z",
-   "source": "The Verge",
-   "title": "After outcry, Chamberlain decides it doesn’t own your data",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-11T07:41:20Z",
-   "source": "TechCrunch",
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-11T00:55:42Z",
-   "source": "TechCrunch",
-   "title": "Nvidia’s stock gives back its Huang bump entirely",
-   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-10T21:59:56Z",
-   "source": "The Verge",
-   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-10T21:20:03Z",
-   "source": "TechCrunch",
-   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-10T21:14:59Z",
-   "source": "TechCrunch",
-   "title": "Google engineer resigns over ‘reckless pace of AI development’",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-10T19:48:22Z",
-   "source": "Ars Technica",
-   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-10T18:49:39Z",
-   "source": "TechCrunch",
-   "title": "Gemini in Chrome can now automatically apply saved AI skills",
-   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-10T17:25:57Z",
-   "source": "Ars Technica",
-   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-10T16:39:55Z",
-   "source": "TechCrunch",
-   "title": "Instinct brings its AI agent to Google Messages with RCS support",
-   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
   }
  ],
  "schema": 1
