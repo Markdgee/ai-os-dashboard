@@ -1,11 +1,165 @@
 {
- "generated_at": "2026-12-15T03:31:41Z",
+ "generated_at": "2026-12-15T23:47:00Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-15T23:35:00Z",
+   "source": "TechCrunch",
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T21:45:14Z",
+   "source": "The Verge",
+   "title": "Gemini’s computer use is now free on Mac",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T21:34:10Z",
+   "source": "TechCrunch",
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T21:09:49Z",
+   "source": "The Verge",
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T20:49:47Z",
+   "source": "TechCrunch",
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T20:28:45Z",
+   "source": "TechCrunch",
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T19:48:51Z",
+   "source": "TechCrunch",
+   "title": "AI agents are running into a busywork problem",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T19:00:00Z",
+   "source": "The Verge",
+   "title": "AI is getting smarter — and better at hiding what it’s up to",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T18:49:20Z",
+   "source": "Ars Technica",
+   "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T18:46:25Z",
+   "source": "The Verge",
+   "title": "Muse AI now has a Windows app",
+   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T18:12:17Z",
+   "source": "The Verge",
+   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T18:00:31Z",
+   "source": "Ars Technica",
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T16:46:04Z",
+   "source": "The Verge",
+   "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T16:30:00Z",
+   "source": "The Verge",
+   "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T16:03:16Z",
+   "source": "The Verge",
+   "title": "Public’s new trading platform is built around AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T15:11:14Z",
+   "source": "TechCrunch",
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T14:00:00Z",
+   "source": "TechCrunch",
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T12:41:58Z",
+   "source": "TechCrunch",
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T12:24:20Z",
+   "source": "TechCrunch",
+   "title": "Claude now lets you create widgets on iOS and Android",
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "TechCrunch",
+   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T12:00:00Z",
+   "source": "The Verge",
+   "title": "In 2026, AI entertainment was still too sloppy for its own good",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T11:30:59Z",
+   "source": "The Verge",
+   "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software"
+  },
   {
    "lang": "en",
    "published": "2026-12-15T00:46:47Z",
    "source": "TechCrunch",
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
   },
   {
@@ -31,34 +185,6 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-14T19:00:00Z",
-   "source": "The Verge",
-   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-14T18:32:19Z",
-   "source": "The Verge",
-   "title": "Apple’s iOS 27.3 update expands Siri AI",
-   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-14T18:16:12Z",
-   "source": "The Verge",
-   "title": "Apple is delaying Siri Recap and Live Rewind",
-   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-14T17:37:01Z",
-   "source": "The Verge",
-   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-14T17:00:04Z",
    "source": "Ars Technica",
    "title": "The free Gemini Agent begins rolling out in Gemini app today",
@@ -80,136 +206,10 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-14T17:00:00Z",
-   "source": "The Verge",
-   "title": "Gemini AI is getting a Muse-like agentic makeover",
-   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-14T15:27:04Z",
-   "source": "The Verge",
-   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-14T15:00:00Z",
-   "source": "The Verge",
-   "title": "Stack Overflow’s boss insists it isn’t dying",
-   "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-14T12:00:59Z",
    "source": "Ars Technica",
    "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
    "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-13T21:51:05Z",
-   "source": "TechCrunch",
-   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-13T19:33:17Z",
-   "source": "TechCrunch",
-   "title": "Claude users’ biggest request is AI safety",
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-13T16:00:00Z",
-   "source": "TechCrunch",
-   "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-13T15:00:00Z",
-   "source": "TechCrunch",
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-12T20:50:56Z",
-   "source": "TechCrunch",
-   "title": "Google may have paused its work with data-labeling startup Mercor",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-12T19:13:02Z",
-   "source": "The Verge",
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-12T18:00:00Z",
-   "source": "TechCrunch",
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-12T17:27:55Z",
-   "source": "TechCrunch",
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-12T17:24:57Z",
-   "source": "The Verge",
-   "title": "OpenAI’s new water and power numbers are missing the big picture",
-   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-12T12:00:00Z",
-   "source": "The Verge",
-   "title": "AI fan films have none of their low-budget predecessors’ human charm",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-12T00:11:21Z",
-   "source": "TechCrunch",
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-11T20:57:05Z",
-   "source": "TechCrunch",
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-11T16:10:27Z",
-   "source": "TechCrunch",
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-11T16:05:06Z",
-   "source": "TechCrunch",
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-11T15:59:27Z",
-   "source": "TechCrunch",
-   "title": "Jensen Huang had another bad day in Congress",
-   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
   }
  ],
  "schema": 1
