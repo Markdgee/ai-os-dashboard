@@ -6,23 +6,17 @@
    "src": "nominatim",
    "ts": "2026-12-01T19:30:12Z"
   },
-  "airport||": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-01T19:30:12Z"
+  "bostwick|georgia|us": {
+   "lat": 33.7374,
+   "lon": -83.5145,
+   "src": "nominatim",
+   "ts": "2026-12-16T18:27:31Z"
   },
-  "bostwick|georgia|second cube appears": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-16T11:42:13Z"
-  },
-  "bottineau county|north dakota|us": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-02T16:05:18Z"
+  "bottineau|north dakota|us": {
+   "lat": 48.8272,
+   "lon": -100.4457,
+   "src": "nominatim",
+   "ts": "2026-12-16T18:27:31Z"
   },
   "buckeye|arizona|us": {
    "lat": 33.3703,
@@ -31,22 +25,16 @@
    "ts": "2026-12-05T10:36:44Z"
   },
   "cabo rojo||pr": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-04T18:59:28Z"
+   "lat": 18.087,
+   "lon": -67.1459,
+   "src": "nominatim",
+   "ts": "2026-12-16T18:29:22Z"
   },
-  "carlsbad state beach|california|us": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-03T18:08:44Z"
-  },
-  "center of crater|nasa photo|": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-01T19:30:12Z"
+  "carlsbad|california|us": {
+   "lat": 33.1581,
+   "lon": -117.3506,
+   "src": "geonames",
+   "ts": "2026-12-16T18:27:31Z"
   },
   "danbury|connecticut|us": {
    "lat": 41.3948,
@@ -60,17 +48,17 @@
    "src": "geonames",
    "ts": "2026-12-13T02:17:47Z"
   },
-  "earths sun||": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-01T19:30:12Z"
-  },
   "erie|pennsylvania|us": {
    "lat": 42.1292,
    "lon": -80.0851,
    "src": "geonames",
    "ts": "2026-12-01T19:30:12Z"
+  },
+  "fort bragg|california|us": {
+   "lat": 39.4437,
+   "lon": -123.8058,
+   "src": "nominatim",
+   "ts": "2026-12-16T18:27:31Z"
   },
   "hot springs|arkansas|us": {
    "lat": 34.5037,
@@ -96,35 +84,17 @@
    "src": "geonames",
    "ts": "2026-12-15T03:31:41Z"
   },
-  "nasa curiosity photo||": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-16T11:42:13Z"
-  },
-  "nasa mars trek map||": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-15T03:31:41Z"
-  },
-  "nasa||": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-01T19:30:12Z"
+  "madison|wisconsin|us": {
+   "lat": 43.0731,
+   "lon": -89.4012,
+   "src": "geonames",
+   "ts": "2026-12-16T18:27:31Z"
   },
   "needles|california|us": {
    "lat": 34.8383,
    "lon": -114.6039,
    "src": "nominatim",
    "ts": "2026-12-06T17:49:01Z"
-  },
-  "newest nasa sun photo||": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-07T08:54:46Z"
   },
   "nodaway|iowa|us": {
    "lat": 40.9368,
@@ -144,6 +114,12 @@
    "src": "geonames",
    "ts": "2026-12-03T18:08:44Z"
   },
+  "rabat||ma": {
+   "lat": 34.0132,
+   "lon": -6.8326,
+   "src": "geonames",
+   "ts": "2026-12-16T18:27:31Z"
+  },
   "rahway|new jersey|us": {
    "lat": 40.6082,
    "lon": -74.2776,
@@ -156,23 +132,17 @@
    "src": "geonames",
    "ts": "2026-12-01T19:30:12Z"
   },
-  "southern taiwan during vacation||": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-13T02:17:47Z"
+  "toluca||mx": {
+   "lat": 19.2879,
+   "lon": -99.6532,
+   "src": "geonames",
+   "ts": "2026-12-16T18:27:31Z"
   },
-  "toluca airport||mx": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-14T07:01:54Z"
-  },
-  "trelew airport||ar": {
-   "lat": null,
-   "lon": null,
-   "src": "miss",
-   "ts": "2026-12-04T09:49:31Z"
+  "trelew||ar": {
+   "lat": -43.249,
+   "lon": -65.305,
+   "src": "geonames",
+   "ts": "2026-12-16T18:27:31Z"
   },
   "twentynine palms|california|us": {
    "lat": 34.1356,
@@ -190,7 +160,8 @@
    "lat": null,
    "lon": null,
    "src": "miss",
-   "ts": "2026-12-06T08:48:11Z"
+   "ts": "2026-12-16T18:29:22Z",
+   "v": 3
   }
  },
  "schema": 1

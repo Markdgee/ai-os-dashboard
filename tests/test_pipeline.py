@@ -234,9 +234,15 @@ class PipelineTest(unittest.TestCase):
         self.assertEqual((rahway["lat"], rahway["geo_src"]), (40.6082, "geonames"))
         self.assertEqual(rahway["summary"], "An orb.")
         st = self.read("status.json")["sections"]["ufo"]["geocode"]
-        self.assertEqual(st, {"mapped": 1, "unmapped": 1, "nominatim_calls": 1})
+        # Nowhereville misses at city level and falls back to the Utah state centre.
+        self.assertEqual(st, {"mapped": 2, "unmapped": 0, "other": 0, "nominatim_calls": 1,
+                              "precision": {"city": 1, "region": 1, "country": 0}})
+        utah = next(s for s in ufo["sightings"] if "Nowhereville" in s["title"])
+        self.assertEqual((utah["geo_precision"], utah["geo_src"], utah["kind"]), ("region", "centroid", "sighting"))
+        self.assertEqual(rahway["geo_precision"], "city")
         gc = self.read("geocache.json")["entries"]
         self.assertEqual(gc["nowhereville|utah|us"]["src"], "miss")
+        self.assertEqual(gc["nowhereville|utah|us"]["v"], fetch.GEO_RULES_VERSION)
         # Second run: cached, zero Nominatim calls.
         CALLS.clear()
         self.run_main()

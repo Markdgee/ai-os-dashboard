@@ -39,10 +39,7 @@ REAL_TITLES = [
 
 NO_PLACE = [
     # (title, sighting_date)
-    ("Huge UFO With Sequence Of Lights Seen During FAA Ground Stop, West Virginia, Nov 13, 2026, "
-     "UAP Sighting News. VIDEO!!!", "2026-11-13"),
-    ("Five Alien Orbs Being Followed By Small Aircraft, Madison, Wisconsin, USA Nov 8, 2026, "
-     "UFO UAP Sighting News.", "2026-11-08"),
+    # (FAA Ground Stop / Madison titles now yield places: see test_ufo_places.py)
     ("Red TicTac UFO Passes NASA Gemini X Space Capsule, July 1966, UAP Sighting News. VIDEO!!!", None),
     ("Tomorrow In UFO History: Nov 9, 1979....Dechmont Woods Alien Assault: Forest Worker Dragged by "
      "Robotic Entities To UFO! UAP Sighting News.", None),

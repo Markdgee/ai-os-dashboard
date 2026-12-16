@@ -1,11 +1,13 @@
 {
- "generated_at": "2026-12-16T11:42:13Z",
+ "generated_at": "2026-12-16T18:29:22Z",
  "schema": 1,
  "sightings": [
   {
    "first_seen": "2026-12-16T11:42:13Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "bf089568b95a",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": {
@@ -23,8 +25,10 @@
   },
   {
    "first_seen": "2026-12-15T03:31:41Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "eaf05654227a",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": {
@@ -42,8 +46,10 @@
   },
   {
    "first_seen": "2026-12-15T03:31:41Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "46139f62df08",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": null,
@@ -56,8 +62,10 @@
   },
   {
    "first_seen": "2026-12-13T16:38:46Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "922dd1e51af4",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": null,
@@ -70,8 +78,10 @@
   },
   {
    "first_seen": "2026-12-13T16:38:46Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "a56f6c0e25bb",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": {
@@ -89,15 +99,17 @@
   },
   {
    "first_seen": "2026-12-13T02:17:47Z",
-   "geo_src": null,
+   "geo_precision": "country",
+   "geo_src": "centroid",
    "id": "4895020dfba5",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": 23.698,
+   "lon": 120.961,
    "place": {
-    "city": "Southern Taiwan During Vacation",
-    "country": null,
+    "city": null,
+    "country": "TW",
     "region": null,
-    "text": "Southern Taiwan During Vacation"
+    "text": "Taiwan"
    },
    "published": "2026-12-12T13:19:18Z",
    "raw_title": "UFO Researcher Makes Unexpected Discovery In Southern Taiwan During Vacation. UAP Sighting News.",
@@ -108,8 +120,10 @@
   },
   {
    "first_seen": "2026-12-09T20:43:51Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "b5d59fbf6d35",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": null,
@@ -122,15 +136,17 @@
   },
   {
    "first_seen": "2026-12-14T07:01:54Z",
-   "geo_src": null,
+   "geo_precision": "city",
+   "geo_src": "geonames",
    "id": "a4c86ed1e760",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": 19.2879,
+   "lon": -99.6532,
    "place": {
-    "city": "Toluca Airport",
+    "city": "Toluca",
     "country": "MX",
     "region": null,
-    "text": "Toluca Airport, Mexico"
+    "text": "Toluca, Mexico"
    },
    "published": "2026-12-14T03:51:54Z",
    "raw_title": "Fleet Of 15 Glowing UFOs Hover Near Toluca Airport, Mexico, Dec 8, 2026, UAP Sighting News.",
@@ -141,8 +157,10 @@
   },
   {
    "first_seen": "2026-12-07T08:54:46Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "2ae415e0378f",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": {
@@ -160,8 +178,10 @@
   },
   {
    "first_seen": "2026-12-07T08:54:46Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "a204864a5782",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": null,
@@ -174,8 +194,10 @@
   },
   {
    "first_seen": "2026-12-06T17:49:01Z",
+   "geo_precision": "city",
    "geo_src": "nominatim",
    "id": "28ea2187fcb8",
+   "kind": "sighting",
    "lat": 34.8383,
    "lon": -114.6039,
    "place": {
@@ -193,8 +215,10 @@
   },
   {
    "first_seen": "2026-12-16T11:42:13Z",
+   "geo_precision": "city",
    "geo_src": "nominatim",
    "id": "bf8ce8737371",
+   "kind": "sighting",
    "lat": 40.9368,
    "lon": -94.895,
    "place": {
@@ -212,8 +236,10 @@
   },
   {
    "first_seen": "2026-12-15T03:31:41Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "898d385757a7",
+   "kind": "sighting",
    "lat": 45.5152,
    "lon": -73.4682,
    "place": {
@@ -231,8 +257,10 @@
   },
   {
    "first_seen": "2026-12-05T10:36:44Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "5060ed4d2190",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": null,
@@ -245,8 +273,10 @@
   },
   {
    "first_seen": "2026-12-02T16:05:18Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "26808c83cdc7",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": null,
@@ -259,8 +289,10 @@
   },
   {
    "first_seen": "2026-12-02T16:05:18Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "bd81db67fcee",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": null,
@@ -273,8 +305,10 @@
   },
   {
    "first_seen": "2026-12-14T07:01:54Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "d3c925459be5",
+   "kind": "sighting",
    "lat": 18.6187,
    "lon": 73.8037,
    "place": {
@@ -292,10 +326,12 @@
   },
   {
    "first_seen": "2026-12-04T18:59:28Z",
-   "geo_src": null,
+   "geo_precision": "city",
+   "geo_src": "nominatim",
    "id": "15b7af80d844",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": 18.087,
+   "lon": -67.1459,
    "place": {
     "city": "Cabo Rojo",
     "country": "PR",
@@ -311,15 +347,17 @@
   },
   {
    "first_seen": "2026-12-16T11:42:13Z",
-   "geo_src": null,
+   "geo_precision": "city",
+   "geo_src": "nominatim",
    "id": "da12cfd0118a",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": 33.7374,
+   "lon": -83.5145,
    "place": {
     "city": "Bostwick",
-    "country": "Second Cube Appears",
+    "country": "US",
     "region": "Georgia",
-    "text": "Bostwick, Georgia, Second Cube Appears"
+    "text": "Bostwick, Georgia"
    },
    "published": "2026-12-16T02:19:05Z",
    "raw_title": "Rainbow Cube UFO Twists And Changes Colors Over Bostwick, Georgia, Second Cube Appears, Dec 1, 2026, UAP Sighting News.",
@@ -330,10 +368,12 @@
   },
   {
    "first_seen": "2026-12-08T08:09:31Z",
-   "geo_src": null,
+   "geo_precision": "country",
+   "geo_src": "centroid",
    "id": "21e0fecdaf41",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": 23.635,
+   "lon": -102.553,
    "place": {
     "city": null,
     "country": "MX",
@@ -349,16 +389,13 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "5d5366f8af38",
+   "kind": "sighting",
    "lat": null,
    "lon": null,
-   "place": {
-    "city": "Airport",
-    "country": null,
-    "region": null,
-    "text": "Airport"
-   },
+   "place": null,
    "published": "2026-11-26T14:20:31Z",
    "raw_title": "Orb Fleet Over Airport, May Explain Pilots Telling Passangers To Shut Windows. UFO Sighting News.",
    "sighting_date": null,
@@ -368,8 +405,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "8345e54899e0",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": null,
@@ -382,11 +421,18 @@
   },
   {
    "first_seen": "2026-12-15T03:31:41Z",
-   "geo_src": null,
+   "geo_precision": "city",
+   "geo_src": "nominatim",
    "id": "2b6211e796b3",
-   "lat": null,
-   "lon": null,
-   "place": null,
+   "kind": "sighting",
+   "lat": 39.4437,
+   "lon": -123.8058,
+   "place": {
+    "city": "Fort Bragg",
+    "country": "US",
+    "region": "California",
+    "text": "Fort Bragg, California"
+   },
    "published": "2026-12-15T02:11:58Z",
    "raw_title": "Huge Oval UFO Rises Out Of Ocean Off Fort Bragg, California, Five Lights Enter It, Nov 25, 2026, UAP Sighting News.",
    "sighting_date": "2026-11-25",
@@ -396,15 +442,17 @@
   },
   {
    "first_seen": "2026-12-04T09:49:31Z",
-   "geo_src": null,
+   "geo_precision": "city",
+   "geo_src": "geonames",
    "id": "09211c257424",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": -43.249,
+   "lon": -65.305,
    "place": {
-    "city": "Trelew Airport",
+    "city": "Trelew",
     "country": "AR",
     "region": null,
-    "text": "Trelew Airport, Argentina"
+    "text": "Trelew, Argentina"
    },
    "published": "2026-12-04T02:34:52Z",
    "raw_title": "Nine Lights In A Triangle Hover For Hours Over Trelew Airport, Argentina, Nov 25, 2026, UAP Sighting News.",
@@ -415,8 +463,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "7245fb9d55c4",
+   "kind": "sighting",
    "lat": 51.9225,
    "lon": 4.4792,
    "place": {
@@ -434,8 +484,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "d21f670fdefd",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": null,
@@ -448,8 +500,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "042f2e9d6a84",
+   "kind": "sighting",
    "lat": 42.563,
    "lon": -114.4609,
    "place": {
@@ -467,8 +521,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "3f484d49d556",
+   "kind": "sighting",
    "lat": 34.5037,
    "lon": -93.0552,
    "place": {
@@ -486,8 +542,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "733fc5cb561a",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": {
@@ -505,8 +563,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "13af0330618c",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": {
@@ -524,8 +584,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "a9172d056b6f",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": null,
@@ -538,8 +600,10 @@
   },
   {
    "first_seen": "2026-12-13T02:17:47Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "e3c0479217ce",
+   "kind": "sighting",
    "lat": 51.4466,
    "lon": 0.2142,
    "place": {
@@ -557,8 +621,10 @@
   },
   {
    "first_seen": "2026-12-06T08:48:11Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "64c9da0a7b51",
+   "kind": "sighting",
    "lat": 41.3948,
    "lon": -73.454,
    "place": {
@@ -576,8 +642,10 @@
   },
   {
    "first_seen": "2026-12-04T09:49:31Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "a35455e5cdb4",
+   "kind": "sighting",
    "lat": 39.0997,
    "lon": -94.5786,
    "place": {
@@ -595,8 +663,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": "city",
    "geo_src": "nominatim",
    "id": "0575da2c64aa",
+   "kind": "sighting",
    "lat": 51.651,
    "lon": 0.1187,
    "place": {
@@ -614,10 +684,12 @@
   },
   {
    "first_seen": "2026-12-06T08:48:11Z",
-   "geo_src": null,
+   "geo_precision": "region",
+   "geo_src": "centroid",
    "id": "c667331e2aba",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": 39.046,
+   "lon": -76.641,
    "place": {
     "city": "US Naval Academy",
     "country": "US",
@@ -633,8 +705,10 @@
   },
   {
    "first_seen": "2026-12-02T16:05:18Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "d59c322e85e2",
+   "kind": "sighting",
    "lat": 40.0379,
    "lon": -76.3055,
    "place": {
@@ -652,8 +726,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "d88ce790f48c",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": null,
@@ -666,8 +742,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "ab2740198724",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": {
@@ -685,11 +763,18 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
-   "geo_src": null,
+   "geo_precision": "region",
+   "geo_src": "centroid",
    "id": "0c3fc95a0e2a",
-   "lat": null,
-   "lon": null,
-   "place": null,
+   "kind": "sighting",
+   "lat": 38.598,
+   "lon": -80.455,
+   "place": {
+    "city": null,
+    "country": "US",
+    "region": "West Virginia",
+    "text": "West Virginia"
+   },
    "published": "2026-11-30T03:07:25Z",
    "raw_title": "Huge UFO With Sequence Of Lights Seen During FAA Ground Stop, West Virginia, Nov 13, 2026, UAP Sighting News. VIDEO!!!",
    "sighting_date": "2026-11-13",
@@ -699,8 +784,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "01ca0feca9d5",
+   "kind": "sighting",
    "lat": 42.1292,
    "lon": -80.0851,
    "place": {
@@ -718,8 +805,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "4cb9947d4411",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": {
@@ -737,15 +826,17 @@
   },
   {
    "first_seen": "2026-12-03T18:08:44Z",
-   "geo_src": null,
+   "geo_precision": "city",
+   "geo_src": "geonames",
    "id": "124cad3d6747",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": 33.1581,
+   "lon": -117.3506,
    "place": {
-    "city": "Carlsbad State Beach",
+    "city": "Carlsbad",
     "country": "US",
     "region": "California",
-    "text": "Carlsbad State Beach, California"
+    "text": "Carlsbad, California"
    },
    "published": "2026-12-03T02:01:28Z",
    "raw_title": "Shiny Sphere With Dark Underside Hovers Over Carlsbad State Beach, California, Nov 11, 2026, UAP Sighting News. VIDEO!!!",
@@ -756,8 +847,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "f60763d7f781",
+   "kind": "sighting",
    "lat": 40.6082,
    "lon": -74.2776,
    "place": {
@@ -775,14 +868,16 @@
   },
   {
    "first_seen": "2026-12-03T18:08:44Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "605759ce7214",
+   "kind": "sighting",
    "lat": 34.0132,
    "lon": -6.8326,
    "place": {
     "city": "Rabat",
-    "country": null,
-    "region": "Morocco",
+    "country": "MA",
+    "region": null,
     "text": "Rabat, Morocco"
    },
    "published": "2026-12-03T02:26:14Z",
@@ -794,8 +889,10 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
+   "geo_precision": null,
    "geo_src": null,
    "id": "5eabc3624c1b",
+   "kind": "other",
    "lat": null,
    "lon": null,
    "place": null,
@@ -808,11 +905,18 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
-   "geo_src": null,
+   "geo_precision": "city",
+   "geo_src": "geonames",
    "id": "ef3079ebd080",
-   "lat": null,
-   "lon": null,
-   "place": null,
+   "kind": "sighting",
+   "lat": 43.0731,
+   "lon": -89.4012,
+   "place": {
+    "city": "Madison",
+    "country": "US",
+    "region": "Wisconsin",
+    "text": "Madison, Wisconsin, USA"
+   },
    "published": "2026-11-09T14:34:31Z",
    "raw_title": "Five Alien Orbs Being Followed By Small Aircraft, Madison, Wisconsin, USA Nov 8, 2026, UFO UAP Sighting News.",
    "sighting_date": "2026-11-08",
@@ -822,15 +926,17 @@
   },
   {
    "first_seen": "2026-12-02T16:05:18Z",
-   "geo_src": null,
+   "geo_precision": "city",
+   "geo_src": "nominatim",
    "id": "191da30114f0",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": 48.8272,
+   "lon": -100.4457,
    "place": {
-    "city": "Bottineau County",
+    "city": "Bottineau",
     "country": "US",
     "region": "North Dakota",
-    "text": "Bottineau County, North Dakota"
+    "text": "Bottineau, North Dakota"
    },
    "published": "2026-12-02T07:50:57Z",
    "raw_title": "Orange Lights Appear, Dim And Move Erratically Over Bottineau County, North Dakota, Nov 6, 2026, UAP Sighting News. VIDEO!!!",
@@ -841,10 +947,12 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
-   "geo_src": null,
+   "geo_precision": "region",
+   "geo_src": "centroid",
    "id": "a249ac3597fa",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": 39.321,
+   "lon": -111.094,
    "place": {
     "city": null,
     "country": "US",
@@ -860,8 +968,10 @@
   },
   {
    "first_seen": "2026-12-05T10:36:44Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "94a465eda49f",
+   "kind": "sighting",
    "lat": 33.3703,
    "lon": -112.5838,
    "place": {
@@ -879,8 +989,10 @@
   },
   {
    "first_seen": "2026-12-05T10:36:44Z",
+   "geo_precision": "city",
    "geo_src": "geonames",
    "id": "8a7655f0b78d",
+   "kind": "sighting",
    "lat": 34.1356,
    "lon": -116.0542,
    "place": {
@@ -898,10 +1010,12 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
-   "geo_src": null,
+   "geo_precision": "country",
+   "geo_src": "centroid",
    "id": "fd9757c7bc87",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": 48.669,
+   "lon": 19.699,
    "place": {
     "city": null,
     "country": "SK",
@@ -917,10 +1031,12 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
-   "geo_src": null,
+   "geo_precision": "region",
+   "geo_src": "centroid",
    "id": "565aa3fe7d67",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": 39.321,
+   "lon": -111.094,
    "place": {
     "city": null,
     "country": "US",
@@ -936,10 +1052,12 @@
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
-   "geo_src": null,
+   "geo_precision": "region",
+   "geo_src": "centroid",
    "id": "b38f2366973c",
-   "lat": null,
-   "lon": null,
+   "kind": "sighting",
+   "lat": 40.417,
+   "lon": -82.907,
    "place": {
     "city": null,
     "country": "US",

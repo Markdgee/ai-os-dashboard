@@ -6,7 +6,7 @@ What it shows:
 
 - **Markets:** Bitcoin in EUR and USD (CoinGecko, with Kraken as fallback), and Brent and WTI oil (Yahoo Finance futures, with FRED daily spot as fallback).
 - **Dublin weather:** current conditions and a 4-day forecast (Open-Meteo).
-- **UFO sightings:** a Leaflet map and a list built from the UFO Sightings Daily blog feed. Places are parsed from post titles and geocoded with GeoNames, falling back to Nominatim. The section also links to MUFON, MUFON UFO Stalker, NUFORC and Enigma Labs.
+- **UFO sightings:** a clustered Leaflet map and a list built from the UFO Sightings Daily blog feed. Places are parsed from post titles and geocoded with GeoNames, then Nominatim. If the city can't be found, the pin goes to the state or country centre (`geo_precision`: `city` / `region` / `country`; centres are in `scripts/centroids.json`). Approximate pins are drawn hollow and dashed. Each post is classed as `kind: sighting` or `other` (space, NASA photos, archives, opinion). Only sightings are mapped; the others sit in a collapsed "Other UFO stories" list. In dark mode the OSM tiles are darkened with a CSS filter on the tile pane only. The section also links to MUFON, MUFON UFO Stalker, NUFORC and Enigma Labs.
 - **Football news:** Arsenal (BBC Sport and Google News) and Real Betis (Google News in English and Spanish).
 - **AI news:** TechCrunch AI, The Verge AI and Ars Technica AI, merged and de-duplicated.
 - **To-do box:** stored only in your browser (`localStorage`). It is never committed or sent anywhere.
@@ -93,10 +93,11 @@ Data rules:
 
 | Path | What |
 |---|---|
-| `index.html`, `assets/` | The static page (vanilla JS, no build step). Leaflet 1.9.4 is loaded from unpkg with SRI |
+| `index.html`, `assets/` | The static page (vanilla JS, no build step). Leaflet 1.9.4 and Leaflet.markercluster 1.5.3 are loaded from unpkg with SRI |
 | `data/*.json` | Generated data. `geocache.json` is the committed geocoding cache |
 | `scripts/fetch.py` | The updater |
-| `tests/` | `unittest` suite: UFO title parsing, dedupe/sort, geocode cache, and the end-to-end pipeline with fixtures |
+| `scripts/centroids.json` | Approximate country and US state centres (Google DSPL canonical lists) used for approximate UFO pins |
+| `tests/` | `unittest` suite: UFO title parsing, place cleanup, classification and location fallback, dedupe/sort, geocode cache, and the end-to-end pipeline with fixtures |
 | `.octopus/` | The design spec and data-source brief |
 
 ## Attribution
@@ -104,7 +105,8 @@ Data rules:
 - Bitcoin: CoinGecko (fallback Kraken)
 - Oil: Yahoo Finance (unofficial, futures) and FRED
 - Weather: Open-Meteo.com
-- Map: © OpenStreetMap contributors
+- Map: © OpenStreetMap contributors (Leaflet.markercluster for clustering)
+- Country and US state centres: Google DSPL canonical countries/states lists
 - Geocoding: GeoNames (CC BY 4.0) and Nominatim
 - UFO posts: UFO Sightings Daily
 - News: BBC Sport, Google News, TechCrunch, The Verge, Ars Technica

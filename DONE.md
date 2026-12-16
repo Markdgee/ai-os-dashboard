@@ -105,3 +105,38 @@ These are not redesigns. Each is flagged so the Manager can review it.
 
 - No GitHub repo, remote or push. That is for the Manager.
 - Pages source must be set to "GitHub Actions" in the repo settings.
+
+---
+
+# DONE: UFO map overhaul (Blue Maker, 2026-12-16)
+
+**Data (`scripts/fetch.py`)**
+
+- Locations fall back city → state/province centre → country centre, stored as `geo_precision`. Centres come from the committed `scripts/centroids.json`; for non-US regions the script averages the GeoNames cities in that region.
+- Place cleanup:
+  - Leading and trailing descriptors are stripped ("Ocean Off", "Airport", "State Beach", "County", "Southern").
+  - Trailing clauses are cut ("During Vacation", ", Second Cube Appears").
+  - "Off" and "Outside" are now place keywords.
+  - If no keyword works, a trailing ", <State/Country>" is used ("FAA Ground Stop, West Virginia", "Madison, Wisconsin, USA").
+  - Bare words like "Airport" or "NASA" still get no pin.
+- A city in a named US state must match that state. Puerto Rico and other US territories are sent to Nominatim as US states.
+- Each item gets `kind` (`sighting` or `other`). Stored history is re-parsed on every run. Old-rule geocode misses are purged and retried (`GEO_RULES_VERSION`).
+- **Real run:** 33 of 54 stored posts mapped (was 17): 25 to a city, 5 to a state, 3 to a country. 20 are `other`, and 1 sighting has no location.
+
+**Page**
+
+- Full-width section: on desktop (1000 px and up) the map takes 2/3 and is 560 px tall, with a scrolling list beside it. On mobile the map is 380 px tall.
+- Basemap: OSM tiles, with a CSS filter on the tile pane in dark mode: `invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.85) saturate(0.35)`. CARTO now needs an API key, so it isn't used.
+- Glowing divIcon pins: pins from the last 7 days pulse (no pulse with reduced motion); approximate pins are hollow and dashed.
+- Clusters use markercluster 1.5.3 with SRI.
+- Themed popups.
+- View buttons: Fit pins / World / Europe / North America.
+- The list shows sightings only: hovering a row highlights its pin, and clicking flies to it and opens the popup.
+- Other stories are in a collapsed `<details>`.
+- Zoom is whole numbers only, because fractional zoom stopped markercluster from placing some pins after `flyTo`.
+
+**Tests:** 70 pass (`tests/test_ufo_places.py` is new). Three existing tests were updated:
+
+- Two titles that now give a place moved out of `test_ufo_parse`.
+- The pipeline test now expects the state-centre fallback.
+- `test_finish_strips_private_keys` failed once the date passed, so it now uses a fixed "now".

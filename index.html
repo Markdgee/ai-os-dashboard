@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' https://unpkg.com; img-src 'self' data: https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://unpkg.com; connect-src 'self' https://api.coingecko.com https://api.kraken.com https://api.open-meteo.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' https://unpkg.com; img-src 'self' data: https://tile.openstreetmap.org https://unpkg.com; connect-src 'self' https://api.coingecko.com https://api.kraken.com https://api.open-meteo.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="dark light">
 <title>AI OS Dashboard</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
 <link rel="stylesheet" href="assets/style.css">
 <script src="assets/theme.js"></script>
 </head>
@@ -47,18 +48,36 @@
           <button type="button" class="chip" data-filter="30" aria-pressed="true">30 days</button>
           <button type="button" class="chip" data-filter="all" aria-pressed="false">All (180 days)</button>
         </div>
-        <span id="ufo-count" class="muted small"></span>
+        <div class="chips views" role="group" aria-label="Map view">
+          <button type="button" class="chip chip-ghost" data-view="fit">Fit pins</button>
+          <button type="button" class="chip chip-ghost" data-view="world">World</button>
+          <button type="button" class="chip chip-ghost" data-view="europe">Europe</button>
+          <button type="button" class="chip chip-ghost" data-view="na">North America</button>
+        </div>
       </div>
     </div>
     <div class="card-body">
       <div class="ufo-layout">
-        <div id="ufo-map" class="ufo-map" role="region" aria-label="Map of UFO sighting reports"></div>
+        <div class="ufo-map-wrap">
+          <div id="ufo-map" class="ufo-map" role="region" aria-label="Map of UFO sighting reports"></div>
+          <div class="ufo-legend small" aria-hidden="true">
+            <span><i class="lg lg-fresh"></i>Last 7 days</span>
+            <span><i class="lg lg-old"></i>Older</span>
+            <span><i class="lg lg-approx"></i>Approximate</span>
+          </div>
+        </div>
         <div class="ufo-side">
+          <p id="ufo-count" class="muted small ufo-count"></p>
           <ul id="ufo-list" class="ufo-list list"></ul>
           <button type="button" class="btn show-more" data-target="ufo-list" hidden>Show more</button>
         </div>
       </div>
-      <p class="caption">Pins come from UFO Sightings Daily, a blog that reposts videos and claims. It is not a verified sighting database. Locations are auto-geocoded from post titles and may be wrong.</p>
+      <details id="ufo-other" class="ufo-other" hidden>
+        <summary>Other UFO stories (<span id="ufo-other-n">0</span>)</summary>
+        <p class="small muted">Space, NASA-photo, archive and opinion posts from the same blog. Not shown on the map.</p>
+        <ul id="ufo-other-list" class="headlines"></ul>
+      </details>
+      <p class="caption">Pins come from UFO Sightings Daily, a blog that reposts videos and claims. It is not a verified sighting database. Locations are auto-geocoded from post titles and may be wrong; hollow dashed pins mark an approximate location (state or country centre).</p>
       <div class="official">
         <span class="small muted">Official databases:</span>
         <a class="btn btn-outline" href="https://mufon.com/ufo-news/" target="_blank" rel="noopener noreferrer">MUFON<span class="sr-only"> (opens in new tab)</span></a>
@@ -118,6 +137,7 @@
 </footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
 <script src="assets/wmo.js"></script>
 <script src="assets/app.js"></script>
 </body>

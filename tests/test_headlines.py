@@ -3,6 +3,7 @@ import os
 import sys
 import time
 import unittest
+from unittest import mock
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
@@ -110,7 +111,9 @@ class TestSortAndLimit(unittest.TestCase):
         self.assertEqual(out[0]["title"], "t0")
 
     def test_finish_strips_private_keys(self):
-        out = fetch._finish([item("a", "https://a.com/1", 1)], 5)
+        # Pin "now" so the fixture item is never older than the 14-day cut-off.
+        with mock.patch.object(fetch, "now_utc", return_value=NOW):
+            out = fetch._finish([item("a", "https://a.com/1", 1)], 5)
         self.assertNotIn("_prio", out[0])
 
 

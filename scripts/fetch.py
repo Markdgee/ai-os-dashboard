@@ -98,6 +98,9 @@ NOMINATIM_MAX_CALLS = 10
 NOMINATIM_GAP_S = 1.1
 GEOCACHE_MISS_RETRY_DAYS = 30
 BARE_NAME_MIN_POP = 100_000  # bare place names (no region/country) need a big city
+# Bump when parsing/geocoding rules change: cached misses from older rules are retried.
+GEO_RULES_VERSION = 3
+CENTROIDS_PATH = Path(__file__).resolve().parent / "centroids.json"
 
 # Host -> tag, for AIOSD_FAIL source simulation.
 SOURCE_TAGS = {
@@ -554,8 +557,21 @@ TRAILING_NOISE_RE = re.compile(r"[\s.!]*\bVIDEOS?\b[\s!.]*$", re.I)
 SUFFIX_RE = re.compile(r"[\s,.!]*(?:(?:UFO|UAP)\s+)*Sighting News\.?\s*$", re.I)
 DATE_MDY_RE = re.compile(MON_RE + r"\s+(\d{1,2}),?\s+(\d{4})\s*$", re.I)
 DATE_DMY_RE = re.compile(r"(\d{1,2})\s+" + MON_RE + r"\s+(\d{4})\s*$", re.I)
-PLACE_KW_RE = re.compile(r"\b(?:Over|In|Near|Above|At)\b\s+", re.I)
+PLACE_KW_RE = re.compile(r"\b(?:Over|In|Near|Above|At|Off|Outside)\b\s+", re.I)
 PLACE_OK_LOWER = {"de", "del", "la", "las", "los", "of", "the", "on", "upon", "sur", "le", "am", "and", "y"}
+# Capitalised words that start a trailing clause, not a place ("Taiwan During Vacation").
+PLACE_CUT_WORDS = {"during", "before", "after", "while", "whilst", "following", "where", "when", "then",
+                   "seen", "caught", "filmed", "recorded", "spotted"}
+# Leading descriptors in front of the real place ("Ocean Off Fort Bragg", "Highway In Danbury").
+LEADING_DESC_RE = re.compile(
+    r"^(?:(?:the|a|an)\s+)?(?:(?:ocean|sea|lake|river|bay|field|fields|highway|freeway|road|farm|forest|woods|"
+    r"mountains?|hills?|desert|skies|sky|area|beach|coast|airport|base|town|city)\s+)?"
+    r"(?:off|in|near|over|above|outside|at)\s+", re.I)
+# Trailing descriptors after the real place ("Toluca Airport", "Carlsbad State Beach").
+TRAILING_DESC_RE = re.compile(
+    r"\s*\b(?:International\s+)?(?:Airport|Airfield|Air\s+Base|Air\s+Force\s+Base|AFB|State\s+Beach|"
+    r"State\s+Park|National\s+Park|County)$", re.I)
+DIRECTIONAL_RE = re.compile(r"^(?:Southern|Northern|Eastern|Western|Central|South|North|East|West)\s+", re.I)
 
 US_STATES = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California",
@@ -586,13 +602,34 @@ COUNTRY_ALIASES = {
 }
 
 
+def load_centroids(path: Path = CENTROIDS_PATH) -> dict:
+    """Committed approximate centres: {"countries": {CC: [lat, lon, name]}, "us_states": {ST: [lat, lon]}}."""
+    d = load_json(path, {})
+    if not isinstance(d, dict):
+        d = {}
+    return {"countries": d.get("countries") or {}, "us_states": d.get("us_states") or {}}
+
+
+CENTROIDS = load_centroids()
+# Country names from the centroid table; US state names win on clashes ("Georgia").
+for _cc, _row in CENTROIDS["countries"].items():
+    if len(_row) > 2 and _row[2]:
+        _n = normalise_text(re.sub(r"\[.*?\]", "", _row[2]))
+        if _n and _n not in US_STATE_BY_NAME:
+            COUNTRY_ALIASES.setdefault(_n, _cc)
+
+
 def country_code(text: str | None, extra: dict | None = None) -> str | None:
     n = normalise_text(text)
     if not n:
         return None
-    if extra and n in extra:
+    if extra and n in extra and n not in US_STATE_BY_NAME:
         return extra[n]
     return COUNTRY_ALIASES.get(n)
+
+
+def is_region_or_country(text: str | None) -> bool:
+    return bool(us_state_code(text) or country_code(text))
 
 
 def us_state_code(text: str | None) -> str | None:
@@ -604,40 +641,53 @@ def us_state_code(text: str | None) -> str | None:
     return US_STATE_BY_NAME.get(normalise_text(t))
 
 
+def _strip_descriptors(p: str) -> str:
+    prev = None
+    while prev != p:
+        prev = p
+        p = LEADING_DESC_RE.sub("", p).strip()
+        p = TRAILING_DESC_RE.sub("", p).strip()
+    m = DIRECTIONAL_RE.match(p)
+    if m and not is_region_or_country(p) and is_region_or_country(p[m.end():]):
+        p = p[m.end():]                       # "Southern Taiwan" -> "Taiwan"
+    return p
+
+
 def _clean_place_part(part: str) -> tuple[str | None, bool]:
     """Clean one comma-separated place part.
 
     Returns (text_or_None, stop). A part is cut at the first lowercase word that is
-    not a place connector ("England before Shooting..." -> "England"), after which
-    parsing stops. Parts with digits or more than 4 words are not place names.
+    not a place connector ("England before Shooting..." -> "England") or at a
+    clause word ("Taiwan During Vacation" -> "Taiwan"), after which parsing stops.
+    Leading/trailing descriptors ("Ocean Off", "Airport") are removed. Parts with
+    digits, more than 4 words, or nothing left after cleanup are not place names.
     """
     p = part.strip(" .!?:;\"'")
     if not p or re.search(r"\d", p):
         return None, True
     words, stop = [], False
-    for w in p.split():
-        if w[0].islower() and w.lower() not in PLACE_OK_LOWER:
+    for i, w in enumerate(p.split()):
+        if (w[0].islower() and w.lower() not in PLACE_OK_LOWER) or (i > 0 and w.lower() in PLACE_CUT_WORDS):
             stop = True
             break
         words.append(w)
     while words and words[-1].lower() in PLACE_OK_LOWER:
         words.pop()
+    text = _strip_descriptors(" ".join(words).strip(" .!?:;\"'"))
+    words = text.split()
     if not words or len(words) > 4:
         return None, True
-    return " ".join(words).strip(" .!?:;\"'"), stop
+    return text, stop
 
 
-def parse_place(text: str) -> dict | None:
-    parts = []
-    for raw in text.split(","):
-        c, stop = _clean_place_part(raw)
-        if c:
-            parts.append(c)
-        if stop or c is None:
-            break
+def _assign_place(parts: list[str]) -> dict | None:
     if not parts:
         return None
-    parts = parts[:3]
+    # Drop trailing junk after the last state/country ("Bostwick, Georgia, Second Cube Appears").
+    last = max((i for i, p in enumerate(parts) if is_region_or_country(p)), default=None)
+    if last is not None:
+        parts = parts[: last + 1]
+    parts = parts[-3:] if last is not None else parts[:3]
     city = region = country = None
     if len(parts) == 1:
         p = parts[0]
@@ -667,6 +717,39 @@ def parse_place(text: str) -> dict | None:
     return {"text": ", ".join(parts), "city": city, "region": region, "country": country}
 
 
+def parse_place(text: str) -> dict | None:
+    parts = []
+    for raw in text.split(","):
+        c, stop = _clean_place_part(raw)
+        if c:
+            parts.append(c)
+        if stop or c is None:
+            break
+    return _assign_place(parts)
+
+
+def parse_trailing_place(body: str) -> dict | None:
+    """Fallback when no place keyword works: "..., Madison, Wisconsin, USA" or
+    "Seen During FAA Ground Stop, West Virginia". Needs a recognised state/country."""
+    raw = body.split(",")
+    if len(raw) < 2:
+        return None
+    cleaned = [_clean_place_part(r) for r in raw]
+    idx = max((i for i, (c, _) in enumerate(cleaned) if i > 0 and c and is_region_or_country(c)), default=None)
+    if idx is None:
+        return None
+    parts = [cleaned[idx][0]]
+    j = idx - 1
+    while j >= 0 and len(parts) < 3:
+        c, stop = cleaned[j]
+        # an earlier part must be a clean place name on its own (no cut clause)
+        if not c or stop or len(c.split()) > 3:
+            break
+        parts.insert(0, c)
+        j -= 1
+    return _assign_place(parts)
+
+
 def parse_ufo_title(title: str) -> dict | None:
     """Parse a UFO Sightings Daily title. Returns None if not a sighting post."""
     if not title:
@@ -694,9 +777,36 @@ def parse_ufo_title(title: str) -> dict | None:
     display = body.rstrip(" ,")
     place = None
     kws = list(PLACE_KW_RE.finditer(body))
-    if kws:
-        place = parse_place(body[kws[-1].end():])
+    for kw in reversed(kws):              # last keyword first; earlier ones if it gives nothing
+        place = parse_place(body[kw.end():])
+        if place:
+            break
+    if place is None:
+        place = parse_trailing_place(body)
     return {"display_title": display, "place": place, "sighting_date": sighting_date}
+
+
+# Posts about space, NASA photos, archives and opinion pieces: not an Earth sighting.
+OTHER_RE = re.compile(
+    r"\b(?:mars|martian|moon|lunar|sun(?!\s+(?:city|valley|prairie|lakes))|solar|nasa|rover|curiosity|"
+    r"perseverance|nebula|galaxy|galaxies|comet|asteroid|planet|mercury|venus|jupiter|saturn|pluto|space|"
+    r"telescope|google\s+(?:earth|maps)|pentagon|files?|disclos\w*|ufo\s+history|declassified|"
+    r"congress|hearing|opinion)\b", re.I)
+SIGHTING_HINT_RE = re.compile(
+    r"\b(?:over|hover\w*|seen|spotted|caught|filmed|recorded|fl(?:y|ies|ying)|fleet|orbs?|lights?|"
+    r"disc|triangle|sphere|cylinder|tic\s?tac|witness\w*|pilots?)\b", re.I)
+
+
+def classify_ufo(raw_title: str, parsed: dict | None) -> str:
+    """'sighting' (something seen at an Earth location) or 'other' (space, NASA photos,
+    files, history, opinion)."""
+    t = raw_title or ""
+    body = SUFFIX_RE.sub("", TRAILING_NOISE_RE.sub("", t))
+    if OTHER_RE.search(body):
+        return "other"
+    if parsed and (parsed.get("place") or parsed.get("sighting_date")):
+        return "sighting"
+    return "sighting" if SIGHTING_HINT_RE.search(body) else "other"
 
 
 # --------------------------------------------------------------------------
@@ -730,8 +840,16 @@ class GeoIndex:
         self.alternate: dict[str, list] = {}
         self.admin1_by_name: dict[str, list[tuple[str, str]]] = {}
         self.countries: dict[str, str] = {}
+        # running sums for approximate region/country centres: key -> [lat_sum, lon_sum, n]
+        self._admin1_sum: dict[tuple[str, str], list] = {}
+        self._country_sum: dict[str, list] = {}
 
     def add_city(self, names: list[str], alts: list[str], rec: tuple):
+        for key, table in (((rec[2], rec[3]), self._admin1_sum), (rec[2], self._country_sum)):
+            acc = table.setdefault(key, [0.0, 0.0, 0])
+            acc[0] += rec[0]
+            acc[1] += rec[1]
+            acc[2] += 1
         seen = set()
         for n in names:
             k = normalise_text(n)
@@ -743,6 +861,17 @@ class GeoIndex:
             if k and k not in seen and len(k) > 2:
                 seen.add(k)
                 self.alternate.setdefault(k, []).append(rec)
+
+    @staticmethod
+    def _mean(acc) -> tuple[float, float] | None:
+        return (acc[0] / acc[2], acc[1] / acc[2]) if acc and acc[2] else None
+
+    def admin1_centre(self, cc: str, code: str) -> tuple[float, float] | None:
+        """Mean position of the GeoNames cities in one admin1 region."""
+        return self._mean(self._admin1_sum.get((cc, code)))
+
+    def country_centre(self, cc: str) -> tuple[float, float] | None:
+        return self._mean(self._country_sum.get(cc))
 
 
 def load_geonames(cache_dir: Path) -> GeoIndex | None:
@@ -823,6 +952,11 @@ def geonames_lookup(place: dict, index: GeoIndex | None) -> tuple[float, float] 
         cands = [c for c in (index.primary.get(name) or []) if c[4] >= BARE_NAME_MIN_POP]
         if not cands:
             return None
+    if admin and admin[0] == "US":
+        # A US state is unambiguous: never put "Fort Bragg, California" in North Carolina.
+        cands = [c for c in cands if c[3] == admin[1]]
+        if not cands:
+            return None
     if admin:
         cands.sort(key=lambda c: (c[2] == admin[0] and c[3] == admin[1], c[4]), reverse=True)
     else:
@@ -830,12 +964,25 @@ def geonames_lookup(place: dict, index: GeoIndex | None) -> tuple[float, float] 
     return cands[0][0], cands[0][1]
 
 
-def nominatim_lookup(place: dict) -> tuple[float, float] | None:
+# OSM files these territories as US states, so Nominatim's country=PR finds nothing.
+US_TERRITORIES = {"PR": "Puerto Rico", "GU": "Guam", "VI": "United States Virgin Islands",
+                  "AS": "American Samoa", "MP": "Northern Mariana Islands"}
+
+
+def nominatim_params(place: dict) -> dict:
     params = {"format": "json", "limit": "1", "city": place["city"]}
     if place.get("region"):
         params["state"] = place["region"]
     if place.get("country"):
         params["country"] = place["country"]
+    terr = US_TERRITORIES.get(place.get("country") or "")
+    if terr and not place.get("region"):
+        params["state"], params["country"] = terr, "US"
+    return params
+
+
+def nominatim_lookup(place: dict) -> tuple[float, float] | None:
+    params = nominatim_params(place)
     j = http_get(URLS["nominatim"], params=params).json()
     if not j:
         return None
@@ -863,7 +1010,7 @@ def geocode(place: dict | None, cache: dict, index: GeoIndex | None, budget: Geo
         if hit.get("src") != "miss":
             return hit["lat"], hit["lon"], hit["src"]
         ts = parse_iso(hit.get("ts"))
-        if ts and now - ts < timedelta(days=GEOCACHE_MISS_RETRY_DAYS):
+        if ts and now - ts < timedelta(days=GEOCACHE_MISS_RETRY_DAYS) and hit.get("v") == GEO_RULES_VERSION:
             return None, None, None
     g = geonames_lookup(place, index)
     bare = not place.get("region") and not place.get("country")
@@ -874,7 +1021,7 @@ def geocode(place: dict | None, cache: dict, index: GeoIndex | None, budget: Geo
     if bare:
         # A lone name with no region/country ("Airport", "Earths Sun") is too
         # ambiguous for Nominatim's free matching: cache as a miss.
-        entries[key] = {"lat": None, "lon": None, "src": "miss", "ts": iso(now)}
+        entries[key] = {"lat": None, "lon": None, "src": "miss", "ts": iso(now), "v": GEO_RULES_VERSION}
         return None, None, None
     if budget.calls >= budget.max_calls:
         return None, None, None
@@ -888,8 +1035,72 @@ def geocode(place: dict | None, cache: dict, index: GeoIndex | None, budget: Geo
     if res:
         entries[key] = {"lat": res[0], "lon": res[1], "src": "nominatim", "ts": iso(now)}
         return res[0], res[1], "nominatim"
-    entries[key] = {"lat": None, "lon": None, "src": "miss", "ts": iso(now)}
+    entries[key] = {"lat": None, "lon": None, "src": "miss", "ts": iso(now), "v": GEO_RULES_VERSION}
     return None, None, None
+
+
+def _place_cc(place: dict, index: GeoIndex | None) -> str | None:
+    cc = place.get("country")
+    if cc and not (len(cc) == 2 and cc.isupper()):
+        cc = country_code(cc, index.countries if index else None)
+    return cc or None
+
+
+def region_centre(place: dict, index: GeoIndex | None, centroids: dict | None = None) -> tuple[float, float] | None:
+    """Approximate centre of the place's state/province: committed US state table,
+    else the mean of GeoNames cities in that admin1 region."""
+    region = place.get("region")
+    if not region:
+        return None
+    centroids = centroids if centroids is not None else CENTROIDS
+    cc = _place_cc(place, index)
+    st = us_state_code(region)
+    if st and cc in (None, "US"):
+        row = centroids.get("us_states", {}).get(st)
+        if row:
+            return float(row[0]), float(row[1])
+        return index.admin1_centre("US", st) if index else None
+    if index is None:
+        return None
+    opts = index.admin1_by_name.get(normalise_text(region), [])
+    if cc:
+        opts = [o for o in opts if o[0] == cc]
+    for o in opts:
+        c = index.admin1_centre(*o)
+        if c:
+            return c
+    return None
+
+
+def country_centre(place: dict, index: GeoIndex | None, centroids: dict | None = None) -> tuple[float, float] | None:
+    centroids = centroids if centroids is not None else CENTROIDS
+    cc = _place_cc(place, index)
+    if not cc and us_state_code(place.get("region")):
+        cc = "US"
+    if not cc:
+        return None
+    row = centroids.get("countries", {}).get(cc)
+    if row:
+        return float(row[0]), float(row[1])
+    return index.country_centre(cc) if index else None
+
+
+def locate(place: dict | None, cache: dict, index: GeoIndex | None, budget: GeoBudget,
+           now: datetime | None = None, centroids: dict | None = None):
+    """City -> region centre -> country centre. Returns (lat, lon, src, precision)
+    where precision is "city" | "region" | "country" (all None if unmapped)."""
+    if not place:
+        return None, None, None, None
+    lat, lon, src = geocode(place, cache, index, budget, now)
+    if lat is not None:
+        return lat, lon, src, "city"
+    if place.get("city") and not place.get("region") and not place.get("country"):
+        return None, None, None, None      # bare name ("NASA", "Airport"): no fallback
+    for precision, fn in (("region", region_centre), ("country", country_centre)):
+        c = fn(place, index, centroids)
+        if c:
+            return round(c[0], 4), round(c[1], 4), "centroid", precision
+    return None, None, None, None
 
 
 # --------------------------------------------------------------------------
@@ -939,29 +1150,59 @@ def get_ufo(previous_ufo: dict, geocache: dict, index_loader=None, budget: GeoBu
         new.append({"id": post_id(url), "title": parsed["display_title"] or raw_title,
                     "raw_title": raw_title, "url": url, "published": iso(entry_time(e)),
                     "sighting_date": parsed["sighting_date"], "place": parsed["place"],
+                    "kind": classify_ufo(raw_title, parsed),
                     "summary": clean_summary(e.get("summary") or e.get("description")),
                     "first_seen": iso(now)})
     if not new:
         raise FetchError("ufo: zero parsed sightings in feed")
-    items = merge_ufo(previous_ufo.get("sightings", []) if isinstance(previous_ufo, dict) else [], new, now)
+    previous = previous_ufo.get("sightings", []) if isinstance(previous_ufo, dict) else []
+    previous = [reparse_ufo_item(it) for it in previous if isinstance(it, dict)]
+    items = merge_ufo(previous, new, now)
+
+    # Misses cached under older parsing/geocoding rules are re-evaluated.
+    gentries = geocache.setdefault("entries", {})
+    for k in [k for k, v in gentries.items()
+              if isinstance(v, dict) and v.get("src") == "miss" and v.get("v") != GEO_RULES_VERSION]:
+        del gentries[k]
 
     budget = budget or GeoBudget()
     index = None
-    need = any(it.get("place") and it["place"].get("city") for it in items)
+    need = any(it.get("kind") == "sighting" and it.get("place") for it in items)
     if need:
         index = (index_loader or _default_index_loader)()
-    mapped = unmapped = 0
+    mapped = unmapped = other = 0
+    by_precision = {"city": 0, "region": 0, "country": 0}
     for it in items:
-        lat, lon, src = geocode(it.get("place"), geocache, index, budget, now)
-        it["lat"], it["lon"], it["geo_src"] = lat, lon, src
+        if it.get("kind") != "sighting":
+            # Space/NASA/archive/opinion posts are listed separately and never pinned.
+            it["lat"] = it["lon"] = it["geo_src"] = it["geo_precision"] = None
+            other += 1
+            continue
+        lat, lon, src, precision = locate(it.get("place"), geocache, index, budget, now)
+        it["lat"], it["lon"], it["geo_src"], it["geo_precision"] = lat, lon, src, precision
         if lat is None:
             unmapped += 1
         else:
             mapped += 1
+            by_precision[precision] += 1
     ufo = {"source": {"name": "UFO Sightings Daily", "url": "https://www.ufosightingsdaily.com/", "kind": "blog"},
            "sightings": items}
-    stats = {"mapped": mapped, "unmapped": unmapped, "nominatim_calls": budget.calls}
+    stats = {"mapped": mapped, "unmapped": unmapped, "other": other, "precision": by_precision,
+             "nominatim_calls": budget.calls}
     return ufo, geocache, stats
+
+
+def reparse_ufo_item(it: dict) -> dict:
+    """Re-apply the current title rules to a stored item (place, date, kind)."""
+    raw = it.get("raw_title")
+    parsed = parse_ufo_title(raw) if raw else None
+    if parsed:
+        it["title"] = parsed["display_title"] or raw
+        it["place"] = parsed["place"]
+        if not it.get("sighting_date"):  # date rules are unchanged; keep the stored one
+            it["sighting_date"] = parsed["sighting_date"]
+    it["kind"] = classify_ufo(raw or it.get("title") or "", parsed)
+    return it
 
 
 _INDEX_CACHE: list = []

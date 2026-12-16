@@ -1,6 +1,104 @@
 {
- "generated_at": "2026-12-16T11:42:13Z",
+ "generated_at": "2026-12-16T18:29:22Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-16T18:30:00Z",
+   "source": "The Verge",
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T18:20:59Z",
+   "source": "The Verge",
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T18:00:00Z",
+   "source": "TechCrunch",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T17:49:10Z",
+   "source": "Ars Technica",
+   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T17:39:53Z",
+   "source": "TechCrunch",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T16:33:19Z",
+   "source": "The Verge",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T15:54:58Z",
+   "source": "TechCrunch",
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T15:45:27Z",
+   "source": "The Verge",
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T15:34:04Z",
+   "source": "TechCrunch",
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T14:00:00Z",
+   "source": "TechCrunch",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T13:13:06Z",
+   "source": "The Verge",
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T13:00:00Z",
+   "source": "The Verge",
+   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T12:15:53Z",
+   "source": "Ars Technica",
+   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-16T12:00:00Z",
+   "source": "The Verge",
+   "title": "AI shopping is glitchy, messy, and maybe great for business",
+   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
+  },
   {
    "lang": "en",
    "published": "2026-12-16T03:42:00Z",
@@ -80,45 +178,10 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-15T18:46:25Z",
-   "source": "The Verge",
-   "title": "Muse AI now has a Windows app",
-   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-15T18:12:17Z",
-   "source": "The Verge",
-   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-15T18:00:31Z",
    "source": "Ars Technica",
    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
    "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-15T16:46:04Z",
-   "source": "The Verge",
-   "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-15T16:30:00Z",
-   "source": "The Verge",
-   "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-15T16:03:16Z",
-   "source": "The Verge",
-   "title": "Public’s new trading platform is built around AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
   },
   {
    "lang": "en",
@@ -147,69 +210,6 @@
    "source": "TechCrunch",
    "title": "Claude now lets you create widgets on iOS and Android",
    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-15T12:00:00Z",
-   "source": "TechCrunch",
-   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-15T12:00:00Z",
-   "source": "The Verge",
-   "title": "In 2026, AI entertainment was still too sloppy for its own good",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-15T11:30:59Z",
-   "source": "The Verge",
-   "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-15T00:46:47Z",
-   "source": "TechCrunch",
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-14T20:41:52Z",
-   "source": "TechCrunch",
-   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-14T19:38:11Z",
-   "source": "TechCrunch",
-   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-14T19:32:28Z",
-   "source": "TechCrunch",
-   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-14T17:00:04Z",
-   "source": "Ars Technica",
-   "title": "The free Gemini Agent begins rolling out in Gemini app today",
-   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-14T17:00:00Z",
-   "source": "TechCrunch",
-   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
   }
  ],
  "schema": 1

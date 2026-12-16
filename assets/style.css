@@ -3,6 +3,8 @@
   --bg: #0f1216; --surface: #171b21; --surface-2: #1f252d; --border: #2a313a;
   --text: #e6e9ed; --muted: #9aa4af; --accent: #7aa2f7; --up: #5fbf8f; --down: #e7797a;
   --warn: #e0b45c; --pin: #c79bf2;
+  --ufo: #5ef2c4; --ufo-ring: #0b1f1a; --ufo-glow: rgba(94, 242, 196, 0.75); --ufo-halo: rgba(94, 242, 196, 0.18);
+  --ufo-fill: rgba(94, 242, 196, 0.16); --ufo-dim: rgba(94, 242, 196, 0.55);
   color-scheme: dark;
 }
 @media (prefers-color-scheme: light) {
@@ -10,6 +12,8 @@
     --bg: #f6f7f9; --surface: #ffffff; --surface-2: #eef1f4; --border: #d9dee4;
     --text: #1b1f24; --muted: #5b6570; --accent: #2f5fd0; --up: #1d7a4c; --down: #b42d2f;
     --warn: #8a5a00; --pin: #7a3fc0;
+    --ufo: #0a8f6b; --ufo-ring: #ffffff; --ufo-glow: rgba(10, 143, 107, 0.55); --ufo-halo: rgba(10, 143, 107, 0.16);
+    --ufo-fill: rgba(10, 143, 107, 0.14); --ufo-dim: rgba(10, 143, 107, 0.6);
     color-scheme: light;
   }
 }
@@ -17,6 +21,8 @@
   --bg: #f6f7f9; --surface: #ffffff; --surface-2: #eef1f4; --border: #d9dee4;
   --text: #1b1f24; --muted: #5b6570; --accent: #2f5fd0; --up: #1d7a4c; --down: #b42d2f;
   --warn: #8a5a00; --pin: #7a3fc0;
+  --ufo: #0a8f6b; --ufo-ring: #ffffff; --ufo-glow: rgba(10, 143, 107, 0.55); --ufo-halo: rgba(10, 143, 107, 0.16);
+  --ufo-fill: rgba(10, 143, 107, 0.14); --ufo-dim: rgba(10, 143, 107, 0.6);
   color-scheme: light;
 }
 
@@ -109,37 +115,98 @@ p { margin: 0.25rem 0; }
 .wx-day .d { font-weight: 600; font-size: 0.85rem; }
 
 /* UFO */
-.ufo-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-left: auto; }
+.ufo-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-left: auto; }
 .chips { display: inline-flex; flex-wrap: wrap; gap: 6px; }
 .chip { font: inherit; font-size: 0.85rem; background: var(--surface-2); color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; min-height: 40px; cursor: pointer; }
+.chip:hover { border-color: var(--accent); }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 600; }
-.ufo-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; }
-.ufo-map { height: 420px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); z-index: 0; }
-.ufo-list { list-style: none; margin: 0; padding: 0; max-height: 420px; overflow-y: auto; position: relative; }
-.ufo-list li { border-bottom: 1px solid var(--border); border-left: 3px solid transparent; padding: 6px 4px 6px 8px; }
-.ufo-list li[aria-current="true"] { border-left-color: var(--accent); background: var(--surface-2); }
+.chip-ghost { background: transparent; color: var(--muted); }
+.chip-ghost:hover { color: var(--text); }
+.ufo-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.ufo-map-wrap { min-width: 0; }
+.ufo-map { height: 380px; border-radius: 10px; border: 1px solid var(--border); background: #0b0e12; z-index: 0; overflow: hidden; }
+.ufo-map.map-light { background: #e8eef3; }
+/* Dark mode: OSM tiles turned into a calm dark map. Tile pane only: pins, clusters and popups are untouched. */
+.ufo-map.map-dark { background: #1b2026; }
+.ufo-map.map-dark .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.85) saturate(0.35); }
+.ufo-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--muted); margin-top: 6px; }
+.ufo-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.lg { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
+.lg-fresh { background: var(--ufo); box-shadow: 0 0 6px 2px var(--ufo-glow); }
+.lg-old { background: var(--ufo); opacity: 0.5; }
+.lg-approx { border: 1.5px dashed var(--ufo); }
+.ufo-side { min-width: 0; display: flex; flex-direction: column; }
+.ufo-count { margin: 0 0 6px; }
+.ufo-list { list-style: none; margin: 0; padding: 0; position: relative; }
+.ufo-list li { border-bottom: 1px solid var(--border); border-left: 3px solid transparent; padding: 6px 4px 6px 10px; }
+.ufo-list li.age-fresh { border-left-color: var(--ufo-glow); }
+.ufo-list li[aria-current="true"] { border-left-color: var(--ufo); background: var(--surface-2); }
 .ufo-item { font: inherit; text-align: left; width: 100%; background: none; border: 0; color: var(--text); padding: 4px 0; cursor: pointer; min-height: 40px; }
-.ufo-item:hover .t { text-decoration: underline; }
-.ufo-list .t { font-size: 0.95rem; line-height: 1.35; font-weight: 500; display: block; }
-.ufo-list .m { font-size: 0.8rem; color: var(--muted); display: block; }
+.ufo-item:hover .t, .ufo-item:focus-visible .t { text-decoration: underline; }
+.ufo-list .t { font-size: 0.92rem; line-height: 1.35; font-weight: 500; display: block; }
+.ufo-list .m { font-size: 0.8rem; color: var(--muted); display: block; margin-top: 2px; }
+.ufo-list .where { color: var(--text); font-weight: 500; }
+.ufo-list .where.none { color: var(--muted); font-weight: 400; font-style: italic; }
 .ufo-list .post { font-size: 0.8rem; display: inline-block; padding: 4px 0; }
+.ufo-other { margin-top: 14px; border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; background: var(--surface-2); }
+.ufo-other summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; min-height: 32px; display: list-item; padding-top: 4px; }
+.ufo-other .headlines a { font-size: 0.9rem; }
+.ufo-other .meta { display: block; }
 .caption { font-size: 0.8rem; color: var(--muted); margin-top: 12px; }
 .official { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 8px 0; }
 .map-msg { padding: 16px; color: var(--muted); }
-@media (max-width: 1099px) {
-  .ufo-layout { grid-template-columns: minmax(0, 1fr); }
-  .ufo-list { max-height: 320px; }
+@media (min-width: 1000px) {
+  .ufo-layout { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .ufo-map { height: 560px; }
+  .ufo-side { height: 584px; } /* map + legend */
+  .ufo-list { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding-right: 4px; }
 }
-@media (max-width: 719px) {
-  .ufo-map { height: 280px; }
-  .ufo-list { max-height: none; overflow: visible; }
+@media (min-width: 720px) and (max-width: 999px) {
+  .ufo-list { max-height: 420px; overflow-y: auto; }
 }
-/* Leaflet popup + attribution theming */
-.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--surface); color: var(--text); }
-.leaflet-popup-content { margin: 12px 14px; font-size: 0.85rem; line-height: 1.4; }
-.leaflet-popup-content strong { display: block; margin-bottom: 4px; }
-.leaflet-container a.leaflet-popup-close-button { color: var(--muted); }
+
+/* Map pins: glowing dots; fresh ones pulse, approximate ones are hollow + dashed */
+.ufo-pin { background: none; border: 0; }
+.ufo-pin-dot { position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%;
+  background: var(--ufo); border: 1.5px solid var(--ufo-ring); box-shadow: 0 0 6px 1px var(--ufo-glow); transition: transform .15s ease; }
+.ufo-pin.age-fresh .ufo-pin-dot { width: 14px; height: 14px; margin: -7px 0 0 -7px; box-shadow: 0 0 10px 3px var(--ufo-glow), 0 0 22px 6px var(--ufo-halo); }
+.ufo-pin.age-fresh .ufo-pin-dot::after { content: ""; position: absolute; inset: -2px; border-radius: 50%; border: 2px solid var(--ufo); opacity: 0; animation: ufo-pulse 2.4s ease-out infinite; }
+.ufo-pin.age-recent .ufo-pin-dot { opacity: 0.85; }
+.ufo-pin.age-old .ufo-pin-dot { opacity: 0.55; box-shadow: 0 0 4px 0 var(--ufo-glow); }
+.ufo-pin.approx .ufo-pin-dot { width: 18px; height: 18px; margin: -9px 0 0 -9px; background: var(--ufo-fill); border: 2px dashed var(--ufo); }
+.ufo-pin.is-hot .ufo-pin-dot, .ufo-pin:hover .ufo-pin-dot, .ufo-pin:focus-visible .ufo-pin-dot { transform: scale(1.6); opacity: 1; }
+@keyframes ufo-pulse { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(3); opacity: 0; } }
+
+.ufo-cluster { background: none; border: 0; }
+.ufo-cluster span { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; border-radius: 50%;
+  font-weight: 700; font-size: 0.85rem; color: var(--text); background: var(--ufo-fill); border: 2px solid var(--ufo);
+  box-shadow: 0 0 0 4px var(--ufo-halo), 0 0 14px 2px var(--ufo-glow); font-variant-numeric: tabular-nums; transition: transform .15s ease; }
+.ufo-cluster:not(.has-fresh) span { border-color: var(--ufo-dim); box-shadow: 0 0 0 4px var(--ufo-halo); }
+.ufo-cluster.is-hot span, .ufo-cluster:hover span { transform: scale(1.15); }
+
+/* Leaflet theming: popups, controls, attribution */
 .leaflet-container { font: inherit; }
+.ufo-popup .leaflet-popup-content-wrapper { background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--ufo-halo); }
+.ufo-popup .leaflet-popup-tip { background: var(--surface); border: 1px solid var(--border); }
+.ufo-popup .leaflet-popup-content { margin: 12px 14px; font-size: 0.85rem; line-height: 1.4; }
+.ufo-popup a.leaflet-popup-close-button { color: var(--muted); }
+.ufo-pop-t { display: block; font-size: 0.95rem; margin: 0 14px 6px 0; }
+.ufo-pop-m { color: var(--muted); font-size: 0.8rem; }
+.approx-tag { display: inline-block; margin-left: 6px; padding: 0 6px; border: 1px dashed var(--ufo); border-radius: 999px; color: var(--text); font-size: 0.72rem; }
+.ufo-pop-s { margin: 8px 0; }
+.ufo-pop-a { font-weight: 600; }
+.ufo-map .leaflet-bar a { background: var(--surface); color: var(--text); border-bottom-color: var(--border); }
+.ufo-map .leaflet-bar a:hover { background: var(--surface-2); }
+.ufo-map .leaflet-bar { border: 1px solid var(--border); box-shadow: none; }
+.ufo-map .leaflet-control-attribution { background: color-mix(in srgb, var(--surface) 80%, transparent); color: var(--muted); }
+.ufo-map .leaflet-control-attribution a { color: var(--accent); }
+
+@media (max-width: 719px) {
+  .ufo-controls { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ufo-pin.age-fresh .ufo-pin-dot::after { display: none; }
+}
 
 /* Headlines */
 .headlines { list-style: none; margin: 0; padding: 0; }

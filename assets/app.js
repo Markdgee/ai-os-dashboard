@@ -15,7 +15,7 @@
   var MOBILE_N = 8;
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  var state = { data: {}, liveBtc: null, liveWx: null, ufoFilter: '30', map: null, markers: {}, mapWanted: false };
+  var state = { data: {}, liveBtc: null, liveWx: null, ufoFilter: '30', map: null, markers: {}, mapWanted: false, tiles: null, cluster: null, pinBounds: null, hotNode: null };
 
   /* ---------- helpers ---------- */
   function $(id) { return document.getElementById(id); }
@@ -284,21 +284,33 @@
   }
 
   /* ---------- UFO ---------- */
+  // Standard OSM tiles (no key). Dark mode darkens them with a CSS filter on the tile
+  // pane only (see .map-dark in style.css). A keyed dark provider (Stadia, MapTiler)
+  // could replace this later; CARTO basemaps now require an API key.
+  var TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+  var TILE_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
+  var VIEWS = {
+    world: [[-50, -165], [70, 175]],
+    europe: [[35, -11], [61, 32]],
+    na: [[15, -127], [56, -62]]
+  };
   function ufoDate(s) { // filter date as Dublin YYYY-MM-DD
     if (s.sighting_date && /^\d{4}-\d\d-\d\d$/.test(s.sighting_date)) return s.sighting_date;
     var d = parseDate(s.published); return d ? dublinYMD(d) : null;
   }
-  function visibleSightings() {
+  function ageDays(s) { var d = ufoDate(s); return d ? ymdDays(dublinYMD(new Date()), d) : null; }
+  function isSighting(s) { return s.kind !== 'other'; } // items without "kind" (older data) count as sightings
+  function visibleItems() {
     var u = state.data.ufo; if (!u || !Array.isArray(u.sightings)) return null;
-    var today = dublinYMD(new Date());
     var lim = state.ufoFilter === 'all' ? Infinity : Number(state.ufoFilter);
     return u.sightings.filter(function (s) {
       if (!s || !s.id || !s.title) return false;
       if (lim === Infinity) return true;
-      var d = ufoDate(s); if (!d) return false;
-      var age = ymdDays(today, d); return age >= 0 ? age <= lim : true;
+      var age = ageDays(s); if (age === null) return false;
+      return age >= 0 ? age <= lim : true;
     });
   }
+  function visibleSightings() { var v = visibleItems(); return v && v.filter(isSighting); }
   function placeText(s) {
     var p = s.place; if (!p) return '';
     return [p.city, p.region, p.country].filter(Boolean).join(', ') || p.text || '';
@@ -308,76 +320,136 @@
     var d = parseDate(s.published); return d ? fmtUTCDate.format(d) + ' (posted)' : 'date unknown';
   }
   function mapped(s) { return isNum(s.lat) && isNum(s.lon); }
+  function approx(s) { return s.geo_precision === 'region' || s.geo_precision === 'country'; }
+  function ageClass(s) { var a = ageDays(s); return a === null ? 'old' : a <= 7 ? 'fresh' : a <= 30 ? 'recent' : 'old'; }
 
   function renderUfo() {
     var list = clear($('ufo-list'));
-    var items = visibleSightings();
-    document.querySelectorAll('#ufo .chip').forEach(function (c) { c.setAttribute('aria-pressed', String(c.getAttribute('data-filter') === state.ufoFilter)); });
+    var all = visibleItems();
+    document.querySelectorAll('#ufo .chip[data-filter]').forEach(function (c) { c.setAttribute('aria-pressed', String(c.getAttribute('data-filter') === state.ufoFilter)); });
     var moreBtn = document.querySelector('#ufo .show-more');
-    if (!items) { list.appendChild(el('li', { class: 'error-state' }, "Couldn't load this section.")); $('ufo-count').textContent = ''; moreBtn.hidden = true; return; }
-    var unm = items.filter(function (s) { return !mapped(s); }).length;
-    $('ufo-count').textContent = items.length + (items.length === 1 ? ' sighting' : ' sightings') + ' · ' + unm + ' not mapped';
+    var other = $('ufo-other');
+    if (!all) {
+      list.appendChild(el('li', { class: 'error-state' }, "Couldn't load this section."));
+      $('ufo-count').textContent = ''; moreBtn.hidden = true; other.hidden = true; return;
+    }
+    var items = all.filter(isSighting), others = all.filter(function (s) { return !isSighting(s); });
+    var nMapped = items.filter(mapped).length, nApprox = items.filter(function (s) { return mapped(s) && approx(s); }).length;
+    $('ufo-count').textContent = items.length + (items.length === 1 ? ' sighting' : ' sightings') + ' · ' + nMapped + ' on map' + (nApprox ? ' (' + nApprox + ' approximate)' : '');
     if (!items.length) list.appendChild(el('li', { class: 'muted' }, 'No sightings in this period.'));
     items.forEach(function (s, idx) {
-      var li = el('li', { 'data-id': s.id, class: idx >= MOBILE_N ? 'extra' : null });
-      var meta = seenText(s) + (placeText(s) ? ' · ' + placeText(s) : '');
+      var li = el('li', { 'data-id': s.id, class: (idx >= MOBILE_N ? 'extra ' : '') + 'age-' + ageClass(s) });
+      var where = mapped(s) ? (placeText(s) || 'mapped') + (approx(s) ? ' (approx.)' : '') : 'no location';
+      var meta = el('span', { class: 'm' });
+      meta.appendChild(el('span', { class: 'where' + (mapped(s) ? '' : ' none') }, where));
+      meta.appendChild(document.createTextNode(' · ' + seenText(s)));
       if (mapped(s)) {
         var b = el('button', { type: 'button', class: 'ufo-item', 'data-id': s.id });
         b.appendChild(el('span', { class: 't' }, s.title));
-        var m = el('span', { class: 'm' }, meta + ' · '); m.appendChild(timeEl(s.published));
-        b.appendChild(m);
+        b.appendChild(meta);
         b.addEventListener('click', function () { focusSighting(s.id); });
+        ['mouseenter', 'focus'].forEach(function (ev) { b.addEventListener(ev, function () { hotPin(s.id, true); }); });
+        ['mouseleave', 'blur'].forEach(function (ev) { b.addEventListener(ev, function () { hotPin(s.id, false); }); });
         li.appendChild(b);
       } else {
         li.appendChild(el('span', { class: 't' }, s.title));
-        li.appendChild(el('span', { class: 'm' }, meta + ' (location not mapped)'));
+        li.appendChild(meta);
       }
       var url = safeUrl(s.url); if (url) li.appendChild(extLink(url, 'Read post ↗', 'post'));
       list.appendChild(li);
     });
     moreBtn.hidden = items.length <= MOBILE_N;
     moreBtn.setAttribute('aria-controls', 'ufo-list');
+    renderOther(others);
     if (state.map) drawPins(items);
   }
+  function renderOther(others) {
+    var box = $('ufo-other');
+    box.hidden = !others.length;
+    $('ufo-other-n').textContent = String(others.length);
+    var ul = clear($('ufo-other-list'));
+    others.forEach(function (s) {
+      var li = el('li');
+      var url = safeUrl(s.url);
+      li.appendChild(url ? extLink(url, s.title) : el('span', null, s.title));
+      li.appendChild(el('span', { class: 'meta' }, seenText(s)));
+      ul.appendChild(li);
+    });
+  }
 
-  function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
-  function restyleMarkers() {
+  function isDark() {
+    var t = document.documentElement.getAttribute('data-theme');
+    if (t === 'dark' || t === 'light') return t === 'dark';
+    return !(window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+  }
+  function restyleMarkers() { // theme changed: swap the basemap (pins and clusters follow CSS variables)
     if (!state.map) return;
-    var pin = cssVar('--pin'), bg = cssVar('--bg');
-    Object.keys(state.markers).forEach(function (k) { state.markers[k].setStyle({ fillColor: pin, color: bg }); });
+    var dark = isDark();
+    $('ufo-map').classList.toggle('map-dark', dark);
+    $('ufo-map').classList.toggle('map-light', !dark);
+  }
+  function pinIcon(s) {
+    var L = window.L;
+    return L.divIcon({
+      className: 'ufo-pin age-' + ageClass(s) + (approx(s) ? ' approx' : ''),
+      html: '<span class="ufo-pin-dot"></span>',
+      iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -10]
+    });
+  }
+  function clusterIcon(cluster) {
+    var L = window.L, n = cluster.getChildCount();
+    var fresh = cluster.getAllChildMarkers().some(function (m) { return m.options.ufoFresh; });
+    var size = n < 5 ? 34 : n < 15 ? 42 : 50;
+    return L.divIcon({
+      className: 'ufo-cluster' + (fresh ? ' has-fresh' : ''),
+      html: '<span>' + Number(n) + '</span>',
+      iconSize: [size, size]
+    });
   }
   function popupNode(s) {
-    var d = el('div');
-    d.appendChild(el('strong', null, s.title));
-    d.appendChild(el('div', { class: 'muted' }, 'Seen ' + seenText(s) + (placeText(s) ? ' · ' + placeText(s) : '')));
-    if (s.summary) d.appendChild(el('p', null, s.summary));
-    var url = safeUrl(s.url); if (url) d.appendChild(extLink(url, 'Read post ↗'));
+    var d = el('div', { class: 'ufo-pop' });
+    d.appendChild(el('strong', { class: 'ufo-pop-t' }, s.title));
+    d.appendChild(el('div', { class: 'ufo-pop-m' }, (s.sighting_date ? 'Seen ' : 'Posted ') + seenText(s).replace(' (posted)', '')));
+    var pl = el('div', { class: 'ufo-pop-m' }, placeText(s));
+    if (approx(s)) pl.appendChild(el('span', { class: 'approx-tag' }, 'approximate location'));
+    d.appendChild(pl);
+    if (s.summary) d.appendChild(el('p', { class: 'ufo-pop-s' }, s.summary.length > 180 ? s.summary.slice(0, 179).trim() + '…' : s.summary));
+    var url = safeUrl(s.url); if (url) d.appendChild(extLink(url, 'Read post ↗', 'ufo-pop-a'));
     return d;
+  }
+  function fitPins(latlngs) {
+    var map = state.map;
+    if (latlngs.length > 1) map.fitBounds(latlngs, { padding: [40, 40], maxZoom: 5 });
+    else if (latlngs.length === 1) map.setView(latlngs[0], 5);
+    else map.fitBounds(VIEWS.world);
   }
   function drawPins(items) {
     var L = window.L, map = state.map;
-    Object.keys(state.markers).forEach(function (k) { map.removeLayer(state.markers[k]); });
+    state.cluster.clearLayers();
     state.markers = {};
-    var pin = cssVar('--pin'), bg = cssVar('--bg');
-    var pts = items.filter(mapped);
-    var groups = {};
-    pts.forEach(function (s) { var k = s.lat.toFixed(4) + ',' + s.lon.toFixed(4); (groups[k] = groups[k] || []).push(s); });
-    var latlngs = [];
-    Object.keys(groups).forEach(function (k) {
-      var g = groups[k];
-      g.forEach(function (s, i) {
-        var lat = s.lat, lon = s.lon;
-        if (g.length > 1) { var a = 2 * Math.PI * i / g.length; lat += 0.02 * Math.sin(a); lon += 0.02 * Math.cos(a); }
-        var mk = L.circleMarker([lat, lon], { radius: 7, fillColor: pin, color: bg, weight: 2, fillOpacity: 0.9, opacity: 1 });
-        mk.bindPopup(popupNode(s), { maxWidth: 280 });
-        mk.on('click', function () { highlight(s.id); });
-        mk.addTo(map);
-        state.markers[s.id] = mk;
-        latlngs.push([lat, lon]);
-      });
+    var latlngs = [], mks = [];
+    items.filter(mapped).forEach(function (s) {
+      var fresh = ageClass(s) === 'fresh';
+      var mk = L.marker([s.lat, s.lon], { icon: pinIcon(s), ufoFresh: fresh, keyboard: true, title: s.title, riseOnHover: true,
+                                          zIndexOffset: fresh ? 500 : 0 });
+      mk.bindPopup(popupNode(s), { maxWidth: 300, minWidth: 220, className: 'ufo-popup' });
+      mk.on('click', function () { highlight(s.id); });
+      mk.on('popupopen', function () { highlight(s.id); });
+      state.markers[s.id] = mk;
+      mks.push(mk);
+      latlngs.push([s.lat, s.lon]);
     });
-    if (latlngs.length) map.fitBounds(latlngs, { padding: [30, 30], maxZoom: 7 });
-    else map.setView([30, -40], 2);
+    state.cluster.addLayers(mks);
+    state.pinBounds = latlngs;
+    fitPins(latlngs);
+  }
+  function hotPin(id, on) {
+    var mk = state.markers[id]; if (!mk || !state.cluster) return;
+    var shown = state.cluster.getVisibleParent(mk);
+    var node = shown && shown.getElement && shown.getElement();
+    if (state.hotNode && state.hotNode !== node) state.hotNode.classList.remove('is-hot');
+    if (node) node.classList.toggle('is-hot', on);
+    state.hotNode = on ? node : null;
   }
   function highlight(id) {
     var list = $('ufo-list');
@@ -395,20 +467,43 @@
     var mk = state.markers[id];
     var s = (state.data.ufo.sightings || []).filter(function (x) { return x.id === id; })[0];
     if (!state.map || !mk || !s) return;
-    var ll = mk.getLatLng();
-    if (reduceMotion) state.map.setView(ll, 9); else state.map.flyTo(ll, 9, { duration: 0.8 });
-    state.map.once('moveend', function () { mk.openPopup(); });
-    if (reduceMotion) mk.openPopup();
+    hotPin(id, false);
+    var map = state.map, ll = mk.getLatLng();
+    var z = s.geo_precision === 'country' ? 4 : s.geo_precision === 'region' ? 6 : 9;
+    var open = function () { state.cluster.zoomToShowLayer(mk, function () { mk.openPopup(); }); };
+    map.closePopup();
+    if (reduceMotion) { map.setView(ll, z, { animate: false }); open(); }
+    else { map.once('moveend', open); map.flyTo(ll, z, { duration: 0.8 }); }
     highlight(id);
-    if (window.matchMedia('(max-width: 719px)').matches) $('ufo-map').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+    if (window.matchMedia('(max-width: 999px)').matches) $('ufo-map').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+  }
+  function setView(name) {
+    if (!state.map) return;
+    var opts = { padding: [10, 10], animate: !reduceMotion };
+    if (name === 'fit') fitPins(state.pinBounds || []);
+    else if (VIEWS[name]) state.map.fitBounds(VIEWS[name], opts);
   }
   function initMap() {
     if (state.map || !state.mapWanted) return;
     var box = $('ufo-map');
     if (!window.L) { clear(box).appendChild(el('p', { class: 'map-msg' }, 'Map unavailable. The list still works.')); return; }
     var L = window.L;
-    state.map = L.map(box, { scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: true, worldCopyJump: true }).setView([30, -40], 2);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(state.map);
+    state.map = L.map(box, { scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: true, worldCopyJump: true,
+                             minZoom: 1, fadeAnimation: !reduceMotion, zoomAnimation: !reduceMotion,
+                             markerZoomAnimation: !reduceMotion }).fitBounds(VIEWS.world);
+    state.tiles = L.tileLayer(TILE_URL, { maxZoom: 19, attribution: TILE_ATTR }).addTo(state.map);
+    box.classList.toggle('map-dark', isDark());
+    box.classList.toggle('map-light', !isDark());
+    if (L.markerClusterGroup) {
+      state.cluster = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 45, spiderfyOnMaxZoom: true,
+                                             animate: !reduceMotion, iconCreateFunction: clusterIcon, spiderLegPolylineOptions: { weight: 1.5, color: '#7d8b99', opacity: 0.6 } });
+    } else {
+      state.cluster = L.featureGroup(); // plugin failed to load: plain pins, same API subset
+      state.cluster.addLayers = function (ls) { ls.forEach(function (l) { state.cluster.addLayer(l); }); };
+      state.cluster.getVisibleParent = function (m) { return m; };
+      state.cluster.zoomToShowLayer = function (m, cb) { cb(); };
+    }
+    state.cluster.addTo(state.map);
     var items = visibleSightings(); if (items) drawPins(items);
   }
   function lazyMap() {
@@ -420,11 +515,14 @@
   }
   function initUfoFilter() {
     var f = store('aiosd.ufoFilter'); if (['7', '30', 'all'].indexOf(f) >= 0) state.ufoFilter = f;
-    document.querySelectorAll('#ufo .chip').forEach(function (c) {
+    document.querySelectorAll('#ufo .chip[data-filter]').forEach(function (c) {
       c.addEventListener('click', function () {
         state.ufoFilter = c.getAttribute('data-filter'); store('aiosd.ufoFilter', state.ufoFilter);
         guard('ufo', null, renderUfo);
       });
+    });
+    document.querySelectorAll('#ufo [data-view]').forEach(function (b) {
+      b.addEventListener('click', function () { setView(b.getAttribute('data-view')); });
     });
   }
 
