@@ -1,35 +1,35 @@
 {
- "last_run_at": "2026-12-16T18:29:22Z",
- "run_url": null,
+ "last_run_at": "2026-12-16T18:38:37Z",
+ "run_url": "https://github.com/Markdgee/ai-os-dashboard/actions/runs/49874250488",
  "schema": 1,
  "sections": {
   "ai_news": {
    "error": null,
-   "last_success_at": "2026-12-16T18:29:22Z",
+   "last_success_at": "2026-12-16T18:38:37Z",
    "ok": true,
    "source_used": "techcrunch+verge+ars"
   },
   "arsenal": {
    "error": null,
-   "last_success_at": "2026-12-16T18:29:22Z",
+   "last_success_at": "2026-12-16T18:38:37Z",
    "ok": true,
    "source_used": "bbc+gnews"
   },
   "betis": {
-   "error": "gnews-es: news.google.com: HTTP 429",
-   "last_success_at": "2026-12-16T18:29:22Z",
+   "error": null,
+   "last_success_at": "2026-12-16T18:38:37Z",
    "ok": true,
    "source_used": "gnews"
   },
   "bitcoin": {
    "error": null,
-   "last_success_at": "2026-12-16T18:29:22Z",
+   "last_success_at": "2026-12-16T18:38:37Z",
    "ok": true,
    "source_used": "coingecko"
   },
   "oil": {
    "error": null,
-   "last_success_at": "2026-12-16T18:29:22Z",
+   "last_success_at": "2026-12-16T18:38:37Z",
    "ok": true,
    "source_used": "yahoo"
   },
@@ -37,7 +37,7 @@
    "error": null,
    "geocode": {
     "mapped": 33,
-    "nominatim_calls": 2,
+    "nominatim_calls": 0,
     "other": 20,
     "precision": {
      "city": 25,
@@ -46,13 +46,13 @@
     },
     "unmapped": 1
    },
-   "last_success_at": "2026-12-16T18:29:22Z",
+   "last_success_at": "2026-12-16T18:38:37Z",
    "ok": true,
    "source_used": "ufosightingsdaily"
   },
   "weather": {
    "error": null,
-   "last_success_at": "2026-12-16T18:29:22Z",
+   "last_success_at": "2026-12-16T18:38:37Z",
    "ok": true,
    "source_used": "open-meteo"
   }
