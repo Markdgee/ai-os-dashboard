@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-15T03:31:41Z",
+ "generated_at": "2026-12-16T11:42:13Z",
  "schema": 1,
  "sightings": [
+  {
+   "first_seen": "2026-12-16T11:42:13Z",
+   "geo_src": null,
+   "id": "bf089568b95a",
+   "lat": null,
+   "lon": null,
+   "place": {
+    "city": "NASA Curiosity Photo",
+    "country": null,
+    "region": null,
+    "text": "NASA Curiosity Photo"
+   },
+   "published": "2026-12-16T04:49:40Z",
+   "raw_title": "Artificial Light Beams Up From Mars Surface In NASA Curiosity Photo, April 2014, UFO Sighting News.",
+   "sighting_date": null,
+   "summary": "Date of discovery: April 6, 2014 (Repost Dec 16, 2026, original post April 6, 2014) Location of discovery: Mars, Gale Crater near the Kimberley waypoint, Curiosity rover Source: NASA/JPL-Caltech Curiosity Navcam photo, sol 589, taken April 3, 2014 Guys, this is one of my most fa…",
+   "title": "Artificial Light Beams Up From Mars Surface In NASA Curiosity Photo, April 2014",
+   "url": "https://www.ufosightingsdaily.com/2026/12/artificial-light-beams-up-from-mars.html"
+  },
   {
    "first_seen": "2026-12-15T03:31:41Z",
    "geo_src": null,
@@ -173,6 +192,25 @@
    "url": "https://www.ufosightingsdaily.com/2026/12/blue-glowing-egg-ufo-crashes-near.html"
   },
   {
+   "first_seen": "2026-12-16T11:42:13Z",
+   "geo_src": "nominatim",
+   "id": "bf8ce8737371",
+   "lat": 40.9368,
+   "lon": -94.895,
+   "place": {
+    "city": "Nodaway",
+    "country": "US",
+    "region": "Iowa",
+    "text": "Nodaway, Iowa"
+   },
+   "published": "2026-12-16T02:25:58Z",
+   "raw_title": "Three Bright UFOs Chase Each Other Over Nodaway, Iowa, One Looks Like Blue Metallic Disc, Dec 6, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-06",
+   "summary": "AI mock-up of the sighting described below. Date of sighting: Dec 6, 2026, about 8:35 PM Location of sighting: Nodaway, Iowa, USA, heading west on Highway 34 from Creston Source: NUFORC 203208 Guys, three bright UFOs were seen chasing each other over Iowa for thirty minutes, app…",
+   "title": "Three Bright UFOs Chase Each Other Over Nodaway, Iowa, One Looks Like Blue Metallic Disc",
+   "url": "https://www.ufosightingsdaily.com/2026/12/three-bright-ufos-chase-each-other-over.html"
+  },
+  {
    "first_seen": "2026-12-15T03:31:41Z",
    "geo_src": "geonames",
    "id": "898d385757a7",
@@ -270,6 +308,25 @@
    "summary": "Date of sighting: December 2, 2026 Location of sighting: Cabo Rojo, Puerto Rico Source: ABC News / TikTok https://www.tiktok.com/@abcnews/video/7715245180168768799 A huge glowing orange orb was caught on camera hanging in the night sky over Cabo Rojo, Puerto Rico, and it is not…",
    "title": "Glowing Orange Orb Moves Slowly Over Cabo Rojo, Puerto Rico",
    "url": "https://www.ufosightingsdaily.com/2026/12/glowing-orange-orb-moves-slowly-over.html"
+  },
+  {
+   "first_seen": "2026-12-16T11:42:13Z",
+   "geo_src": null,
+   "id": "da12cfd0118a",
+   "lat": null,
+   "lon": null,
+   "place": {
+    "city": "Bostwick",
+    "country": "Second Cube Appears",
+    "region": "Georgia",
+    "text": "Bostwick, Georgia, Second Cube Appears"
+   },
+   "published": "2026-12-16T02:19:05Z",
+   "raw_title": "Rainbow Cube UFO Twists And Changes Colors Over Bostwick, Georgia, Second Cube Appears, Dec 1, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-01",
+   "summary": "AI mock-up of the sighting described below. Date of sighting: Dec 1, 2026, about 10:02 PM Location of sighting: Bostwick, Georgia, USA Source: NUFORC 203055 Guys, a rainbow cube UFO was seen twisting in the sky over Georgia, and then a second cube appeared beside it. On Dec 1, 2…",
+   "title": "Rainbow Cube UFO Twists And Changes Colors Over Bostwick, Georgia, Second Cube Appears",
+   "url": "https://www.ufosightingsdaily.com/2026/12/rainbow-cube-ufo-twists-and-changes.html"
   },
   {
    "first_seen": "2026-12-08T08:09:31Z",

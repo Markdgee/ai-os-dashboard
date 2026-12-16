@@ -12,6 +12,12 @@
    "src": "miss",
    "ts": "2026-12-01T19:30:12Z"
   },
+  "bostwick|georgia|second cube appears": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-16T11:42:13Z"
+  },
   "bottineau county|north dakota|us": {
    "lat": null,
    "lon": null,
@@ -90,6 +96,12 @@
    "src": "geonames",
    "ts": "2026-12-15T03:31:41Z"
   },
+  "nasa curiosity photo||": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-16T11:42:13Z"
+  },
   "nasa mars trek map||": {
    "lat": null,
    "lon": null,
@@ -113,6 +125,12 @@
    "lon": null,
    "src": "miss",
    "ts": "2026-12-07T08:54:46Z"
+  },
+  "nodaway|iowa|us": {
+   "lat": 40.9368,
+   "lon": -94.895,
+   "src": "nominatim",
+   "ts": "2026-12-16T11:42:13Z"
   },
   "pimpri-chinchwad||in": {
    "lat": 18.6187,

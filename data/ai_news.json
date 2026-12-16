@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-15T23:47:00Z",
+ "generated_at": "2026-12-16T11:42:13Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-16T03:42:00Z",
+   "source": "TechCrunch",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-15T23:48:41Z",
+   "source": "TechCrunch",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+  },
   {
    "lang": "en",
    "published": "2026-12-15T23:35:00Z",
@@ -196,20 +210,6 @@
    "source": "TechCrunch",
    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-14T17:00:00Z",
-   "source": "TechCrunch",
-   "title": "Google’s new Gemini agent takes on Muse and Instinct",
-   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-14T12:00:59Z",
-   "source": "Ars Technica",
-   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
   }
  ],
  "schema": 1
