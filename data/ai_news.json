@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-17T08:21:09Z",
+ "generated_at": "2026-12-17T15:21:36Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-17T15:21:16Z",
+   "source": "TechCrunch",
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-17T14:30:22Z",
+   "source": "TechCrunch",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-17T13:30:00Z",
+   "source": "The Verge",
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-17T12:00:05Z",
+   "source": "Ars Technica",
+   "title": "Open models had a moment this year: Here's what you need to know about them.",
+   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
+  },
   {
    "lang": "en",
    "published": "2026-12-17T04:53:24Z",
@@ -182,34 +210,6 @@
    "source": "TechCrunch",
    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-15T21:45:14Z",
-   "source": "The Verge",
-   "title": "Gemini’s computer use is now free on Mac",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-15T21:34:10Z",
-   "source": "TechCrunch",
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-15T21:09:49Z",
-   "source": "The Verge",
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-15T20:49:47Z",
-   "source": "TechCrunch",
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
   }
  ],
  "schema": 1
