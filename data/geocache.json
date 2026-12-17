@@ -6,6 +6,12 @@
    "src": "nominatim",
    "ts": "2026-12-01T19:30:12Z"
   },
+  "alamogordo|new mexico|us": {
+   "lat": 32.8995,
+   "lon": -105.9603,
+   "src": "geonames",
+   "ts": "2026-12-17T08:21:09Z"
+  },
   "bostwick|georgia|us": {
    "lat": 33.7374,
    "lon": -83.5145,
@@ -89,6 +95,12 @@
    "lon": -89.4012,
    "src": "geonames",
    "ts": "2026-12-16T18:27:31Z"
+  },
+  "minneapolis|minnesota|us": {
+   "lat": 44.98,
+   "lon": -93.2638,
+   "src": "geonames",
+   "ts": "2026-12-17T08:21:09Z"
   },
   "needles|california|us": {
    "lat": 34.8383,

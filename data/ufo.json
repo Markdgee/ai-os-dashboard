@@ -1,7 +1,28 @@
 {
- "generated_at": "2026-12-17T01:46:12Z",
+ "generated_at": "2026-12-17T08:21:09Z",
  "schema": 1,
  "sightings": [
+  {
+   "first_seen": "2026-12-17T08:21:09Z",
+   "geo_precision": null,
+   "geo_src": null,
+   "id": "e1a0dd072c1b",
+   "kind": "other",
+   "lat": null,
+   "lon": null,
+   "place": {
+    "city": "NASA Curiosity Photo",
+    "country": null,
+    "region": null,
+    "text": "NASA Curiosity Photo"
+   },
+   "published": "2026-12-17T07:30:41Z",
+   "raw_title": "Stunning Martian God Statue Found On Mars In NASA Curiosity Photo, Oct 2015, UFO Sighting News.",
+   "sighting_date": null,
+   "summary": "Date of discovery: October 11, 2015 (Repost Dec 17, 2026, original post October 11, 2015) Location of discovery: Mars, Gale Crater, Curiosity rover Mastcam photo, sol 771 Source: NASA/JPL-Caltech Curiosity Mastcam raw photo 0771MR0033150050403893E01_DXXX Guys, this is one of my…",
+   "title": "Stunning Martian God Statue Found On Mars In NASA Curiosity Photo, Oct 2015",
+   "url": "https://www.ufosightingsdaily.com/2026/12/stunning-martian-god-statue-found-on.html"
+  },
   {
    "first_seen": "2026-12-17T01:46:12Z",
    "geo_precision": null,
@@ -407,6 +428,48 @@
    "summary": "Date of sighting: Dec 1, 2026 Location of sighting: Popocatépetl, Mexico Source: X at https://x.com/webcamsdemexico/status/2128104921547301276 Watch this hot video of a glowing sphere recorded on night vision live cam of the famous Popocatepetl volcano in Mexico. It happened a f…",
    "title": "Giant Glowing Orb Enters Side Of Volcano In Mexico",
    "url": "https://www.ufosightingsdaily.com/2026/12/giant-glowing-orb-enters-side-of.html"
+  },
+  {
+   "first_seen": "2026-12-17T08:21:09Z",
+   "geo_precision": "city",
+   "geo_src": "geonames",
+   "id": "2aff6f943239",
+   "kind": "sighting",
+   "lat": 32.8995,
+   "lon": -105.9603,
+   "place": {
+    "city": "Alamogordo",
+    "country": "US",
+    "region": "New Mexico",
+    "text": "Alamogordo, New Mexico"
+   },
+   "published": "2026-12-17T02:22:00Z",
+   "raw_title": "Black Triangle UFO With Light On Each Corner Flies Over Military Witness In Alamogordo, New Mexico, Nov 29, 2026, UAP Sighting News.",
+   "sighting_date": "2026-11-29",
+   "summary": "Date of sighting: Nov 29, 2026, about 7:30 PM Location of sighting: Alamogordo, New Mexico, USA Source: NUFORC 203008 Guys, a black triangle UFO flew right over a military witness in Alamogordo, New Mexico, with a light on each corner. On Nov 29, 2026, at about 7:30 PM, the witn…",
+   "title": "Black Triangle UFO With Light On Each Corner Flies Over Military Witness In Alamogordo, New Mexico",
+   "url": "https://www.ufosightingsdaily.com/2026/12/black-triangle-ufo-with-light-on-each.html"
+  },
+  {
+   "first_seen": "2026-12-17T08:21:09Z",
+   "geo_precision": "city",
+   "geo_src": "geonames",
+   "id": "a5fb9a736355",
+   "kind": "sighting",
+   "lat": 44.98,
+   "lon": -93.2638,
+   "place": {
+    "city": "Minneapolis",
+    "country": "US",
+    "region": "Minnesota",
+    "text": "Minneapolis, Minnesota"
+   },
+   "published": "2026-12-17T02:09:56Z",
+   "raw_title": "White Spinning UFO Changes Into Cigar And Zooms Off Over Minneapolis, Minnesota, Nov 29, 2026, UAP Sighting News.",
+   "sighting_date": "2026-11-29",
+   "summary": "Date of sighting: Nov 29, 2026, about 6:47 AM Location of sighting: Minneapolis, Minnesota, USA Source: NUFORC 203002 Guys, a bright white UFO was spinning over Minneapolis, and then it changed shape into a cigar and zoomed off. On Nov 29, 2026, at about 6:47 AM, a witness walke…",
+   "title": "White Spinning UFO Changes Into Cigar And Zooms Off Over Minneapolis, Minnesota",
+   "url": "https://www.ufosightingsdaily.com/2026/12/white-spinning-ufo-changes-into-cigar.html"
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",
