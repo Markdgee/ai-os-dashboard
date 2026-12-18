@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-18T15:56:19Z",
+ "generated_at": "2026-12-18T20:28:53Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-18T17:59:32Z",
+   "source": "Ars Technica",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-18T17:00:22Z",
+   "source": "Ars Technica",
+   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-18T16:33:45Z",
+   "source": "Ars Technica",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-18T16:00:00Z",
+   "source": "TechCrunch",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+  },
   {
    "lang": "en",
    "published": "2026-12-18T13:00:03Z",
@@ -75,7 +103,7 @@
    "lang": "en",
    "published": "2026-12-17T19:30:32Z",
    "source": "TechCrunch",
-   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "title": "Small pipes could be a big business — if Autofac can automate it",
    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
   },
   {
@@ -96,7 +124,7 @@
    "lang": "en",
    "published": "2026-12-17T18:29:37Z",
    "source": "TechCrunch",
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
   },
   {
@@ -182,34 +210,6 @@
    "source": "TechCrunch",
    "title": "How Higgsfield built a fast-growing business around AI video",
    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T01:09:22Z",
-   "source": "TechCrunch",
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T00:21:58Z",
-   "source": "TechCrunch",
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-16T22:01:11Z",
-   "source": "TechCrunch",
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-16T20:48:54Z",
-   "source": "TechCrunch",
-   "title": "State AGs say they don’t need new laws to rein in frontier AI",
-   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
   }
  ],
  "schema": 1
