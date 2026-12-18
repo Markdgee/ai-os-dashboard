@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-18T09:28:00Z",
+ "generated_at": "2026-12-18T15:56:19Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-18T13:00:03Z",
+   "source": "The Verge",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+  },
   {
    "lang": "en",
    "published": "2026-12-18T02:01:55Z",
@@ -12,7 +19,7 @@
    "lang": "en",
    "published": "2026-12-18T01:32:25Z",
    "source": "TechCrunch",
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
   },
   {
@@ -203,13 +210,6 @@
    "source": "TechCrunch",
    "title": "State AGs say they don’t need new laws to rein in frontier AI",
    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-16T18:47:34Z",
-   "source": "Ars Technica",
-   "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-   "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
   }
  ],
  "schema": 1
