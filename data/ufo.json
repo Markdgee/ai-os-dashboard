@@ -1,7 +1,70 @@
 {
- "generated_at": "2026-12-18T02:44:16Z",
+ "generated_at": "2026-12-18T09:28:00Z",
  "schema": 1,
  "sightings": [
+  {
+   "first_seen": "2026-12-18T09:28:00Z",
+   "geo_precision": null,
+   "geo_src": null,
+   "id": "474bf4129c6d",
+   "kind": "other",
+   "lat": null,
+   "lon": null,
+   "place": {
+    "city": "NASA Curiosity Photo",
+    "country": null,
+    "region": null,
+    "text": "NASA Curiosity Photo"
+   },
+   "published": "2026-12-18T05:07:34Z",
+   "raw_title": "Alien Woman On Mars Watching Rover From Hill In NASA Curiosity Photo, May 2015, UFO Sighting News.",
+   "sighting_date": null,
+   "summary": "Date of discovery: May 2015 (Repost Dec 18, 2026, original post August 4, 2015)Location of discovery: Mars, Curiosity rover Mastcam photo, sol 1001Source: NASA/JPL-Caltech Curiosity Mastcam raw photo 1001ML0044610000305331D01_DXXXGuys, this is a famous discovery from the NASA ar…",
+   "title": "Alien Woman On Mars Watching Rover From Hill In NASA Curiosity Photo, May 2015",
+   "url": "https://www.ufosightingsdaily.com/2026/12/alien-woman-on-mars-watching-rover-from.html"
+  },
+  {
+   "first_seen": "2026-12-18T09:28:00Z",
+   "geo_precision": "country",
+   "geo_src": "centroid",
+   "id": "ff4eb565ed22",
+   "kind": "sighting",
+   "lat": 15.87,
+   "lon": 100.993,
+   "place": {
+    "city": null,
+    "country": "TH",
+    "region": null,
+    "text": "Thailand"
+   },
+   "published": "2026-12-18T03:05:39Z",
+   "raw_title": "Jellyfish UFO Senses Man Recording It And Flees Between Bangkok Skyscrapers, Thailand, Dec 2026, UAP Sighting News VIDEO!!!",
+   "sighting_date": null,
+   "summary": "Date of sighting: Dec 2026Location of sighting: Bangkok, Thailand - seen from a skyscraper restaurant windowSource: TikTok - https://vt.tiktok.com/ZSGxTM1MW/This is 100% real. A jellyfish UFO was recorded floating between the skyscrapers of Bangkok, Thailand, and the moment the…",
+   "title": "Jellyfish UFO Senses Man Recording It And Flees Between Bangkok Skyscrapers, Thailand, Dec 2026",
+   "url": "https://www.ufosightingsdaily.com/2026/12/jellyfish-ufo-senses-man-recording-it.html"
+  },
+  {
+   "first_seen": "2026-12-18T09:28:00Z",
+   "geo_precision": null,
+   "geo_src": null,
+   "id": "4179bfc71a37",
+   "kind": "other",
+   "lat": null,
+   "lon": null,
+   "place": {
+    "city": "NASA Mars Trek Map",
+    "country": null,
+    "region": null,
+    "text": "NASA Mars Trek Map"
+   },
+   "published": "2026-12-18T08:20:30Z",
+   "raw_title": "5km Alien City Found On Edge Of Mars Crater In NASA Mars Trek Map, Dec 18, 2026, UFO Sighting News VIDEO!!!",
+   "sighting_date": "2026-12-18",
+   "summary": "Date of discovery: Dec 18, 2026Location of discovery: Mars, on the edge of a crater, approx. 31.887 S, 78.346 WSource: NASA Mars TrekI found a 5km alien city on the edge of a Mars crater in the NASA Mars Trek map. Look closely at the structures circled in the photo above. These…",
+   "title": "5km Alien City Found On Edge Of Mars Crater In NASA Mars Trek Map",
+   "url": "https://www.ufosightingsdaily.com/2026/12/5km-alien-city-found-on-edge-of-mars.html"
+  },
   {
    "first_seen": "2026-12-17T08:21:09Z",
    "geo_precision": null,
