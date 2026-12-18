@@ -1,6 +1,27 @@
 {
- "generated_at": "2026-12-17T23:35:44Z",
+ "generated_at": "2026-12-18T02:44:16Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-18T02:01:55Z",
+   "source": "The Verge",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-18T01:32:25Z",
+   "source": "TechCrunch",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-18T01:02:00Z",
+   "source": "TechCrunch",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+  },
   {
    "lang": "en",
    "published": "2026-12-17T22:16:36Z",
@@ -185,31 +206,10 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-16T20:40:00Z",
-   "source": "TechCrunch",
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-16T20:38:07Z",
-   "source": "TechCrunch",
-   "title": "Muse arrives on Meta AI glasses in the US",
-   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-16T18:47:34Z",
    "source": "Ars Technica",
    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-16T18:30:00Z",
-   "source": "The Verge",
-   "title": "You can talk to Muse on Meta’s AI smart glasses now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
   }
  ],
  "schema": 1

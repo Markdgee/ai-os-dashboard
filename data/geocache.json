@@ -66,6 +66,12 @@
    "src": "nominatim",
    "ts": "2026-12-16T18:27:31Z"
   },
+  "gardiner|nebraska|us": {
+   "lat": 41.3575,
+   "lon": -97.5648,
+   "src": "nominatim",
+   "ts": "2026-12-18T02:44:16Z"
+  },
   "hot springs|arkansas|us": {
    "lat": 34.5037,
    "lon": -93.0552,
@@ -137,6 +143,12 @@
    "lon": -74.2776,
    "src": "geonames",
    "ts": "2026-12-01T19:30:12Z"
+  },
+  "redmond|oregon|us": {
+   "lat": 44.2726,
+   "lon": -121.1739,
+   "src": "geonames",
+   "ts": "2026-12-18T02:44:16Z"
   },
   "rotterdam||nl": {
    "lat": 51.9225,
