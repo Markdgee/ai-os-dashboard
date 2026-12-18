@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-18T20:28:53Z",
+ "generated_at": "2026-12-18T23:52:49Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-18T23:43:27Z",
+   "source": "TechCrunch",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-18T23:04:08Z",
+   "source": "The Verge",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-18T22:37:33Z",
+   "source": "The Verge",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-18T22:19:44Z",
+   "source": "TechCrunch",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-18T21:59:31Z",
+   "source": "Ars Technica",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-18T20:48:26Z",
+   "source": "TechCrunch",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+  },
   {
    "lang": "en",
    "published": "2026-12-18T17:59:32Z",
@@ -168,48 +210,6 @@
    "source": "TechCrunch",
    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T15:21:16Z",
-   "source": "TechCrunch",
-   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T15:00:00Z",
-   "source": "The Verge",
-   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T14:30:22Z",
-   "source": "TechCrunch",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T13:30:00Z",
-   "source": "The Verge",
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T12:00:05Z",
-   "source": "Ars Technica",
-   "title": "Open models had a moment this year: Here's what you need to know about them.",
-   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T04:53:24Z",
-   "source": "TechCrunch",
-   "title": "How Higgsfield built a fast-growing business around AI video",
-   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
   }
  ],
  "schema": 1

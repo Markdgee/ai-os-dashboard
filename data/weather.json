@@ -1,11 +1,11 @@
 {
  "current": {
   "code": 51,
-  "feels_c": 5.8,
-  "precip_mm": 0.03,
-  "temp_c": 8.2,
-  "time": "2026-12-18T20:15:00Z",
-  "wind_kmh": 7.9
+  "feels_c": 7.0,
+  "precip_mm": 0.08,
+  "temp_c": 9.4,
+  "time": "2026-12-18T23:45:00Z",
+  "wind_kmh": 13.3
  },
  "daily": [
   {
@@ -16,28 +16,28 @@
    "precip_prob": 100
   },
   {
-   "code": 55,
+   "code": 61,
    "date": "2026-12-19",
-   "max_c": 9.7,
+   "max_c": 10.1,
    "min_c": 6.2,
    "precip_prob": 100
   },
   {
-   "code": 61,
+   "code": 63,
    "date": "2026-12-20",
-   "max_c": 8.5,
-   "min_c": 4.4,
-   "precip_prob": 88
+   "max_c": 8.3,
+   "min_c": 3.6,
+   "precip_prob": 96
   },
   {
-   "code": 55,
+   "code": 53,
    "date": "2026-12-21",
-   "max_c": 9.2,
-   "min_c": 4.2,
-   "precip_prob": 92
+   "max_c": 9.1,
+   "min_c": 3.6,
+   "precip_prob": 93
   }
  ],
- "generated_at": "2026-12-18T20:28:53Z",
+ "generated_at": "2026-12-18T23:52:49Z",
  "location": {
   "lat": 53.35,
   "lon": -6.26,
