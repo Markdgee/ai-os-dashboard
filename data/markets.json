@@ -1,19 +1,19 @@
 {
  "bitcoin": {
-  "as_of": "2026-12-18T23:52:19Z",
+  "as_of": "2026-12-19T04:58:22Z",
   "eur": {
    "change_basis": "24h",
-   "change_pct": 3.01,
-   "price": 42895.0
+   "change_pct": 5.74,
+   "price": 43938.0
   },
   "source": "coingecko",
   "usd": {
    "change_basis": "24h",
-   "change_pct": 2.46,
-   "price": 45784.0
+   "change_pct": 5.19,
+   "price": 46897.0
   }
  },
- "generated_at": "2026-12-18T23:52:49Z",
+ "generated_at": "2026-12-19T04:59:22Z",
  "oil": {
   "brent": {
    "as_of": "2026-12-18T21:59:30Z",

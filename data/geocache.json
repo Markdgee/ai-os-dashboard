@@ -78,6 +78,13 @@
    "src": "geonames",
    "ts": "2026-12-01T19:30:12Z"
   },
+  "incredible speed||": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-19T04:59:22Z",
+   "v": 3
+  },
   "kansas city|missouri|us": {
    "lat": 39.0997,
    "lon": -94.5786,
@@ -125,6 +132,12 @@
    "lon": 73.8037,
    "src": "geonames",
    "ts": "2026-12-14T07:01:54Z"
+  },
+  "pullman|washington|us": {
+   "lat": 46.7313,
+   "lon": -117.1796,
+   "src": "geonames",
+   "ts": "2026-12-19T04:59:22Z"
   },
   "rabat|morocco|": {
    "lat": 34.0132,
