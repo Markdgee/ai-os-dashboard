@@ -1,6 +1,27 @@
 {
- "generated_at": "2026-12-18T23:52:49Z",
+ "generated_at": "2026-12-19T15:51:34Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-19T15:00:00Z",
+   "source": "The Verge",
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-19T14:00:00Z",
+   "source": "The Verge",
+   "title": "Of course AI can’t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-19T13:00:00Z",
+   "source": "The Verge",
+   "title": "Our favorite Installer things of 2026",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+  },
   {
    "lang": "en",
    "published": "2026-12-18T23:43:27Z",
@@ -189,27 +210,6 @@
    "source": "TechCrunch",
    "title": "Meta’s Muse wants to be the voice of your app",
    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T18:00:08Z",
-   "source": "TechCrunch",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T17:42:57Z",
-   "source": "TechCrunch",
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T17:00:00Z",
-   "source": "TechCrunch",
-   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
   }
  ],
  "schema": 1
