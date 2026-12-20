@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-19T22:58:15Z",
+ "generated_at": "2026-12-20T14:25:26Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-20T11:59:15Z",
+   "source": "The Verge",
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+  },
   {
    "lang": "en",
    "published": "2026-12-19T20:43:28Z",
@@ -203,13 +210,6 @@
    "source": "TechCrunch",
    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T18:12:25Z",
-   "source": "The Verge",
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
   }
  ],
  "schema": 1

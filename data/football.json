@@ -1,183 +1,183 @@
 {
- "generated_at": "2026-12-20T07:58:39Z",
+ "generated_at": "2026-12-20T14:25:26Z",
  "schema": 1,
  "teams": {
   "arsenal": {
    "items": [
     {
      "lang": "en",
-     "published": "2026-12-20T07:52:19Z",
-     "source": "Arsenal.com",
-     "title": "Preview: Arsenal v Manchester United",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcldkTVBROXMtdG9hblY0NFplcUVua1V1MER5RGxjR0VGN0pOZVV2VXVzT3JGVXpNR2txdmhhemVQRDJVVnFkMUVZMTB2b0FfQ3d6UHdIYm5MRXVmT3FodHlKVjh5VFRtTEk3TGNoNEV5dTNwQVI1aTFTSi1qMl9VTGlIUQ?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T07:52:19Z",
-     "source": "Arsenal.com",
-     "title": "Inside Training: Watch us prepare for Man United",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYnVtdmh0WHVsWnhqSkxWcGNFM2t5LWNzdjVrNWhKQzVXcXltcXh3eTR0a01ZTHFlV1RMbFFRdjBZRzZzVF9vNW91NHg3bDZNT2RBaFZ2blRQeXluYW4xZVJ2bUhmcE5iSHczVFdoQkRXOWZOcEhHZEViSWlBenUzallxckRHcnJMV2I5aGYxVDg2TDQ?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T07:39:00Z",
-     "source": "Yahoo",
-     "title": "Arsenal urged to launch shock January raid for Manchester United star as ex-Gunners striker identifies ideal transfer target",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUXNPRDZwcnFvR3ZodmFxNHZSazhhdlR1OUhKYTJzanpYM1lfWHp3SC1SbnlTekVHTFhicU1iSll5X3l1YnRnLXc5d2ZOOGlKQ2VhaHJfZWZIQVVMUHFoekpwSEZKR1ZWUVVldHdMbnprclRfZ0dadGJycFhJaXJLTFpLaHZMb1RKLWc?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T07:29:36Z",
-     "source": "Goal.com",
-     "title": "Arsenal boss Mikel Arteta issues Bukayo Saka training update ahead of Man Utd test",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1RVR3BQVmhLekRweGE2eXFRd3MtX3A3SGZJUTIxZVR6RUg3YmppN1VFRFFLM1VFUjRpY01xUXJPazdWd0gzQXZxMENmUnZrVGw2eW1ud2loLUtFZTZ4WEFrR2kybFlzUUs5U0UzenNFR1dtMFdBaXVYMXlKcHRfYktCLTFMQzlCeF9pa19MVmRKOEpUdURCaVB1dGxZUnlELUFnVUpSa0g?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T07:02:32Z",
-     "source": "Football London",
-     "title": "Mikel Arteta admits Arsenal 'fear' and how he's changed in seven years as manager",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGRLYW9iNHUweHNQamx0MkNsMmZpYkpqOXR0dXZROTZlWHlrb19fV3BaZlRYMm1iR2VISDBCNW0yNmw3b3ZDSVFyNjFObkZsZnZNLW5TcFUzek9wbEZsSzRuZ2tYQXVjLVJRMFpZVVdKdkhXcmhyUmNaNFJxVURrd2FPR0cyZVNvQ0lyeUVR?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T07:02:16Z",
-     "source": "London Evening Standard",
-     "title": "How to watch Arsenal vs Man Utd: TV channel and live stream",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbm1pRmw1ajZDUnBaalRxbXNaRTZfM3Z5dWlRWmJzQmUyQTRNelBMMEpPcklMcXFiYWpJWDlwYjZFMnZraVFabkwxaE1GZVpxSndEeWdNUmVLWWVraVh4Q2RxeTY2OHZTMXlfOGdvdFdHQ0JvdVkwcUpfSGRBV0tNeGkwLUN0YnY2dV9WNEZuZTBsdWh1MWt2ZkpHSkhaRDdjMTAyUEhZbzR3cU8tZ3ZUZWJkVF85UkVoVWozeTMwdmNCdEtDWWFWS3F3Z191TjQ?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T07:00:00Z",
-     "source": "The Mirror",
-     "title": "'Arsenal and Chelsea wanted to sign me - I regret snubbing Mikel Arteta'",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaWJZS24wMTFVSnBhMGR4Yl9oREVoNU9Bd01QUTFYQ1Q5TW1sMk9IMHBpQ3c0SXNaSXZ1SWE0M1p2QlJFSFFiSFB5UTQ4Z3FtRkNyVkZrcGIzX01KdEwtV1E4NDJxdm1GUkstZ1gzc2twU3lkZTVaX20yTzhmUzVqSi1GWlNnV1N0UGk3NzBZX01HbXhFazl3Tk95R2poUXBPYUNJWDJISQ?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T07:00:00Z",
-     "source": "The Telegraph",
-     "title": "Mikel Arteta interview: Mauricio Pochettino guided, protected and inspired me",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQamVUbmkxaTlzT1FOdGxQVHhvYWxScHFxUWRMNEhCUjNHZU5ldjVVcXQzMXpXWFM0My1wNWVIN284OThPT3JjOXZ1Wmd0b0l0UmR4SGlXMDNQdWNhbVlNY3dmdU1vcm0weWZYX2UxQWF0ODNrNmVnTnlNU0tYb0ZmTlRJLWlIZ0VKM1M1bTNGTDBNU0RyOGxndldzbktJbThFUXltR2hMalFxU2M2?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T06:03:05Z",
-     "source": "Liverpool.com",
-     "title": "Liverpool's next 5 games compared to Arsenal and Man City with Andoni Iraola task for 2027 clear",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYVZmaTdNOWVNYjlOYVN4dFI0VzhqX2xjOUNWSDhOTXpmOWctLUFUcmhTOTdGU1hvN1FhVkNjaHdNUlRvZnFXWkdaRUxKZWFjbXBjaTZFMi1tdlg1cXFtLUVtTXRGa1pFdHRxbkZjVkdydm1fWmNhQ2sxS3F0bUtjWGVuQWh1QmNodlc4a2lpaFlvVEpzc25DMdIBngFBVV95cUxQNFFwRnNvamk2eHdjcjRuLWZFX2pBRjM2V2libmlUOXQwcHJPb0dWZEIxUTVDOXJzY19PME8wTlNnbVZjZTJ2QVB2WXNybDdlWjdIOWQ5SDhRTDdPVkh2dmxjQ0FqcHFYc0RWcHhRckNESFU4VnUtUzZhRU5Kbk4zbVZhSUh5MXZiUmxxZTU0TlB2MExFWktrYTFJLUpLQQ?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T06:01:45Z",
-     "source": "Football London",
-     "title": "Arsenal predicted line-up vs Man Utd as Christos Tzolis decision among four big calls",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWQwMW5ZX09nT1p2cHE3cDVqSjNBU2hFbVB6WVh4bEtJWVZuT3M0dW9RWGhJM0d3RG15RXV6bE92RV9ReXQ2eUl0VTZfQk0wVjc3XzkxdXlLeUx4WEo1WFVESC1PbFVZdDNIVmhwYTlrYXhiMVBWTTBoWmltZ0dZLVc4cmlvZWhnUjkwNGpwaWVDczNBTlhHRw?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T06:00:33Z",
-     "source": "Sportsgambler",
-     "title": "Arsenal vs Manchester United Prediction, Betting Tips, Lineups & Odds | 20 Dec 2026",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWhKeFhseGNCeEJXbnRrWjBiQVhaQTRhdkZyZWhVOEhYSDVZaC1EdWxpOHB5d3pETFNWc2IxU1BZa09CMjZyX1JlY0FYTFVPbDdTdEZBdXZ5MllxSERaZ0NXSDBTZDZVc01fSkRzMVl5OW11NFVyZUpQRkZsYk9fSHYtR1pyUFUwaFFKbTIwVlFtaC01cXFMeUFtSndzTHkxb1BmRUg1UFlrODlwS2ZSdF9ZUlpxOFk?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T05:30:00Z",
-     "source": "Daily Express",
-     "title": "Man Utd guaranteed to be without four players vs Arsenal as squad confirmed",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU0RDOGktWGMwRnZ2Q0NJdjhiaDdzZHBkZlA4TEN3MEh4M2VJNkgtXzlMVnRPcW5PUHBRcV9zd0dtUDZPWXo2YmI2b2d1cERRdUNqWTJwV1kzSWRsd3NzN0IzNGlmejE4TEJRbFdtQUlfU1pTb0hvdDBZYUVtdDFTbHRxWEZTVWtyM1dF0gGQAUFVX3lxTE5kZWMwS1ZRTWxnWWp0eWUzVVJXYTU5QkZlQkhWWHU3NGZrM0QyczI1MDFOUFYyTG9xMU1WS2lZOURBTE1UNXdPekcybW03b1JfcU1ZS3ZqM1l6bFE0LUxvdE1oOEVFMS13dENHbmoydXQ3dWt6d1dsT1BoazB0SnlzSGJDb0tjRGttN2tfQVlKaA?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T05:09:59Z",
-     "source": "The New York Times",
-     "title": "Arsenal vs Manchester United: Key players, predictions and memories from a classic Premier League match-up",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2pOckRsWF9ISWdXS3VidF8tM3hkbGFPUWZqWVpwYWZWOUxHdTZUWXJIempGWmtDRWdQMTJMNFRTbU5zZ1RxREJFYVl1LWd4VEdqMFlBdWplbDdMX2lJYkI3Z3BwTlhnNG9RRDI2QzZCeDdwZ3B2V1lueDdrOG5jbE5rZGpwQlBFR2pFWkJBRWZ3Q01JVGRXcEJWM0t1R2FwLTY0?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T04:00:00Z",
-     "source": "Manchester Evening News",
-     "title": "Manchester United line-up vs Arsenal predicted as bold call made and Marcus Rashford returns",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmo1YUxGWE41RGRvS0NTZE04VGRqZ00wbWlFU21uLTFkVFBGWmFxb3dNeUFvMVltYzlueUZpS0lURWxrcVExbE1KTk1oTnJ6ZWJlVVBpaHROeklTUnMxRWJWSHk2Y09ReVhyYjExSnQ5d3NuWldRR084YWVvcm5FSmxWVmo2RktPcGNqRnlHV2NrRGxULWRR0gGcAUFVX3lxTE1kU1hRVUJyVVNCWDNqX0wzVzFMVGR6bUhUTHFBRmU2ZkFCNnpPVDJVay1QV1RtOXFnVUdiN3ROazdpTG4ySzdySzhuNTg2U1hSVHBGelRhd1AteldlUi1fYlh2bXBqbXozS1p0YTVHcDZNczF0MmlMVm1WQzVTM3JDTVRMZGtzamRLZW5NMEJycU13MGxLdGpGamNSSQ?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T03:19:46Z",
-     "source": "Squawka",
-     "title": "Arsenal vs Manchester United predictions today (4.30pm KO): Leaders to shut out sorry United",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQekMydlVHTGpZLTZLbHU4WmRsRVp0N1ktNVprdWhfR25tbVRhZWRobnAya3FjbzBmanN4ZHhCdm5QWWlLak9ZX0NSMDVtaFZZWXMzajdMTXBrV1Zad2Y5SEN5ZlN0VHlhMEtsVXhvR3FsTllKQVczNlVEdmdEMnFXdGRNRWRrYl8ydWlVSXVJLWExbEQ4Zk5QLWhRN1BmaXVF?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T03:08:28Z",
-     "source": "Transfermarkt",
-     "title": "Premier League transfer LATEST: Man Utd eye John Stones as Everton's Kofane bid rejected",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdXQzckItYjU2cE5kN0lhYTVybWNFOXJYM09YZS1vMDhWNXUyamtNRTlRMUkwRXVYUjV6dTl4TkdZc3BVVktZUTNEZG9WSkRZMGxLZ05BMVF3ZXVBQy14NTgzYW1Ra0Y4Q1l6VENUNHdqM0M3bW9oTHF5dURGRnI3Q3dxNE1lTXB5UFFPd3BQUXl4Y0EyR2ExVUkzODdfMnpKdUpkQmg3SHhaalFrRmFXaTl5T0REc29nM1llMUJPUUdBRmNLNjh3aXZCRGZ6RlNH?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T02:00:00Z",
-     "source": "Sports Illustrated",
-     "title": "Arsenal vs. Man Utd: Five Storylines to Watch Out for in Blockbuster Clash",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLVVmcHFDaGNIYkpKX1l2QzdtSWJ2OXZmOV8xLU9HNU5yVXBpTHcta3A4eTRIVTFVWUFQak5UTVc4QmxSRUZRdEY3SDdWYlFEMlM3eXJteGNwMXdtN01aOUpzQ29tRTBQWUJkTXkxUWxPLThBQUNIX0ZZOWRUenFydUR4VnExYy1rUnJfSF9iam1zUzFQNU9DaFhqZzlzQQ?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T01:42:02Z",
-     "source": "Football365",
-     "title": "Kai Havertz reaches decision on leaving Arsenal for Bayern Munich in January",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT3dQOEJTM1gzRDg3eTBzZVlpcmJsaERwNTJFdkZsQlI1X1o2S3lsdFlFNlV2MlNRVkVBY1VPakJSZkNRUDZrWDVZcU5LV3I2SllpYlpUNjVOOElSS01TWl9EV2NxNThvRzFwa2tVSGR2QkI0QWwyZ2U0Q2NCUE1CeE5XNUVZTFFaWGNhSUJzeTRXdmtGQmJuQkQ2WTRkN3dibG8zRg?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T01:36:40Z",
-     "source": "NBC Sports",
-     "title": "Arsenal vs Manchester United predicted lineups, possible XI’s, latest team news",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWg1RGJnaDNZUktwV0l4UHZDcG1laXJ6dDZaNUhqSFF0eWVBbHpVVld6M2IyU0FJNDU5UG43bk5tYTJfbVB3T09lTkJjOHctekxxWW9QWm5nN3VKVURVMklTOTNxeHVXRi1pS3kxVDFBdTlucVh0M0JRYnhoaU9KVjEtVmw0ZXBXSkVLUGF5U2VIV1FacGJmRXpZcUtxR2JNLUNKV2VCa1lTSFRlYUNTWEdhd3o?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T01:27:47Z",
+     "published": "2026-12-20T14:20:41Z",
      "source": "Sky Sports",
-     "title": "Should Mauricio Pochettino wait to change Man Utd style of play until after Arsenal trip?",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZk9yOXBrakxtVHJmV3c1bkVVbThsWTljM0dWNU1COUJZMDBwc1ZDVEMwcHJlc2dVdFRKVHpPZmZ2dkpBa3c1c2dzOC1HZFU0d2xnSUJVeHhBSld4SldVLTlrdjZSTjNyVFFXOHVNUUVweEE1RTV2Wlp4cHAtX2otekNGYW8tN19FWUR1OEs2VHpaOXRfX1I5V08teU5MUjlXVFd4aEJneWlWdmdEaUtwdklNYUhLVGt0R29xR2xvV2lMMEpzbEdrZ3l2ZHhoNThMX2NR?oc=5"
+     "title": "WSL round-up: Man City thrash Everton; Arsenal win",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc25vU0VWN1pYMTFrTlpqNFZjQ0ZIcS1ZdUJPRlJoWDFZWW90ci0xZEN5OWxhc3hsTVNlNHFlSnZIeS1ZZVloUFVmalI5UElUQ0lJbGE3YXhzck9DQVoyMFJLYUswZDJzcnBkOHNuZVE3TFMwbWw2Y1lMWTVRcXNTTVQ4bTcyUXBjSVhuTS1Oald4clZzb2tVckc0Sm1NQQ?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-20T01:00:00Z",
-     "source": "Sports Illustrated",
-     "title": "Arsenal vs. Man Utd Predictions: Why Pochettino’s Record Suggests Only One Outcome",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wUDJLZ1VOa1V0Si12aTJUZllsb21JZkxkSkM2emZkZ182V3NVdUhnNUdPZzZZLXFsdTJoVmF5cjNxemVlcF85alpTaFdMNnY3M0M1WG4xNXNFVnVpT0ZiV1JRbi1VWGhJVTJRMnFwQmpVTlU?oc=5"
+     "published": "2026-12-20T14:12:51Z",
+     "source": "Sky Sports",
+     "title": "Charlton 0-3 Arsenal | WSL highlights",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWZLUUIwenRFOE8weGdXY2dQLVF6ZUEwR1JIMFV3Yl9vR3c1TE1MbW4yelM3N3RwYm5ZQmZxLThKT2RER0lKaUZ6VzBDQVF3ajNUemgzdUxRRnFQbHNBNEV6ZElyc1N3NWlkbGw5b0taU3djOVhhWTVNNGRnbDdaTW15T2pzRl9WSXp1Vktn?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-20T01:00:00Z",
-     "source": "Forza Football",
-     "title": "Arsenal vs. Man Utd Preview, Predictions: Gunners Look to Punish Old Rivals",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbk4zYjlMRVE3bjNmTE5uQUlNMTFhLVoxRVQxd2xMODVVZENjbmQwdTZ4d0F5Y0pld3hhR1Y0a1JtMU9Rekg0UUx4dGJLaXVfV1J3dEE3NlFrWnNwRFZ0eng1Q2c5TE9ITmsyNFlUZ21sQ2Q5dnZUUllJT0NLa0RTdUZhX0s4UTVTREo3c05XS004bFJkNmp1MG5xOTF4S2szWlNRYlJMSjFpd3g5SFNLWThER2VHemc?oc=5"
+     "published": "2026-12-20T14:06:33Z",
+     "source": "Daily Cannon",
+     "title": "Arsenal Women secure back-to-back WSL wins for first time this season",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzeV9zTmYyR3RwbmwzVEMyY0VlVUo5TjFHT0tIY0g2dnBiUUJOcGZtVjJ3eV9RVWNOR0dVb1JoR0RaWjFPX3ZvQkJORkVHenMzTW9VY1pseWxScWIyNFhtMkwxZndZbW9QT1d1NnpDbw?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-20T00:11:11Z",
-     "source": "Manchester United",
-     "title": "Match preview: Arsenal (A)",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMF9RdWZqUXJCWXBGUzUwY2dTOVhVUXczVldIS1dMUXZJZy02dERnSFZuUXpkTkpycUV4ZTAzUVN6ZkdlcHE4N1piYXNubmRTNm4zdmN6QUg2SmlTbGdHTmk0Zi1LNkJBM0NvS0EtcHg4TWdFZXRobEc1U1Vid0pSZ0ZsWlpCcVdqSVpKckVaaE1ZZTk0SmZWNEN3?oc=5"
+     "published": "2026-12-20T14:01:00Z",
+     "source": "Daily Cannon",
+     "title": "Arsenal scouts impressed by Porto star’s performances vs Liverpool & Feyenoord",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40RFJoOE1IelgtbmhTUHVTQjdsN0lwaEdZenpFVzlhT3EweDJDZzc5aW00SVB1dU1jbWtzUHFqUzgxZUEyMHFHOFNHVjdrM2FOeDlsOUkzTlZ2U1BlUWVCZmt6UUJOQWUxdnE5bmY1ckxrOGhEdXU1a1QxYw?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-19T23:40:54Z",
+     "published": "2026-12-20T13:38:37Z",
+     "source": "Sky Sports",
+     "title": "Charlton score another own goal against Arsenal in their WSL match, this time by Ashleigh Neville.",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNV0tzLW5uOWVYYXJCazhIbTJKV3Q0RGg3U0xmR0F2VlBuNkpLbDE5eUp4LXQ5Rm9MVy1TZWJ6SnA2RjJxWjM2a1VmaXhNSWxqejFMTzR2MGkwSEkwMnJicWM1MDdhbW1YWEI5NmhRMmJKQ3hsc3ZDX1RZbXp5VmJESFRzTU13TURrNTV4Y0tTejQwSTRJOHNIckpHWEo0bk9PMGtyLXRfbzBmMjVPOVhjLUpOcVpuWU9DbGNTcFN2ekJNN2c1NXg0VGdQSjZjbHBtMzhiZmI2ejY0S2VYbmZWS3g5bG5wQ2h0RFp2bGFpc3F3OVVkVmpHdmZnalM3TldZ?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T13:36:56Z",
+     "source": "Yardbarker",
+     "title": "Why being top at Christmas feels different for Arsenal this season",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVDUwTWhXVWtTYjZrdk1LbmE1cEdMYy00TkJHZm44V1RnUXdkVFpYeVAzWHhtbTVkckZSdmRtYkw0NVRiRnVTekFCOFM3bjYxTUV1My1FeERiejZMeXdqVlhEQzk1dm5YTWZaVy1NbExpT25IcEVpOXJJVVh4RkJ4eDI5MUUyVGJUU3Awd1hvUTFZaGlFblVLUllibWZuYUFHbWdCZThNVU0tRDlqaFA0S1BMeWgyUURZNTF4SExiNjFtVGVlTEE?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T13:32:34Z",
+     "source": "NBC Sports",
+     "title": "How to watch Arsenal vs Manchester United live: Stream, TV, team news, prediction",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTNaZGlMT1I4N01JSjk0VzJTc25CRmxlVkNVd054N3BSZU1wdFRGa3Y2bmN3UjNiWWhfa2VLeXY2ZGxqR0RTV0JDYVBqZzZUOUhfWnQ5MGd5dmtiMVIwVHRVd29CaHlsLVlBN0VNbEdKakdkQi0tVkkxS3pGWjBkUjNYMkFjLWtNSW9UamM0SDJKNkE5MUViVmNDY09qOGVDU3FXV2k2M0JSVGQwbldhV0QzQ0ZWdw?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T13:30:00Z",
+     "source": "FourFourTwo",
+     "title": "How to watch Arsenal vs Manchester United for FREE: Live stream from anywhere",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmtLNzMyNkFndEl0UDU3SWU1MmRsYWlwS0I5aE5vck1CNEJYQzBxMGxuMjBxeUhXT0hualBLWHNvRzIxZERfLW1mZXllUG5WbmJlbFFJbXUxQ3BHMEhfbXMxcm5pbW92LUtKbWIwSlktX3RCaHphZEpXSDBKNkt6c29HSENtcExnRE9kYjFqdWtYNGpHSmdic1plbmpMampMZEF3MQ?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T13:16:45Z",
+     "source": "Yahoo Sports",
+     "title": "Arsenal vs. Manchester United match thread: no mercy",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM21TXzNhSFRfZlgwU3ZyS09LUU5yNkVNOHUyQWc0MEtLR3Fla3BOZHl3UUVpd0JKN0xqNjZQWFR3TE1aRExFREpwS3drVzJIZHhlRHZqNnRNLWk2M0tSUUxzSUJwQmZLSmVoU19HanY4R2ZyYkxMQXlPUl9uUEFBakNYZkc5Vko4aFlSTVVWc3dra2dk?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T13:07:35Z",
+     "source": "Sky Sports",
+     "title": "Charlton vs Arsenal: Alessia Russo puts Arsenal in the lead before half time!",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUDlJQXBBbmRrZlBDZUwwU05iUDQ2YXdNQ3c0eTBvSURoM0VNWXg4SUdXdGlCOG9rb2pxTzBlWUo3eHQ4Qk5QcDJSSGdpS0VhRjZ0b1hpTkhlMVNyd0JKNU5qUU53dzVLdS1mZ295alF2dEY5SVZzU2xvT2tNcWprX011QVhGbU1IWmc4TGo3Yk00WWJDYXBLbTc3TUU0U28weWlGV2czMHZFUE9qVEt0SUg2ZWVPQmtla1N1ekM3N0plREE?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T12:42:00Z",
+     "source": "The Mirror",
+     "title": "Man Utd 'take drastic action' amid fresh fears protests will cause Arsenal disruption",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWhtTkFfZ2dCSUhCREdGX3J3U1pPUnVCQktTY3M1d0hHQTBQYm0yOHFqTmhuMTB3eUluYlBDSnVRRTM4ai1rbHYwY0d6YWxBMzlZTDg5MDlKZ2RId0k0UXRMVm5MTDJHLTVQN1lCS0lfbDhYSS1Hc2s1YUZWa3Z2YlBhWGRnVE4tVHU3MHh5M2pwd2M3V3fSAZsBQVVfeXFMTnNjTi1nOFA5N1pNNTlhazYyNlV5Zk5yWWJvclVWZzNUcXFicG5xbEVkSVZxS1UzbTA3cXRyS1c0Nm1kd1hXNnNIcFBiTG00czdidHVVRmJrajZtVFliSTRiUUxLZkNRUHViVmdDVWozRHltUTFVcFFfVFpOWWZsMGRmVTZYbnY4VEdZLUFSVnMzS29wamVENGQ1bEk?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T12:32:15Z",
+     "source": "USA Today",
+     "title": "Arsenal predicted lineup vs. Manchester United: Projected XI, team news",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1BlU080QnlJVGZnUDI5blRJV0Q4VTF4Q3RZS3dhcUw1VkV4UDF5djFVR0trX1BXM1FhZ2FJMVVvcTh6ODI1R0tFbVNxUWtTTTN6S2t4YktNSFFCTmdUWHNjQkdRVXgyNVd6MXp0S1NsQ0Fub0IxTGlOU0ZVVUZQcWNmMHBycklnM0NIU3JTTG90TGNIWHJZMnhyU1hhNW1ldDdfQkU3YzMxSi1JV2t3azR2RXpKVjJjN0FNYg?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T12:03:25Z",
+     "source": "London Evening Standard",
+     "title": "Arsenal XI vs Man Utd: Predicted lineup and confirmed team news",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOckFxOGpfX2lTaTZFaWhFVXJrT2RReTdHY3hDN0dYQTB2ckhZdEtmRGtiM0htbENxcTBuanRrREdMZEtmSGdfRFpkRWYwT3phNkp4b0FjVEYwRVFGUnpaWmozLUNtUTlfNnAxN0g3TG1CazZvV3J1WTNJcTZKcXlrbnJtazBnMUZqak94cDItR1ZTcFpra2FEQW9ZSnMyaW4ya0pxZ01Ca1p1Y2lXYk93TFlGRE1mekc1Mkc5aFZfMEZoUWRKQkFEX2xUWnJnNjdyemdBN2V6QVhRaWRfcUFQR182emVGcEh0azlVeFhB?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T11:58:38Z",
+     "source": "London Evening Standard",
+     "title": "‘He is the one’: Arsenal tipped for £100m signing after ‘terrifying’ display",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEhTdlBqYmZ2TEU5dWJEcnF1UEVXMWVEb2ttVmtpZExmWmVkQ2RkUWNMbFA4cVlROHRkX3RrN0tPa0Vlekg2RERJQkgxQ1Q0blJwLVNLeFIyLV9tWUdfSnFIMWZyci0tUW9pQ3JSSVliT2Q1UmZXNkNULVg3UEpVTk9ET05uY3ZDQ0tQaFBEalpuQmlmdlF4YQ?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T11:45:06Z",
+     "source": "Sky Sports",
+     "title": "Sports News, Transfers, Scores | Watch Live Sport",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2NVYkNPQndKd3NwbFZIdlVyVFI3YmVnMU5WbmU4M2dibkRMRWF4YTFEYmVRR3M3aGV4SzNib1pTbjhXVjNRUXRGaUpfaWdEZVlvY3pyWWFRZDlveS0wUExOSlJsbWJLeTZUZnE1ak00RVBXNDAxZm9pRFpLQ3R4MXFsQWNUcnVVRDlFT0UwaFBLb0pvMTJVZm9sTjNPNEE?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T11:34:18Z",
+     "source": "Bolavip US",
+     "title": "Predicted lineups for Arsenal vs Manchester United today in 2026-27 Premier League on December 20",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM1U5V3N0MWlCQmtmSWVKdmFKTzBLcWhIaUFPQ3YzdUFOUDUyOGdENndwSS1lZDV0QzRDNC0wRjd3NnBhNDFSWl9NMTl1Y2JmV1RGSjNHRFJ5VktGalpRRGM1blFyc0p4Y3JkVFJjZ2JIZlh6RHdNdV9pQWtPc1FZUUVtUmZrZ2V6d1h2VF9CdGFaa0RfekJQX1F6UFgzYXFKd3ZZVWJ4SkhXWTBiM0FCQ3gwMkdMTnFtX2hfTFhIeXpwYVXSAcgBQVVfeXFMT01GOWQ0eDQtTkg5Z0I4M0hqbVBUMnNqU0Z6VVltSG9Td2tUX3FXN0poeVVPRTQ0Wm9rQTNXRERCNFAxdnktYy1CZkltdk1YWldRamF2S2FndzJZUDVCeUduNU03UnkyMDJNcjJ1Vkpxa1BVWDctbHZEYWZGUEVVU21LTHZra0pDYlJSSUx2RU93eEFldS1CSHJLTElKUXA1SldJMW1CcmVBN2U1d0J1NjZIV1lJZ1p0Q0ZpRmFHeG5jWXN3b3h6aWo?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T11:33:09Z",
+     "source": "Sky Sports",
+     "title": "WSL: Man City thump five past Everton; Arsenal win - highlights",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHI3VzQ4ek9XRlRMT3BtamM1eE1Cb0tmdjd5aVFlLWRBRHI3VzZGY3ROcUdjZ2M1aDRBbzdkbHM5Q0hCRG5fblk4c0lzMHpHNi0xRGRxM25CV0VxLTBpS2l4eHpGUmpJdEQxMzJ1N1djdHZmR2RsRXB2MjdtQ3pKSEdFTWdZdlM4WmQ2V2FrRk0yUFNWOXNueVJlNnM1TGNKcm9lMW9Ca3d2aVAxQkhKUUx3OGZTeXU1anJF?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T11:31:00Z",
+     "source": "Daily Cannon",
+     "title": "Arsenal 18yo joins first-team training ahead of Manchester United clash",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BWVMxWTJIbm5DTGJlR3N0bWZ6ek5fbl9reFdGNUEwaWZRd0tTVmZLRVRHVnA5cUhON2lWZGRhX0htWmhPcjR0UV9IdFNTVWVEelVRakdBeXY4UGRCRjE3ZHRLUWYxUnhyX2h6WlFrZEQyTGg3?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T11:28:07Z",
      "source": "London Evening Standard",
      "title": "Erling Haaland at the double as Man City swat Hull aside to pile pressure on Arsenal FC",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNlNieTJUYm94bUx4WHo4eHZ3dHZLeFdxUFBQOG96NXZwY1JqTGM5SjdjakMyNFVKOHpXRHM4bHZLa19rOUoweU0zR0FsTjdQNDFWNlhJLXdRU1hScWNyLVM1N3V3b25EaUxOWVExTndXTlRKNER2eFlLLTBoRXJseEVTTGNQc3hCLXVlRHRuQzk1Y25DMVAtM0FEWkhHUkZvNXZQUFhB?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-19T23:00:00Z",
-     "source": "Sports Illustrated",
-     "title": "Arsenal vs. Man Utd Combined XI: How Many of Pochettino’s Side Make It in?",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORlNKblRrYjI3V3RENkJ1c3hvblBDMkhGbjVHdmVNZGItYjN2cmhlZkZNS0wzN094N0poQmdBSFdEcDVKRWo3UUVjWExzcUNZeHlEOHhHR1dNVTQwUVVISE0wZmpDdmVUaFp4R3A1QU10MVpSWTZORExOdUFwR1Vyd0tjUEc5WDJMaVY2UA?oc=5"
+     "published": "2026-12-20T11:25:31Z",
+     "source": "Arsenal.com",
+     "title": "Team news: Two changes at The Valley",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ1dLM3R4R0tVb1Jjc0c0dVhIMW9nNmtoOHNTWXZZZC1ZY093RzREc3dBazFyVE16d2g3Ti1jX2xCajJHOEpWRGxvaGF6WFVXOUgwdEx1YkRveDdRbHEwNmRFVnE5dWpYZUhad21nRS1HbzRxUlhzelJTSTBROE9EUXdDQQ?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T11:12:44Z",
+     "source": "Arsenal.com",
+     "title": "Joseph happy to score in comeback win",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Xc1I3cnRiWExQY2czbVNYdk11QlFTMVRySC1fQnFfMTRwRmhyYnRoal80MUNqYlpqdkNsa1dUejI4VjhtRXNfbmsxeDBRRkZkZDlyVEhFUmZtVmtoZVBz?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T11:03:17Z",
+     "source": "London Evening Standard",
+     "title": "Henry issues Pochettino warning ahead of Arsenal vs Man Utd",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcERZQjBIUUg0V2d3Wm9sQkxiNHlLZDJ6c01CR0w4SFZwTW1WWlU2Z2pTTUdwbkVab2dXWllFTHNvS0FBTVNXWFFvWFd0emZ5ZElwSFBob2RZb0l6RTlqT3lLNktyQjJ2bGZQNXM5RUFGWTA4ZFY5TURlVl9VUFduWWlCY1RNN3pvQThzekJ3ZkRkaC1FNUlZUFFiR0JSVERN?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T11:01:00Z",
+     "source": "Daily Cannon",
+     "title": "Arsenal finally open contract extension talks with key starter",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50UGRwN182Q3NCcGw3WWZFenNWVUdLYXNUSFdjY2xRM1VSdVpNdGxKNlNmdGpyVDBBVndmSzRFcnJ5UjNCYUVrRk90QjRfZi1INS16WUFxeWpKU2t1R19xZGY3bkN4ZkhvWmRGWV9jcm1ORk9TTElsVktn?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T10:02:00Z",
+     "source": "The Mirror",
+     "title": "Mikel Arteta reveals Mauricio Pochettino's classy gesture ahead of Arsenal vs Man Utd",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTzJma3RBdTJNZjdwSkJrVzZqRnVTZ2JjNEUtT0hhY0pUaDFUc2JHMndBOEUxbExRUkFIa1FyMDA0QXgwZTJFTzVqWTNUdmItWTViZ3lJcE1zZkVYTVNZaVdXR0ViU2E5LUh0U1gwT3I5Ql9zb3EtVVBpQXQyM1NFZXdrLVlweWlzbVZpUXJreTMybV9USDRleDF0SExFZ9IBowFBVV95cUxPR2d1TDkxRl9lc3RDeHhQU2dkUV9PbkEwRDhTeFNvV1pidWlQUElDZ0JZZHVmMUhhZHBXUDlfTHE4QkJKUjBlVkluajZSZjlvTWx1SGVVR191UHp3bnZuUHVLeld1YWllcF9fS2o2WmlwX3p4X1NyVUt4V085MzJIYUZQdXdkc0dzQUZqRmctb3UxUkpicElaQzBVRnV1YXowT0pZ?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-20T09:56:17Z",
+     "source": "NBC Sports",
+     "title": "Arsenal vs Manchester United predicted lineups, possible XI’s, latest team news",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWg1RGJnaDNZUktwV0l4UHZDcG1laXJ6dDZaNUhqSFF0eWVBbHpVVld6M2IyU0FJNDU5UG43bk5tYTJfbVB3T09lTkJjOHctekxxWW9QWm5nN3VKVURVMklTOTNxeHVXRi1pS3kxVDFBdTlucVh0M0JRYnhoaU9KVjEtVmw0ZXBXSkVLUGF5U2VIV1FacGJmRXpZcUtxR2JNLUNKV2VCa1lTSFRlYUNTWEdhd3o?oc=5"
     }
    ],
    "label": "Arsenal"
@@ -186,178 +186,178 @@
    "items": [
     {
      "lang": "es",
-     "published": "2026-12-20T07:00:00Z",
-     "source": "Mundo Deportivo",
-     "title": "El Betis acostumbra a perder ante el Athletic en San Mamés",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWxpSlJBaXV4Q2JMVkY4VjhVblFPaGYwc1hFbUhUUFEzQ3loMnRiUVpMY04ya0NEbEJJVEd5dk9ON01YZ3ZJd0hCTDgtY25IVWpXWTFDRVF3eWlPeTRfSDM4YnlITmRJSWd3WGhoSWJ0NUIxcFpkaXpyajJnbWRQOTliQjUxVVotT084NkdIZEc3Sm5PUUxZeTFDSzFBZ1lyVFp5SkJSV3VPSzlfZ0lTcU1fRGRHSmdjSlZmMW930gHLAUFVX3lxTE5DbGVZbVVWQTdncUtUcmEwMTh0UVNLNkhXc1pCTmFZNUdYeUM5bG5qejU5VEtjOGtNbkttTV9QVmZaUUhvQjdMTE5Xa0wwVmljak95c0JJcTJGRlFYTTdTMXlJc0F6VXU4bzhkUWliUXJKMk4yem9YZldrbUpoVjZOVXlRSGNza0NVSHpNcmlvdElYU0VwRHlVM3dvSGl4bWlqVDlIeHhRcW50cTZYeEczU29YcUNxeGs2akV2ZmQ2RmxHX1JJZE9GMFI0?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-20T06:30:00Z",
-     "source": "La Vanguardia",
-     "title": "LaLiga EA Sports 2026-2027: calendario, horario y partidos de la jornada 17",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcjZZajhhRC1HZ1RTOGxBeG9LdHF6NUxxbER6VHhLUWJOUklaWUl0a3dhVUwtSTBGZEtiUURwVjJVX0dNU21SZTBKbDROa0tLeDg4UzhtMlhaVGkxell2M3haTjZvU0ZMUVFZbXByZGpGZW14R2lPQ1RGRlJHV3QtS3U2Sml5bkJIU1F0LXhIODVJLVJ3bXpvU1U0bXdsRk83V2JWN1RxcGxkdTIwTnFVUjFlaUpHWW5DQ0ZHeTM2Z01TbGlQcHhLV0VsTTB4emlFVEo5WHNKRdIB3AFBVV95cUxPN28xcWx3T2ZPSTF1eFhjcjNzTzNxYmk2eXpNTGl2ZXYwd0pTS0RUTTNIZmlJTEpnZVVyNGYwSi14N0pMLWZmdlhXbXlTNVdmTWxGMG5UOU5XY1ZMY0ZBbUJyYlZablVPMnFtVUczVkNETmVwaUhhc3dxTGMtV2pzTGFrcG9ZRFhSVW5qdzZhb0E3MXVXWVdyMnBmMFI3RDB6dFdZU0x2Uk5jeHNaelFkYkFwd1Q2eU1hRl82ZXZHMm9veXpQVE81WUEtWExoelB1VXlESjVOcndBck5Y?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-20T06:09:28Z",
-     "source": "ABC",
-     "title": "Beñat: «En mi época, el objetivo del Betis era buscar la estabilidad; ahora ha sentado las bases para aspirar a Champions»",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHNDR21KTUg3TExYN2p6bENvUzF0OXEydk1WUGdjX3A5UnBNTExDcHZoMUlKRlBReGxNQTRzSW1rS05vVGJCWEN3cDVJTGN2SEJXeURFVFMtMEhTRlozSXE0OVdySlRhTERYTlI5VkF0YUlnWl9nTnRLaWF0dVhJTkFzU3lpWVRETXpEN20zckN2LWdlNldnMmE3N3MwWDE4TnV2eUtYczRIVDFFVGFnYXp2ZGc4SUVId25lMnJESmZHSzZlcDQxVFRfaUNkX1N30gHWAUFVX3lxTE5yMk5RLWswdk56QmpDdFEydU41M05vMXhmZ1FpR0tZZVlnQWpaVHNya3lpdFZfTjB6dERjbVdlZnJRNUJoeVhmb3dtd0R3STUxQVZta3NkN2ZXMXRaYU1yclZSbTg1TjEySzNOUm1JSklXMlhvVFc1R1RGWDJRRFJVc2xwcWtNZGN5YllDTWR1QUd3N2RhSTVmcWxMRGpZZGM3VXU4bTVTMUR3QkZPWGZ3ODR2SDdjYlJ1SzRNVnBiRWFUWnp5cjlEUFBCV0FNc2dNQkxIQUE?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-20T05:59:06Z",
-     "source": "El Correo de Andalucía",
-     "title": "Alineación probable del Betis ante el Athletic Club: Deossa pide paso en el once de Pellegrini",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd19FYVUweWktbmFzV0RkaUE0LUVDVXpOWGdSMjRHZVBNV18xMWpqTkptdGhHSG1lby1OSDN5VURkZTN1Y1daeGpuZmlUZmJrMWV0ZWdxcVU5RWpWRE0xbWxIeGhnamhvZnl6SXVXc3l0dWd1NHVuWnI5WHZYUHVUQ3pZX1JWdmZIaWttQk5seWlTV3daTDhDWjlCa3lNS2_SAaQBQVVfeXFMTkdZZGJZeDZUMkdJQzNMaUVLb0lmTW54N1EyLXlsTW5UYURXQk1qVjFtRmJ4YTFOX21nRHRQdy12UFJ6ZDY4SVVFR01UTVNnQnBtdUxZc2RfYlMtV1JNUG42VjZzVWVqUzVXcnFhZmdqVldULW5LT2w1RUNoVWFxcUxFUDRrdUkzbXhqcEtvVXR5ZGNJczg0Z1hNbmpLYXJiUDJpek4?oc=5"
+     "published": "2026-12-20T14:07:29Z",
+     "source": "Radio Nervión",
+     "title": "Athletic Club – Real Betis: alineaciones probables de la jornada 17 de LALIGA EA SPORTS",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYWhQUl9USFUyZ0FUU0g2VC1hMTBwWGFsazYwSXZXYXJVYnFTcHcwMHRSX2JQbG9lVzdmUkg5QTJFSWFZczhDNVUwOGc2Zl9VdVA2RnFvZ1JJbGMyajJ6QTlIN2tBeFprWU1hSmY0VW9UQ0pLMHd1MTFYaE92WDFRT3lRQUdxUGdocnR1UnFtOTBuZF9PbUVaXzVjY1hFWWRaUHdFaHI1ckdEM0ZqV1JGN0hWV2lQMXgtTlNtb1V5MUcyaW8?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-20T05:48:38Z",
-     "source": "Nine.com.au",
-     "title": "Football Live Scores: Athletic Club vs Real Betis, LaLiga, 2026/27 | Nine Wide World of Sports",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbXNNd0M4c2NVY3o5WHVxNG9oS0J6YUZKNVhodkNHQmMzMmU3NnR5VnhOQmJnRnE5TTZKbzhzdGlnTEl3Z0ZYNExXUzBSVW56SUdVR2FVS2hjWjV2dTRneUZVLUJxUGpBR3hlS0stVDhkaVFiTGJEUW9mTzhQT2N5MkFEV21FNDNHUDZKNWZ3djVxVlU?oc=5"
+     "published": "2026-12-20T14:06:33Z",
+     "source": "Andy's Bet Club",
+     "title": "Athletic Bilbao v Real Betis Match Stats, Hit Rates & Bet Builder Data",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLU9KeFNsZmdMSGNTUXRvNi1xZm9xYTRvTWR6OHdxTGJqNVVEdGc4a3RWeDdtV1ppcUpSLWlEYVpQV0gzVlV6Y2E4bTNQUWpzR2NkRjJJQmlUTGxudy1WdzYwTTN1THFSVEhnZFNkbmFsV0JVVXpTUl9faDFiMkRUeHptLXcyM29weERsVXFGMlpjRmJmN2JsLUFn?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-20T05:00:00Z",
-     "source": "La Nación",
-     "title": "Athletic Club vs. Real Betis por el Liga de España 2026: día, hora y cómo seguir online",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORzJYNU9XLUN0TWt6R1p4MGVMbGE1ODdmREd0Y1ZvZDNBNTdwWnJRTTNqQWxUVmpsQ1E1TWNuUTVZY2xoVzFPTE1UZEFRRmRZUGxnam9kdFp4SHhYRU82enllTU5Rc2xtN1pHOWprSnB3STZmY1RyMVFGVVlMSmVVanJrYTlXY25EdDlkV01WSUszYXRJanpOQno4cWdfSjNHN1dzb2NVLVZKZlVYVDlxRzRDS3AyR1ZRUEdrcUllM3M5bE44WmFtWW00a0NRaGFlZEt6eEpwczQ?oc=5"
+     "published": "2026-12-20T13:59:58Z",
+     "source": "Howl.link",
+     "title": "Alineación probable del Real Betis para visitar al Athletic Club | Zona Mixta",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4X1ltUmx1U1F1Z1VEdXpkdExFLUU3ZDdWX3pmeDdxX29tUDItQlZXVzEwR0t0X2J4RGFz?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-20T03:29:44Z",
-     "source": "Mundo Deportivo",
-     "title": "LaLiga FC Futures: Real Betis - RC Celta de Vigo",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb1dqRzduamFxRGpjYkJJbkw4RE8tb3R3VF9MZW1Vb1JZbHRac3Vzb05SUmd5TmRoU1dfbUNVSTQtZWp2OFZkd0FWSUdCcDR0UDJjcXIyZTBnZ3gtSm9CNm5IOTlWRWlzek54ZkZoc1BGLU9taHZFZWl0QlBkclJVeE8yakh0bkZiMUI3U3JyZlh1SWMxWU1VXzhhM05hVUtQM1E?oc=5"
+     "published": "2026-12-20T13:58:35Z",
+     "source": "Jornada Perfecta",
+     "title": "Terzic confirma que Yuri está bien y habla de Manex Lozano",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcTJ6amJnSXZLbDYzZm9QUzB4YWVBY3BudTkyOVc3aElLdVBadVJ1SGtubUoxem05WUlMOFd2anozWl96Wk1Nc0M1Ukx3bUNOUGVJemk0djQtZnR0R3lVOG9IbnhIdi1icGxCeXBpM3dzTHhHTThfXzhZR2NyZ1pjWjRB?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-20T03:15:10Z",
-     "source": "BBC",
-     "title": "Athletic Club vs Real Betis: Spanish La Liga stats & head-to-head",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5RUlYeHo0XzdBY0JEVDZ5eDVnZG9IaGtsdFZKeFdHekdiWWRpMDdTeks5MUpadHI2TWt1MUMyREN3THhhbTNRbHAtYzZ0NXNnN3JWMlVNZG1HTXR1SUVlbVhQTQ?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T03:10:28Z",
-     "source": "Laodong.vn",
-     "title": "Antony is accused of kicking, biting and headbutting his ex-girlfriend",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzlnQTh1aXBOMDNwNVNJdEkteVRxNEdVcm56cDBOOU1IbGcxeVQyODY1ZUF1WEpkRFRsMVRBLVBQLTV5WldyQTFLX3JlNDhVNGxBRjA2TlNZMnlyMW1XcVpOZmw0bHEtRDktM3dfRzRvbXdYM2FZd19fUXUwYTd2T0ptZlU5V1MxaFVON3hxaVQxS3dZOU5obmt2V1NvamhYTTF6ajItNzQ4YXJTelE?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-20T02:58:46Z",
-     "source": "ToffeeWeb",
-     "title": "Athletic Club vs Real Betis Predictions, Picks & Odds – 21/12/2026",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdlI5dndPOC1CYlpZd2JmYzZ4OVFtdGp1SEd2dGs4cXdsY1NMQVVnSS1jbnRFYU54dlV3VFpXOUhHcFE4UkZ3MTluWFNHNEdac3JvYldVUHZfMC1HYkxFR3k2YlhFRjhDLWdBY3Z0aU4yaGNYNi04ajFuc2FvTVB5XzZuOUdwSUQtYnZsMFpROFoxV1AwdzMw?oc=5"
+     "published": "2026-12-20T13:58:14Z",
+     "source": "Muchodeporte",
+     "title": "Lista de 22 futbolistas para cerrar el año en San Mamés",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2ZqOUNXSGphSWZJWEgwVFBDUllJU3VpR3NwRzFEY0lZdzd0VzR1TlFKLTZ6bUttNUlHZkh4b2Q3TnJadlhZZFg3VVQ4THQ1VS1xeHRlM1lzRklvSGNEVjJibEFHUG9HYmE4REE5azhSX1I1SW1YRlNzZldnSnU0MTFRWllOeUN3VFE3TDlyV3BGRlJ6MndOSXZHanA?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-20T02:50:03Z",
+     "published": "2026-12-20T13:57:02Z",
+     "source": "Estadio Deportivo",
+     "title": "Terzic, confiado: \"Esperamos terminar 2026 con una victoria\"",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUE40aWljdkVMVktUUVZieEsxMG1GdmJzU3hTb0hycGJsY2NRb3BrRWtKeFhWc1NtZG1ON01qX3AtU1h0cEI0cTZDZG56WUFZQnA5NlZWZWR3ZC1MTVpjRElCTEVxT0ItOUdzNjBlSkZEQXFXOXFUVkNvQUNuQmpxLVl2OGk1dmxKRVRGRWlLUEtUdlJDci1sR3h2WXBDcUxRQzFGRlJYMVdvTmlDVTBQNGxUdHRzVl9OUU5ONlBDVU5vNmRlOW5yWlJleE9sRldKOVlVRg?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-20T13:51:46Z",
      "source": "Cadena SER",
-     "title": "\"El Barça ha sentenciado: Madrid y Atlético tienen que poner la mirada en otros frentes\"",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIVF9FWXpoSzdaUENQcnFqNFlEaHhWMkUwZS1LdzZMcWRHeWxHcVdZcUxVa1M1OVA0VHd2RFFzY1ZEOERNN2hiUlhwbEpwUDRsbFcyeQ?oc=5"
+     "title": "\"Nuestro mejor momento está por llegar\": Terzic quiere que el Athletic aproveche el momento ante el Betis",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcmpwTnR5Xy0yaGg3eXN6OXdzdC1jTWpCWW1FcU1pUWVJWXhXUEJ6RWFMc3F2SXZYZDFEOHRVeFl4QkJYenlKa25GOTRnbzNhcjJneVlaa1VRRnQtNnZKc09OSHlReVJ2MU5kZS00ejZIMVBtSmpVeW9Ma2VZMVZhLUtUeVEtaEF1QmtONk1QVVdMRGFKZEZxcWRZZ1d5STg3RDlVdjdCbTdySkl4Rk8xaEROTkRQWjBrWnNaVDJsNl96R09rWkhOZXpsQkJ3dEpIWjRUODNVdXRLV0JGaTdxelJNb0Zhem42eEg4bHVB0gGCAkFVX3lxTE0xdGhGd0UwYTRYbm9HU1BjYm5YU0xaSjN6T0ZySF9ueFprbklJNDhEekVKUFlaeWlZczhrOWpiVkFTbDJ5VXo5Ylozek1YNWtfOTMtYjczbkpKdmo2b0JvTW51QW1YdHlES3RGYzBXNzdMNnFFazgzdkVwdnk4WGQxVkdySmoyTTgxdmY2aTQzUjJybmstcXg4QTNqd1RpeEpkR1M5X0dFbTAtUGRzcUF5OXFrd1lzeE5SdXhfSU1MWVltZWxRWGRBSnI0Y1dqdFNlNzlvdlFWY3BDcExucUNkY0NmVnlvQmxCQTN4SkN6aTJHWmdITGFVWnV0WS0tQ0RyQQ?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-20T02:38:04Z",
-     "source": "Sportsgambler",
-     "title": "Athletic Club vs Real Betis Prediction, Betting Tips, Lineups & Odds | 21 Dec 2026",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmEzOE1QbEVBWEhfZUFTTlM4aU1jSEVHZ0RVc3l0WTNfOXA5VTY1N05pNEpVWDVjT29LZUUxR0pKZjNzSEsyWFV3SkRmVzM5a3I0c0thYWRYa0plSmE4dUlCS05DWmJlQ1JSUElfQUp4a0JHVk13T1phUGYtYjlBRDRPaVRSZjhPOXFZZHNoV01OOUVaR0lxTmlNTVdwMWdYcV9zSml3WDlWMktYZmF6bV9nNU9RQQ?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-20T02:30:00Z",
-     "source": "La Vanguardia",
-     "title": "Deportivo Alavés – Elche: horario y dónde ver hoy por TV el partido de fútbol de LaLiga EA Sports",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUlpTM3Bla0xSOF9CX3h1OEM2ZGtLQ2stbkdHMld2ZHB6b3JDNllxNjViZmV4ODZCZnZWU2FnbnVoNHZUUjFSNG45Y2VPaG9fM3IyWUtTc2ppOUFPeGZNUk1LSGV4UzBUNUVyZUktYzVDaHlVemFOd3VPY1NBcUJXZWxhakNtM2hDbUlHRmNjcHQ1MUROTDZTVEo1Q0hmbXdsSUZjMHZHN1lYbTRYbnhN0gG0AUFVX3lxTE1XZnJncHFRSS0yUmJaUXRxVllQRWF3SEQ5SW5ROEVHOG9vd3Z1Qkt0TWhjaWhqTWxFdHU0UE9jMVYyakZubkZvV19rLWVFakwzMnVXbTdlelM3NGh6VkZnQXlYMFBBVEV2cVRpcG1QdVNrMUhrbGZIWFVTUkxhRjR3WDV3X0dmTk9oN05aY3FJdDdsZFF1b3NKOXVtcDVrVTNQRlh5eXpybkF3a0VveFR2SjJlYg?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-20T02:30:00Z",
-     "source": "La Vanguardia",
-     "title": "Getafe – Levante: horario y dónde ver hoy por TV el partido de fútbol de LaLiga EA Sports",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONFpjQ0Z3bWUwS082SHFpa1JMbVVQamNWUnNqSXVIOHF1NXV4RElFNUdlY1JZZ2laOUZqMUlraFdGVU0xLVlkUVEzcmpPcDF0T1J3V01CMVZRS0hLTGJfaFpPaUZCVmVQVEJXVkZTYlhWMmJzLXJvclFkejQteGpQaVdDX2tSaEtuei11aE5wODM3SlpFQkdlNVVHSThaTlp6MmpILdIBqgFBVV95cUxQQVoxYTV1RTRBV2NTS3FGYnZNMmNTQXZIc3plUTZmcHduS0k2TnV2eWh2eE1kNjJaVXZjN2ctMWNLRlZYd2huN3BPbTBRM0J2eUtCU193bHNmcWtORVp2ZTFpU0RhbHU2NzlqcjdSRkNDazB0LWI2QjZ2S3hyU2kxTzJqZ29PMkVPZzNyNjZmWF94VjNZM2VEQ2wxVUZKSVFiOXFCRjZ5dUdzdw?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-20T01:31:42Z",
-     "source": "CD Castellón",
-     "title": "e4a09419d3bd115b8f3dab73d480e146",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaVJ0cUhxWFZHaDMybUczazN2VUEwanhnMTY5OHhUaU9GT0dzUEFHNnNKNndYNFFMX0UxejBJb2pTdTc5NUlZdElubHlwcThVM01ycWVoRFJkR01hSFd6MmE3RjFIdmVXbjZRRVgyVXg4U3hJaWhLcEF1dkt3SUc4bVBBd1hWRnFadm5jdVFiUzEtb0JfbWp2X3hEQ01ob25TZTI2Q1J5bTNleG1pLTA0Y0I4MEx0UQ?oc=5"
+     "published": "2026-12-20T13:40:19Z",
+     "source": "Tu Futbolero",
+     "title": "Álvaro Djaló and Athletic: Terzic won't shut the door on exit",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWRNMk52alVBWVVmclpxeHh1R3VZb2cwRVprcHBJb1BQSjd5blhyRngwTnI4TUw4X2JGRkNpRU1VMlQxZG0yWkpsdHJfZGtJalNwb2U0QkhyOEMxcW9QMUNIM0NuZzBYc1JOVzdvSVNkX3Z3NFpsa24zdFY2bm52cVJXejhueFd2MDlZRWl0VXpwdlljRWY3WC1QYTRtT2VaeWdoQnRn?oc=5"
     },
     {
      "lang": "en",
-     "published": "2026-12-20T01:31:00Z",
-     "source": "Sportsgambler",
-     "title": "La Liga Injuries & Suspensions",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLbXNZQ3hhR2R1dWR0OHBQR21mWmxTRmdCa09iVEFRR2x1QW9HanJxVFdzLVJJeXdKSWF1Y0Y2eWtidm9SaDFoZmRlM2dEN3RSY2pXdk1KRmtsT2EteURqaVJTaFBRekVsYUo5QXcyWQ?oc=5"
+     "published": "2026-12-20T13:34:56Z",
+     "source": "beIN SPORTS",
+     "title": "Castellón vs Real Betis",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRThXUXlta1NVeWw4c0stS3lwNHhDbTRGR2ZsWHVJdWNEblEwOVk5ZHlnUmNIUlk4ZmNaVENPa2F4SjBqMkx0czkzVXV3N3loUzFiekRya2VMTzFkYWRDTEJRdzBUZWxldlBTcTNhMFhILTUyajRLRm1xTENJb2FrWl91ZXF5eU5jb01mUHJPeUdWZw?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-20T00:00:16Z",
-     "source": "Diario AS",
-     "title": "Iker Losada mira a enero",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96ZFNfcDNyTVM1N2VrSk1Xc2d3T3RadlVQc21KWDhieUVMdENRUkt2SkJmT1JyLU5vQmZINThhcmhCaDFMUVlZQW1UbUxobnNFaXlrMlhrb0tXcmZmM293YjBzaXplS0s1M3Ayb0lkeW9KeUXSAYcBQVVfeXFMTUxOVVVqYXhNajd2LWJCenZrNHVXVHVVVV9uZmI0OXh2NDlYNFdyNGtuNGhETXh0V0dMY3pCNFhyV1dGNkFSTkhQQ2lhLWo3b1JpdzJBcWxYYURfNkdIZDNjS2tSTzluZGhJcm5na0ZoQjNNNklLalg3ZkFFM0JqR1J0YnVOMUhV?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-19T23:46:55Z",
-     "source": "Flashscore.com",
-     "title": "Betis - Bournemouth 2-2",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVHEzQXpKenZ1YXYxenFramR4M29OOXdhRDRaSnowNkVZb0o3M1Z1YWdGMWJ3WkItUFh0bnhIUWdsNUFUbkJxd3pnUTZwMk5PRkhmMnpOWWotYWFrclFfc0lsWUVENlBMLVVvdm5kb3pnRktxVC1WajBZbXN5UXRzSDlyUzU?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-19T22:14:57Z",
-     "source": "Goal.com",
-     "title": "Athletic Bilbao vs Real Betis predictions: Unbeaten runs to continue",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWQ5dFlQWXJqUnA5WHUwU0lXcjVhZDR2OUs0dGlkdXVoN1VOdkMyVGpySjFLX2xkUjdYc2xYWm02VlZ6ZVpMRGVIVDAyV2M0S3puR0FwZlctbnMzWlFENHczM01lWHR3TEtxakUtbE90TlllRTg5djhUcDhMRTJKYXNIdnRoMTR2U09YTUtkSXkya1d2aTJYZ3A3RHc0dU9hSkx5U05pcjdxMVZSM0dBSUdwTG95Yms?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-19T22:04:45Z",
-     "source": "Kayo Sports",
-     "title": "Sevilla v Real Betis",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUmNQTGF4SG82WmpvZkJyajdmN3M1YUVXaWJBa0JTRENtbUhZb3ZsS0hrZ2JnejE2cHhIZTJCdWpVVHBlTzA4NHg0c3dkTTZWSDFrY1Voam42RnJ3X3N0NElWTnR3MkNrUnVRdkI2N1VuZGpRWkZjcDdhV0QtbUR0TXg4X2xmRTBPdFNoWHVfdVVqM2pVWTdUSHgya3BfTmEtWVNrdEdjb2ptU2tIc0xYcnR1dE5ucjl3SWlodk02ZXBJck11aHpyM3Y3ZkE?oc=5"
+     "published": "2026-12-20T13:32:11Z",
+     "source": "Onda Cero",
+     "title": "Pellegrini, sobre su renovación: \"En enero veremos, para bien o para mal\"",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTFU5M3NIYTN3ZG1XakNYTDVOcVdwLVBNanZibk9zSDlCc0xmZGpwVklXNVZzWWxZSGhlUFV5dXNtMkFtYVI4aDJpVHBFNnByM2ZTQ0hFSE5UZVNBX3N2MzUtc2M5WTAxWWRqYlNCLUtJREsxNnZDQi1FWm52bkNUeFVaSlNCbW01M1M0V1o2N0t1TW9DV2w3S2w3SDhUOFJMaUVCUl9XeDNSSFJYZkZGbklEMFVpVWY3ODVoZnRGQkpDVGZQRVZfU2RVemZBWVRZY1lCWVIyU2RVQdIB2gFBVV95cUxNbnk3SW5NbEdqSV9uX3Ewdm9uUnd6ZWxyRXN3SGlESy1tLUx4TDhoRC0tSU4yd21SbE9xNE5JUHlxTWNGbHBqZjJyLUxndllUTUQ3REJIQ1IzSmRvdHdjeXY4U3NyTGlwS0Q5VWFBZjRBYXhPRDR6ZlZjNU5QbXBSZGxMamJaUW5VMzhNTG1vbTNZcVNPT1F1T3puNkdPRWVnS3JfZ0pqX2EweHdVdzNNaTdfRmNoLWZfQkhXTHNXOWRrQW5BYUlSNDJrUmlqUVBkRDI2WV92Rl9kZw?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-19T21:33:36Z",
-     "source": "Diario de Sevilla",
-     "title": "El pulso entre la pausa de Pellegrini y el vértigo de Terzić en el Athletic-Betis",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEt4YlVscWQ4N1F5NmxNMzZLX281MjF3OUJpaGM0ZE13MXh4MUNxZmFFdUVFb2Z3TE5CeG9GalZJMl9IQW03ZG42a3BoeEJ5VWZxWkFWVHVSV3U0VXh3NmJCcklkUEZhX1BSR2Vib2FGLWJ5ZEZMRWRJbWFIMmU5aW9TdTQ4WGRBWktrdWFROTFyX3lUSWtacEpNUkU?oc=5"
+     "published": "2026-12-20T13:21:35Z",
+     "source": "Sevilla Actualidad",
+     "title": "Pellegrini pospone su decisión de renovar: «Veremos si en el mes de enero queda solucionado este tema, para bien o para mal»",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSXF1aUJRVHBReHY4eTN3VFE0UlE0SERfN2g2SzAtbHdxSW9pVW5wc3JPMHpiTFc4V2kwdDJ0Y0FvWFpHSXZzV2pzNFlaZXdER0RGRVFzSUliUWoyMEQtcjlEc08wZjgyNFg1QVlMamhRcVp3aWZfdDZ6T0dPN192bDRpWTVsWG56WTJWWHdwNjMxUUpjSDI3N3VOZVRyNEExbFpZMmNjd0NEY0MyY2lSaWdaWmE1b01XZEt2d2VIeG42Tndhdnk1RlRpY20wcWlXZlpxM2lyWlIxdjgtNTBPUXJLZU93ZEJXWFk3ZDJoTjk1bGtQSnBVYlVhUWdWVEgwbHItNDNGMmY?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-19T21:29:48Z",
+     "published": "2026-12-20T13:20:09Z",
      "source": "ABC",
-     "title": "Dani Fragoso y el sentido de pertenencia de Manu González: «Es el primero que quiere bajar a jugar con el filial»",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU2k4c1ZXcmVkd08zcjhEVVljQjFCbGc2UDV3c0xUdHZzeWctUXVnenRaSjltRVJlaVNQVVJiNWNNMldSaEJqekdmdndicGRBWjJtN1ozSzF6SEU5ZER0QlZtUDhxSkxuVThic1lYbTAtSS0ySXZsWTl6dkNUQ2dpeFhzQWFCR2phNk5CTHBneHpVNXlxSXJwc2lOdmxSUWxzT3BDVHR6d1FiVnJDVmJYR2NQdk9YaHBSYWFjRS1qR2R3N2RweGJwYno3a29vVVd1eDljOG84QdIB3AFBVV95cUxQTF9jMTlsSThCQVZvekFFZTB4ODFPMWtvQXU3UjUzbGw3VGxOS2VpSWhZZmU3bG1La2tfWUQ1dkZxckZlSTd1MEk5RGM4anNZZlRkSkVoSU95TjRmZk4zQXhHbGRycHBTWHhkN2lBU0xLMFhQSnhZbDFjWDFJaVV4Ql8yQXhTUkRSWVUtczd2c2tpYTJlWEt0Y0FSZ1RUNzVmZnZDNkd4SDN6b29mZ2liNy0zVDlvOWdkVU8yTF93Qldmd1U5amZJLWg4MURZVjFPak9mN2tPZmU3U3d4?oc=5"
+     "title": "Cinco ausencias en la convocatoria del Betis para visitar al Athletic",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGI4aWdmY3NUeXExczRwZ01obEVBTUk0WjE0TkdtZjdCWXFfN2VrMktlOGlYQjVnUWpWZDFvSWUyVUJPeTZienFTblBMckhxcDU0blJGR3RRQndIZzVCcWxaZlFVeG1TUnVpUUQ3dFo4WXNRTGsyOWpYeWhORm9JV1MxcUZWMFI4REtqSHNlNGh5RWhlQWlJb0prcmlLRjhUamlSYUdWUGt5WmNpNUpReDRLVlNkcGpaVFg4ZDZheURHQ1Bvd05QVlBEMFNabHYwQWR30gHYAUFVX3lxTE1rLVdLQmRIZjlIa05rN1RpUkVfZ0VPZmlMc0VVc1lfMEtNSFFVaUEyZVV3c2ZXenI2YmFNM2U3Z2JVcDVnQWdSekVEUndGOW9RN0VxUzZON3FHTTdweGZVUzYtTlMwSFRwZ1NPd3p2aU9jb3NuTFhSc0tlQ1pVX3hxV0ctSUZfUFVsaGhyUmpQa296eXNyTVJpajczWEZka1NGQ0hKZ290aGh6RlNVeVBJU3R2azN1VGhuZUw0SGZXX3VyT2VxYmdvdzJwWURkUURzUGIyNGdISA?oc=5"
     },
     {
      "lang": "es",
-     "published": "2026-12-19T21:18:20Z",
-     "source": "Diario de Sevilla",
-     "title": "La historia desconocida del Betis en San Mamés: su estreno en televisión",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFpmb25EQnlDWkpqcUZEa0RHdHpnY2RXZnRSVkJRQUxrM0Y2ZFRWUC1fa19hMTRvcUNJWV93a1JOc1E4Z25kc3p1ODhEaFRiRF9iajBTYXhZdlhBaGNXd2RhcEpBY2dqdVdyVi1BTW5VaWdMcXNtZ1pxQVU5bzhlNmtsOWpoZ2gwNzJHcU0tRHRzZGdwYzZVd3hZaw?oc=5"
+     "published": "2026-12-20T13:17:32Z",
+     "source": "Athletic Club",
+     "title": "Queremos terminar el año con una victoria",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2RKanhPTW83OEpFVXdmaWtvMVo1bm1xbjNNeEZtcWdiYjZOXy1xZ2g4aDM3bG0wcXpUQVRjRHFnTkVaRlNXQ3ZFNllUY0NwYm5Ed0gwc1pPeXJtWGdwYTNkdy14bENZaFVnNzNTcmthbjlPR0FOb01MYTQyU081eVBhTzZlYVFreVVCYUY1WEh2S3RDSV9B?oc=5"
     },
     {
-     "lang": "en",
-     "published": "2026-12-19T21:00:31Z",
-     "source": "AFP.com",
-     "title": "Abde snatches Betis victory over Atletico in 11-goal thriller",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ob3Bkb0pjOXhadG5UT1FFQXVoOGRabDlmMXBhMzZDOHpIcEVNZXl0OWxYbFJIaGxWNkFWWTIzVjhHTnVnNHlIcmticw?oc=5"
+     "lang": "es",
+     "published": "2026-12-20T13:15:00Z",
+     "source": "Real Betis Balompié",
+     "title": "Lista de convocados del Real Betis para enfrentar al Athletic Club",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT09NU3hDcHVKTDFRdmR3TjNSQUdFdEFBdEpHVUZnTXFqX3JOYXFCN3hhVzlNUUl6WlRrdGExQ0RNUzJ3NE9RU0ItWEoyMTNoa0F4RDhNRGw3b2FFNmpJdlFFT2ItYTNUUWZ6LV9CcGFwSzBtTEpDU1dsVlFudi1FZFVjdDY5bnItYUVWN1l5a2lvdE1QckdCSzZJMi03emJhRUc0c2FkYWNMRUloZm9BdEJyaU1FcmtPVzR0NS1uQ3E?oc=5"
     },
     {
-     "lang": "en",
-     "published": "2026-12-19T20:38:05Z",
-     "source": "BetMines",
-     "title": "Prediction Athletic Club vs Real Betis: analysis, odds and betting tips",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWxjX05OOFU1U3pWUVJ3V1J6VjJFSUN4NWM5d1BTVmdYYU51a2ZYUVhfbEhLSDdoLXA5cVlTdGc3cFdGVC1sMWhITmhLU3Q3STlTWHN4dFhvMkNFSFVZeDJTNmdzR1g0Q3dnYUxJQVdIbjZ6Tm1mS3c1aDVaMnpOdVdRZXBneXJnbjhvRmViNTc5aUlScmNvSkJuVVlla0l4dFZqdDBFUTBlX3lXTzFLZXJ3a1lXR2lQbzBF?oc=5"
+     "lang": "es",
+     "published": "2026-12-20T13:12:13Z",
+     "source": "BeSoccer ES",
+     "title": "Pellegrini: \"¿Mi futuro? Quedará solucionado en enero para bien o para mal\"",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNckVFbVpTRmpFOEh6a2I3eHpaNU51dk14eGhhRVVOalRkaE5iSHB3V1YyR1JKR3didDZLdk00cnVEQTlSOWRpcEdwWkhXUHBaMXNqZFA3SnZuaHF1VEl5RlBQbU1BNFZZSEs5bDMwNnBhLXFSRkNMMkw2VWk1X3ZnY3FQMFRtTVRRdTlvT1dHT0Y?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-20T13:11:17Z",
+     "source": "FútbolFantasy",
+     "title": "Junior Firpo vuelve a la lista del Betis y Fornals se queda fuera",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa0NmaXlVUGtwTV9uUzY5M1VhTTBCY0R4bDFraUJNVm1SaTNmUkJ0Sm9FRGtQVE8tclJQbWRDdjJBYlpCZXl4djV2ZFh4bVRncXdMamljOXFwdFhPSEpsd0o4OVdGbVRFOUNsSzE5TkxYYkZXM003VzZUMy1UZ2NoMGlCWUVGdXRDY1lnRGlzSHdFOHQwT081bzdQNUF5LUhXZ0VRcy1DbDZuelZMVmVJcjlRUE9JaUo5U0HSAb8BQVVfeXFMTXJRREtJX09WWTR3UG1UWl8xZThLS2ZJejdMWjRwOU13WUd0SVJURzZWMEtwVDQ1Y3JUMWpjVnl4ZktvcFE0ME9RZnI1bnR2em1KbkZjV2dSaXZwYVlzaGlGZWgyMHF5OXhVLWdjWENPS2JmUW9yMXBlZFh5cEpFMkhnZXBiLUxnWmlseWxxcWFVS0s3Q1J5cWo2dWt1bVJ6VHVEZENaTUpzYWZWbEx3a3FVSm1lcDJ3Yk9ldC1OckU?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-20T13:09:00Z",
+     "source": "Real Betis Balompié",
+     "title": "Rueda de prensa de Manuel Pellegrini previa al Athletic Club - Real Betis",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMXF3M1VKRnp4a0Y1cEhUT3JuUWFXZXJ2TnVMZlRhQlFJaTFweWlQVUFvZHhrY2lxQkVJYUdGblh1YlpCWWl1clZUVGI3LXVPMVFxSE92UHlpYXVGejdwZ3F1Y1hZTlF6a1JzVU53a2RwU0pCeUsyTndIUUlFNG8zS2EyMHYxVWg5dWNsdUZHT3hCSmNJd0xqcWJTZGhYTDFVc2tSV25WQVVqaVoxRG9rRUJjWk1JekdtODhmT0lnTS1YZzk0dEVSejR3?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-20T13:04:05Z",
+     "source": "Diario AS",
+     "title": "Terzic: “Nuestro mejor momento está por llegar”",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObVhSMU55SURnRjdjdDJTUDdpMUxCVHctSE5wWVViQjc3TDhMci1DRDZrUHNSRFZOdlJQc1loTVdZOVVxak8yYXVzLUlVU0FrRDVkeTR0NFFHekotNU03Mm1IVlFoZmlfWUxORFJVZlNFeGE5TDhOMS03N1kzX0pmb1Vmd9IBlwFBVV95cUxNZW5QaXZPNTFZX25aS2VfRTQzbjdvc2hXSXJXTWxnVXNXcFgySkJFbzduOGVkWmpoQjFMQjBrWVVJQTBFMDkyQVFKNmtsWkdpbGQyUXV6X2p5MEVmejByTzczTVAyN2pBR0xYSmwxZDZ2WjNIVXJZaG41WlAxYVFCZEJaREpvNVFTQ2xPWld6bmxxd3VmVHJ3?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-20T13:03:17Z",
+     "source": "Radio Nervión",
+     "title": "Edin Terzic y el mercado invernal del Athletic: \"Soy un técnico que abre puertas, no las cierro\"",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQenB1dGhVTjRiTjVqa0YtQWgwZWk5UFg3QzFGNi1oZ1lKaVlJQW9BREpBaTNTOGN4RkpuRWpXbS1waFpEZllZRlVqTEw1QU0zY1dORGluSjBidlp5MzVnVTAwOEpIQ3BiY3psVjNwUU5VWmJhRDVHakx5c3NUdk50NFBlcG1ybzhBOFpHVF80QXVFMW1Iam5nY0lncFU2OUxEUnZHYzZOMEhTb3FIQlNPTGl0WW1TM3lWYm9vUkMzTHp5ZkJJMWZqblVQSHA1Zw?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-20T13:00:16Z",
+     "source": "Jornada Perfecta",
+     "title": "Pellegrini confirma la baja de Fornals y habla de Antony",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeklqMTQ4Q19ETnBqYnZLZ09oaTNSWk5zaGh5SG12YU5KeTNSMjZ6eEdzUk4zSG9wSTVKUU9mckg5NFk0akRLS0dGVEVsd1NJMUZ5VmNUUjBCM2E1X0R3ZG5GcmRzSElVRFUyQWJPdkVzNVpOMHc0c1hIV0p1aFpUa1QtY2RzbXM?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-20T12:59:25Z",
+     "source": "MARCA",
+     "title": "Fornals no llega a San Mamés y el Betis cerrará el año con cinco bajas",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOTlVbjNsZjI4RmEyNDhFdHJ5QmRRQlpCeWVRS3haaVlvOXZ3SGpRUlVkczZHdEloTUsxOXA0elpmWmRZNEcyTEE2MFl2ckt0emRESEJfcVVlMC1jZ2pqeGNjNmZrVHloM3l3RFl0a2VtempzZ1RFTE9XeEFpQ1lNamhZOUFVLW9uT1lEUE5ld2ZRNk1mMk9xZnZXa0RXVzd6bFYwV2xJVdIBpwFBVV95cUxPUEJibl9uaWt1eGRJajA0TDN1SlI5VnRlX3pXbjJJcXZYOGRHcThHbi1WaGxIX0xWcmRYQmxRZ0RsSHZPYUo2ek9SR0RWQ0gzUGk4eXVkMW9zRjBUODlXQXhfLTBXMFRNdHdNa092RWViLVRRbE1TLVJOMnUzT1JTc2JrUXNOQjBOSFZEQWM0VHA1ek1jZUNUcFFHRm1rS0IzZ0hPc2pkdw?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-20T12:58:38Z",
+     "source": "Estadio Deportivo",
+     "title": "Pellegrini hace balance de 2026 y expresa sus deseos para 2027: \"En enero veremos si se resuelve el tema para bien o para mal\"",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxObVVxSC1fcGNWbkZ6Vnd4M1hMYTdpdHZpZzY3bENyODRaTmZPMzRjQy1sMERmNG1rV1E2bGw2VElBWUZJdFJ6V2xhSDdwM0xUb1d0ZkxodmVKbzBfU2s0MFh5d0ZLVHpJRTJ2RWowYVowTlBxVDIteFdJa0NqaVJkMkhPajdfdDZJclNkYWY1aXBnNjAyXzNLbXJ5SWNWT25uUXFuSVJQXzA0UVNUNmQ0dzJ0c0Rud3puT0pXaWFldUVuN3I3Z1BOb3NpRzV3Nl9FUG84R29WakVuZ0tKenlRNmJHRzdNanpTZjhsb1J0Z2lET1htdVM2SkpWdFBTRHZzWVg1V1BxV1VLNFlUa3pJcGdiMWZ4NkRNYUE?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-20T12:52:03Z",
+     "source": "MARCA",
+     "title": "Terzic: \"Queremos un fútbol de éxito\"",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQkZwRlhOR3JBUkJSZU9FQWNTMU9fLUg4eWozWV9GM2k5OVpuVldKbTY2akhEUU1kdEwyNk8zQ011TXp4by1NeGQyeXdRTThHVWJwU1Z2cEVMbVFBblY3T192VGpISHhBUVlZeUdpNDBHOVBrcWU2X1VWNV90WjZSbzBUUWtTenlCRnfSAYoBQVVfeXFMT2pQWENXemkwa0VfQlh3SjdnYTVIdWxkNkFSb2Y5YWNHWDVDY3IwQm9xWXA5bWltX3RUSkdrY25yUHc5Ri13RlkzMU9uNFNJdzBHR3BtVU1mYndBWml2QXJqNEZKR3kzd3ZBcnRYeEJnQ0dKT1MyRHVOVGdOd2x1aERicTAxTWhmTGpR?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-20T12:48:27Z",
+     "source": "Mundo Deportivo",
+     "title": "Pellegrini espera resolver su futuro en enero: \"Para bien o para mal\"",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVEdyNVlfOUh1dDB1ZEZZZm95S3hkblpXWmhZa3A3d0k5c0c4ejhFd1pwcV9tT0w5OHVTS2txT2FtWkZQbFB1SWJWazdQYl9tYkZoWjF3OXJxQWZPQTZWVlFLT0w4M3lMX2hUOTF4MUpJWUZxX2t0NXFrM1BWRkhfR2Ffa3d4anpVT183b250WE9xbUc0SUhjd09XZXRvUjZ5bGFFY3VWSzJ3ZG5hRXFNQmN30gG_AUFVX3lxTE5vWlFpVzhHVHBaNVZiZ1dCUU1LM3oydXFZVE1rZUF1LWtzWUE1SjdnUHFOc2otZjNpLTg3d0NFMGt2VVhBVFlxdjVqY19kV2FYTVJqN1owU1NvdDM5aFk3NWZ1V0xmNW1BaTdPWDBCa1prRDZaVUFfak92dU11VzJzeDZlT2JWRzRubzBVblNiUTh5S2MxNnIyQTFnaFhhTW9uX1BqRG1uUVMxcWdkd1BMMUFybGlIRFFCcUk2SmMw?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-20T12:47:00Z",
+     "source": "Infobae",
+     "title": "San Mamés cierra 2026 con un pulso de aroma europeo entre Athletic y Betis",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRG44Sl9JWVVuczNjVkJPS08yMEhyRzFnX0QyTDFGZ3lnRC1HSV9pTmdFNFpkcFRxbXNMekFRYlJ5R1NXUWVHbDktTXdzWHZXWHRQN2J1SnB1NnlKdE1PWGI3M3VEX2J2Ry1YbF91SWJ4bzAyTWdYdWpFRTdLQi1hQ19FZUpucmktZXF3Vk5oWW95TTBfNkw0M094Z1J6ekxuMlhEa0dwMW4xSUZaSTdHR2ZzcXF6SzVoOWxLdE9ha1FDM3Rn0gHfAUFVX3lxTE5xbUtueWgwcmJ1ZFZ3MlFJblRBNFhJcl93STNpY2hWd2hYOVQ3Tm8yTUlncUxaaG9aXzQ4QnJCUFlpUmJKQ19acm1IOEhqZ0xBSVRFNzQ4bkdrdk1jOHVpRzlEYzg1dVU0NDdzMjh4V1MyX0s3eHROb2k1RElOTThEYzhyX042Vk80UzI2aDBjQVQ2bF9DRXNYb1Zxd2c4V2I3WlF1eDdJN0pSaHVlLW1nOG1QeG5qQlh0SDZjZXJLN2FzOFZTRnJOck9DQXI2Zm5ZU1A4X203RFBUcEV6Rjg?oc=5"
     }
    ],
    "label": "Real Betis"
