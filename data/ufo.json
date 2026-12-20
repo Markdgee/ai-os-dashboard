@@ -1,7 +1,28 @@
 {
- "generated_at": "2026-12-19T15:51:34Z",
+ "generated_at": "2026-12-20T07:58:39Z",
  "schema": 1,
  "sightings": [
+  {
+   "first_seen": "2026-12-20T07:58:39Z",
+   "geo_precision": null,
+   "geo_src": null,
+   "id": "60b74921e319",
+   "kind": "other",
+   "lat": null,
+   "lon": null,
+   "place": {
+    "city": "NASA Curiosity Photo",
+    "country": null,
+    "region": null,
+    "text": "NASA Curiosity Photo"
+   },
+   "published": "2026-12-20T05:35:38Z",
+   "raw_title": "Medieval Knight Found On Mars In NASA Curiosity Photo, Sept 2015, UFO Sighting News.",
+   "sighting_date": null,
+   "summary": "Date of discovery: Sept 2015 (Repost Dec 20, 2026, original post September 23, 2015)Location of discovery: Mars, Curiosity rover Mastcam photo, sol 727Source: NASA/JPL-Caltech Curiosity Mastcam raw photo 0727MR0031100000402932E01_DXXXGuys, this is one of the most extraordinary d…",
+   "title": "Medieval Knight Found On Mars In NASA Curiosity Photo, Sept 2015",
+   "url": "https://www.ufosightingsdaily.com/2026/12/medieval-knight-found-on-mars-in-nasa.html"
+  },
   {
    "first_seen": "2026-12-19T04:59:22Z",
    "geo_precision": null,
@@ -317,6 +338,27 @@
    "summary": "Date of discovery: Dec 10, 2026Location of discovery: Southern Taiwan (best to keep it secret)I was traveling around southern Taiwan, going from place to place, exploring with my wife when I entered some old WWII pill boxes, maybe built by the Japanese, but in a location where t…",
    "title": "UFO Researcher Makes Unexpected Discovery In Southern Taiwan During Vacation",
    "url": "https://www.ufosightingsdaily.com/2026/12/ufo-researcher-makes-unexpected.html"
+  },
+  {
+   "first_seen": "2026-12-20T07:58:39Z",
+   "geo_precision": "city",
+   "geo_src": "nominatim",
+   "id": "03d71d446623",
+   "kind": "sighting",
+   "lat": 33.0148,
+   "lon": -99.0542,
+   "place": {
+    "city": "Woodson",
+    "country": "US",
+    "region": "Texas",
+    "text": "Woodson, Texas"
+   },
+   "published": "2026-12-20T03:18:34Z",
+   "raw_title": "OMG Rare Catch! Two Silent White Light Entities Streak Across Sky Then Stop And Hover Over Woodson, Texas, Dec 11, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-11",
+   "summary": "Date of sighting: Dec 11, 2026, about 10:05 PM CentralLocation of sighting: Woodson, Texas, USASource: NUFORC report 203344 Guys, two silent white UFO lights streaked across the night sky over Woodson, Texas, then stopped dead and hovered side by side just above the horizon. On…",
+   "title": "OMG Rare Catch! Two Silent White Light Entities Streak Across Sky Then Stop And Hover Over Woodson, Texas",
+   "url": "https://www.ufosightingsdaily.com/2026/12/omg-rare-catch-two-silent-white-light.html"
   },
   {
    "first_seen": "2026-12-09T20:43:51Z",
