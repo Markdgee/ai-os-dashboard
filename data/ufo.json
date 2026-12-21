@@ -1,7 +1,39 @@
 {
- "generated_at": "2026-12-20T14:25:26Z",
+ "generated_at": "2026-12-21T07:51:26Z",
  "schema": 1,
  "sightings": [
+  {
+   "first_seen": "2026-12-21T07:51:26Z",
+   "geo_precision": null,
+   "geo_src": null,
+   "id": "a2e51db8d1f0",
+   "kind": "other",
+   "lat": null,
+   "lon": null,
+   "place": null,
+   "published": "2026-12-21T05:22:34Z",
+   "raw_title": "Alien Crab Found On Mars By NASA Rover, Aug 2015, UFO Sighting News.",
+   "sighting_date": null,
+   "summary": "Date of discovery: Late July 2015 (Repost Dec 21, 2026, original post August 5, 2015)Location of discovery: Mars, Curiosity rover Mastcam photo, sol 710Source: NASA/JPL-Caltech Curiosity Mastcam raw photo 0710MR0030150070402501E01_DXXXGuys, this is one of the most famous discove…",
+   "title": "Alien Crab Found On Mars By NASA Rover, Aug 2015",
+   "url": "https://www.ufosightingsdaily.com/2026/12/alien-crab-found-on-mars-by-nasa-rover.html"
+  },
+  {
+   "first_seen": "2026-12-21T07:51:26Z",
+   "geo_precision": null,
+   "geo_src": null,
+   "id": "8ee5c4baea46",
+   "kind": "other",
+   "lat": null,
+   "lon": null,
+   "place": null,
+   "published": "2026-12-21T07:43:49Z",
+   "raw_title": "Ancient Alien Face That Looks Human Found On Asteroid Bennu NASA Photo, Dec 21, 2026, UFO UAP Sighting News.",
+   "sighting_date": "2026-12-21",
+   "summary": "I apologize for the crude coloring, I didn't use ai, the orange parts are the helmet, the green is the face and beard area.Date of discovery: Dec 21, 2026Source photo: https://www.nasa.gov/missions/nasas-osiris-rex-produces-nightingale-mosaic/Location of discovery: Asteroid Benn…",
+   "title": "Ancient Alien Face That Looks Human Found On Asteroid Bennu NASA Photo",
+   "url": "https://www.ufosightingsdaily.com/2026/12/ancient-alien-face-that-looks-human.html"
+  },
   {
    "first_seen": "2026-12-20T07:58:39Z",
    "geo_precision": null,
@@ -359,6 +391,48 @@
    "summary": "Date of discovery: Dec 10, 2026Location of discovery: Southern Taiwan (best to keep it secret)I was traveling around southern Taiwan, going from place to place, exploring with my wife when I entered some old WWII pill boxes, maybe built by the Japanese, but in a location where t…",
    "title": "UFO Researcher Makes Unexpected Discovery In Southern Taiwan During Vacation",
    "url": "https://www.ufosightingsdaily.com/2026/12/ufo-researcher-makes-unexpected.html"
+  },
+  {
+   "first_seen": "2026-12-21T07:51:26Z",
+   "geo_precision": "region",
+   "geo_src": "centroid",
+   "id": "4fb56e2a8301",
+   "kind": "sighting",
+   "lat": 42.407,
+   "lon": -71.382,
+   "place": {
+    "city": "Winchester And Arlington",
+    "country": "US",
+    "region": "Massachusetts",
+    "text": "Winchester And Arlington, Massachusetts"
+   },
+   "published": "2026-12-21T03:30:49Z",
+   "raw_title": "Five UFO Reports Of Black Triangle UFO Hovers Over Winchester And Arlington, Massachusetts, Many Witnesses Same Evening, Dec 12, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-12",
+   "summary": "Date of sighting: Dec 12, 2026, about 5:50 PM to 7:00 PMLocation of sighting: Winchester and Arlington, Massachusetts, USASource: NUFORC reports 203421, 203395, 203391, 203369, 203377 Guys, this is a big one. On the evening of Dec 12, 2026, witness after witness in Winchester an…",
+   "title": "Five UFO Reports Of Black Triangle UFO Hovers Over Winchester And Arlington, Massachusetts, Many Witnesses Same Evening",
+   "url": "https://www.ufosightingsdaily.com/2026/12/black-triangle-ufo-hovers-over.html"
+  },
+  {
+   "first_seen": "2026-12-21T07:51:26Z",
+   "geo_precision": "city",
+   "geo_src": "geonames",
+   "id": "96d668228914",
+   "kind": "sighting",
+   "lat": 33.5092,
+   "lon": -111.899,
+   "place": {
+    "city": "Scottsdale",
+    "country": "US",
+    "region": "Arizona",
+    "text": "Scottsdale, Arizona"
+   },
+   "published": "2026-12-21T03:50:49Z",
+   "raw_title": "Three Disc UFOs With Bump On Top Make Sharp Turns Over Scottsdale, Arizona, Drivers Stop To Watch, Dec 11, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-11",
+   "summary": "Date of sighting: Dec 11, 2026, about 7:03 PMLocation of sighting: Scottsdale, Arizona, USASource: NUFORC report 203360 Guys, three disc-shaped UFOs with a bump on top of each craft were seen making strange, sharp movements over Scottsdale, Arizona, and other drivers in the park…",
+   "title": "Three Disc UFOs With Bump On Top Make Sharp Turns Over Scottsdale, Arizona, Drivers Stop To Watch",
+   "url": "https://www.ufosightingsdaily.com/2026/12/three-disc-ufos-with-bump-on-top-make.html"
   },
   {
    "first_seen": "2026-12-20T07:58:39Z",

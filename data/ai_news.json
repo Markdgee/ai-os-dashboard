@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-21T01:32:38Z",
+ "generated_at": "2026-12-21T07:51:26Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-21T02:03:04Z",
+   "source": "The Verge",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+  },
   {
    "lang": "en",
    "published": "2026-12-21T01:00:00Z",
@@ -203,13 +210,6 @@
    "source": "TechCrunch",
    "title": "Mercor acknowledges customers paused projects after security incident",
    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T20:52:29Z",
-   "source": "TechCrunch",
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
   }
  ],
  "schema": 1
