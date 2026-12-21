@@ -1,6 +1,69 @@
 {
- "generated_at": "2026-12-21T07:51:26Z",
+ "generated_at": "2026-12-21T17:51:35Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-21T17:42:29Z",
+   "source": "TechCrunch",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-21T17:00:00Z",
+   "source": "TechCrunch",
+   "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-21T16:42:11Z",
+   "source": "TechCrunch",
+   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-21T15:00:00Z",
+   "source": "The Verge",
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-21T14:52:36Z",
+   "source": "TechCrunch",
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-21T14:34:10Z",
+   "source": "TechCrunch",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-21T14:00:00Z",
+   "source": "The Verge",
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-21T12:00:51Z",
+   "source": "Ars Technica",
+   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-21T12:00:00Z",
+   "source": "The Verge",
+   "title": "When we look at AI all we see is ourselves",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+  },
   {
    "lang": "en",
    "published": "2026-12-21T02:03:04Z",
@@ -147,69 +210,6 @@
    "source": "Ars Technica",
    "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
    "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-18T16:00:00Z",
-   "source": "TechCrunch",
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-18T13:00:03Z",
-   "source": "The Verge",
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-18T02:01:55Z",
-   "source": "The Verge",
-   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-18T01:32:25Z",
-   "source": "TechCrunch",
-   "title": "Thinking Machines launches its real-time AI model in limited preview",
-   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-18T01:02:00Z",
-   "source": "TechCrunch",
-   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T22:16:36Z",
-   "source": "TechCrunch",
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T21:56:23Z",
-   "source": "The Verge",
-   "title": "Congress found a guy they’re madder at than Jensen Huang",
-   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T21:45:45Z",
-   "source": "Ars Technica",
-   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-17T20:58:38Z",
-   "source": "TechCrunch",
-   "title": "Mercor acknowledges customers paused projects after security incident",
-   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
   }
  ],
  "schema": 1
