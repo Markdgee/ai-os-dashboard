@@ -1,7 +1,28 @@
 {
- "generated_at": "2026-12-21T07:51:26Z",
+ "generated_at": "2026-12-22T07:00:13Z",
  "schema": 1,
  "sightings": [
+  {
+   "first_seen": "2026-12-22T07:00:13Z",
+   "geo_precision": null,
+   "geo_src": null,
+   "id": "11c93e025857",
+   "kind": "other",
+   "lat": null,
+   "lon": null,
+   "place": {
+    "city": "NASA Rover Photo",
+    "country": null,
+    "region": null,
+    "text": "NASA Rover Photo"
+   },
+   "published": "2026-12-22T04:53:29Z",
+   "raw_title": "Alien Faces Near Pyramid On Mars In NASA Rover Photo, June 2015, UFO Sighting News.",
+   "sighting_date": null,
+   "summary": "Date of discovery: June 2015 (Repost Dec 22, 2026, original post June 20, 2015)Location of discovery: Mars, Curiosity rover Mastcam Right photo, sol 978, taken May 7, 2015Source: NASA/JPL-Caltech Curiosity Mastcam raw photo 0978MR0043250040502821E01_DXXXGuys, this is one of the…",
+   "title": "Alien Faces Near Pyramid On Mars In NASA Rover Photo, June 2015",
+   "url": "https://www.ufosightingsdaily.com/2026/12/alien-faces-near-pyramid-on-mars-in.html"
+  },
   {
    "first_seen": "2026-12-21T07:51:26Z",
    "geo_precision": null,
@@ -261,6 +282,27 @@
    "url": "https://www.ufosightingsdaily.com/2026/12/huge-white-alien-structure-found-on.html"
   },
   {
+   "first_seen": "2026-12-22T07:00:13Z",
+   "geo_precision": "city",
+   "geo_src": "nominatim",
+   "id": "428b4132a196",
+   "kind": "sighting",
+   "lat": 39.3452,
+   "lon": -94.9217,
+   "place": {
+    "city": "Fort Leavenworth",
+    "country": "US",
+    "region": "Kansas",
+    "text": "Fort Leavenworth, Kansas"
+   },
+   "published": "2026-12-22T02:03:31Z",
+   "raw_title": "Massive Football Field Sized Chevron UFO With Flapping Circle Lights Flies Over Fort Leavenworth, Kansas, Dec 15, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-15",
+   "summary": "This ai photo was created to understand the NUFORC report better. No real photos submitted with this report, only a drawing. Date of sighting: Dec 15, 2026, about 1:36 AM Location of sighting: Leavenworth, Kansas, USA Source: NUFORC report 203450 Guys, this one is huge. A witnes…",
+   "title": "Massive Football Field Sized Chevron UFO With Flapping Circle Lights Flies Over Fort Leavenworth, Kansas",
+   "url": "https://www.ufosightingsdaily.com/2026/12/massive-football-field-sized-chevron.html"
+  },
+  {
    "first_seen": "2026-12-18T15:56:19Z",
    "geo_precision": null,
    "geo_src": null,
@@ -454,6 +496,27 @@
    "summary": "Date of sighting: Dec 11, 2026, about 10:05 PM CentralLocation of sighting: Woodson, Texas, USASource: NUFORC report 203344 Guys, two silent white UFO lights streaked across the night sky over Woodson, Texas, then stopped dead and hovered side by side just above the horizon. On…",
    "title": "OMG Rare Catch! Two Silent White Light Entities Streak Across Sky Then Stop And Hover Over Woodson, Texas",
    "url": "https://www.ufosightingsdaily.com/2026/12/omg-rare-catch-two-silent-white-light.html"
+  },
+  {
+   "first_seen": "2026-12-22T07:00:13Z",
+   "geo_precision": "city",
+   "geo_src": "nominatim",
+   "id": "4c8c1a92c17c",
+   "kind": "sighting",
+   "lat": 42.6931,
+   "lon": -73.3721,
+   "place": {
+    "city": "Berlin",
+    "country": "US",
+    "region": "New York",
+    "text": "Berlin, New York"
+   },
+   "published": "2026-12-22T02:52:18Z",
+   "raw_title": "Three Orange Light Bars In Tight Formation Glide Silently Below Clouds Over Berlin, New York, Dec 10, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-10",
+   "summary": "Upper and lower photos are actual screenshots, 100% real. Date of sighting: Dec 10, 2026, about 7:54 PM Location of sighting: Berlin, New York, USA Source: NUFORC report 203445 Guys, this is the kind of evidence I love. A professional photographer in Berlin, New York was recordi…",
+   "title": "Three Orange Light Bars In Tight Formation Glide Silently Below Clouds Over Berlin, New York",
+   "url": "https://www.ufosightingsdaily.com/2026/12/three-orange-light-bars-in-tight.html"
   },
   {
    "first_seen": "2026-12-09T20:43:51Z",

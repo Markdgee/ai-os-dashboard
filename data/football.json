@@ -1,22 +1,78 @@
 {
- "generated_at": "2026-12-22T00:26:44Z",
+ "generated_at": "2026-12-22T07:00:13Z",
  "schema": 1,
  "teams": {
   "arsenal": {
    "items": [
     {
      "lang": "en",
+     "published": "2026-12-22T06:17:36Z",
+     "source": "Arsenal.com",
+     "title": "U21s preview: Wycombe Wanderers v Arsenal",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQUZsUTlKWUdRdTROVzRySmJremtWRXI2b25TTGkyMHlKU0l1cFk0NDVHSml2bEU2UVAyeldKSVlBSzlnNHgxbWh4b3NkWDR6UVZCSVJjMGg0R18xMTFXb3lTMTRjU0pnbGc4T2tqTFd3YTZvNXBxYW1SbFUzVzBQVjlXX1R6MXFYdEE?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T05:20:45Z",
+     "source": "The New York Times",
+     "title": "Arsenal review of 2026: End of the long wait, Euro agony, Hincapie caught short",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYjlMamRlNjQ1WmJZTHZBMWpRbEdHYURxa0t6dVoyTFpnOXZ0Y1pRUVJ6VTBsZkY0ZlZJcGVKTTdJVW1ZdzZMTmhFbGFBeG1xVGlmVFUxQlVUQVV1MGxiSWRVR3NUVW5HeFpyQnl6ZEdUS2xRQ0xWaEcwSHdEeEYwU2FrU3AxM0k?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T02:30:00Z",
+     "source": "The Guardian",
+     "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRTgxd2NBYXI5X3FPamFpYWhyVFNLd1hkazV4S0RkeXUxdDAyUHEtTC12dlplUm9IUFJsTWRlekZUc0NZcTh0dlhHT1UtYXI5MWJXa2tsVTlzeEhNV0JBQmdJYmxMRGZFdFpfMlZoSDZpOWZ1eW54T1dod3BRX00zUlBrSDQ2NkFYSWxRbWpxVWJxdkx3QVQxa1M5VERiZTBpT3Fn?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T01:13:53Z",
+     "source": "Sky Sports",
+     "title": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSW1jMFAtdGV2SlVKZFNRSkgzRklHQnZmZVVnMnBoT0VqM2M0SzdQdmxQQ2hzS0JqWmRFbTFWRFUtNl9DbGc1UTF0NWRDNGU4YnZocmJ3dHlJb2tQMk9jTFQ4T3BUMm9mQkd3eVNaMHJURVZIY1NmWE5FMGxibW9oLWpLX1dzQm0zNk92ZTJadjM4ZUQ3U1MyR2dQRUVGa3pibEcwdW9fdnlPM1dXaGotWDMzXzEzSHdUdUltRjFUVWhlMTg0Y0c3RVd4aE5GamxWelc2RXl3emctbEdUd0hzbHZQZWpsVm9iQnZwMXVmbEY4bXVk?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T01:12:24Z",
+     "source": "London Evening Standard",
+     "title": "Ex-Arsenal and Manchester United defender Ian Ure dies aged 87",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc0ZPNHZzWGdUUlpwR25NVE5KZXlYRWtPc1UzN1QtbkdGSFJOOTljaWxYTjZmY09kaDB1V2FVcV9Sa1NUc2czdnEtUjVXM3pjV01xLUNQTi1vWndFWEE5UUlTRVl6U0tjTkZLb3h6ZVJsUjZfcnI3UFNnajZwb3dtbXZ1ZGJqazBEblQydHdjU2t3blNWdlE?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T00:58:43Z",
+     "source": "Arsenal.com",
+     "title": "Guess the Gooner | Leah Williamson x Georgia Stanway",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aeUhkVndkVi1QSks5eVpnMVltWHlMRUFMMFE0eXEwTjBlOU9TQ1FZMHNWMFRTSXVOOXVEYkhCQ1BfYm5teXNiTGhIdzFVa0ttY0h6UHZVdllDZklUUmE4?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T00:58:42Z",
+     "source": "Arsenal.com",
+     "title": "Top 20 moments under Mikel Arteta",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Va1d4Y0JCd1ktR1drNExoY1pVd21KVlVrdTVMZjh6M0YtOW0xYndqbmY1cnNraWVUVW9jS0VGOGR1dVhHNDZFYzg3cEtJcWRCR3NNanZHYUh4OXZJV3hN?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T00:49:00Z",
+     "source": "ESPN",
+     "title": "VAR review: Why João Gomes shouldn't have been sent off vs. Chelsea",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2VzZEZ1SXFLS1ZVY0pvdHZjMGxpLXNPcG5nZDc5WGFjbXMxN0hfcncyb3JVUUhlYTdjWVp5OWZEUHpSUmdtbmN1RHNSZ051cVkzbEtoOUV2MDg5S0FFZE94RDYzY2N5MF91NjQtcENhVFpNVllTdFlON1p0dFFUVkJrdl9fMDRFWVBnWXlrcThrbFIxeENDazJJdFZvcXhNS3IxVXJHV190ekZzUDF3ZERLZFBHbEFjLWRDbw?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T00:34:17Z",
+     "source": "VAVEL.com",
+     "title": "Arsenal beat Manchester United to go six points clear at the Premier League summit",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTnVEQTdvTkI5cEltczBRWkluTXlpTGoxVkJMdFVvWkotVmNybk9kMUt2NHdwN29FSm05ZFcxV3d3NjdqYnpBb1NRNXl3cEdoUDlRT2RsZjY3R0VjSWZsMTVXQmMxdW5OQ3VVVXlxSHR0VWZqYmd0SU5GcXdrWVhmdUZnWkpjUXRNSmk4eS1DU2RmWnNuckJudFVWaGZSdFFjNWlEWlVXTkV1OUFi?oc=5"
+    },
+    {
+     "lang": "en",
      "published": "2026-12-22T00:00:40Z",
      "source": "OneFootball",
      "title": "THIS Is Why Manchester United SHOULD Have Beaten Arsenal!",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQTlpOTlDVnpkMkhOZExnS3o4VFdrT09uR3FaclBwNHBfd1ZNSlI3c2hCZl9hdDRTNEZqZE5FT1l6YVRhY3NtWTM1N01Bc1NBd3NEZGNGb1VjbUVjS3JsLVFDdHg1ZWtuSHN6WXpadV9FTXlQZ0hVWmc4MEQxSHJwM1Jpa1JkSE51S0t4dzV4WHBiTTdFSmxGOUctc0ZHaVpaWGtBZUpsT21qcGk1YlFZZHpRTktJNUpU?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-21T23:00:00Z",
-     "source": "Yahoo Sports",
-     "title": "‘Lost hunger and desire’ – Roy Keane questions why Barcelona didn’t sign Marcus Rashford",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOFJUOFZhVjdpRWxZRXVsdXZaVjBtQTg2cmxxNjBxMnNmRHJDVTJoNl9aQm52QWpqZElYN3EtUnpoTmplRVdhR05mNU9iWjlCWldQYTh2SThaR3REYTh6RDNkOXF6UTlxOU5mdkhjcng3Y0M3VjhZa18xVmQtbVVtU3VFZ20tcDZIU0NaUQ?oc=5"
     },
     {
      "lang": "en",
@@ -41,31 +97,10 @@
     },
     {
      "lang": "en",
-     "published": "2026-12-21T21:25:00Z",
-     "source": "The Guardian",
-     "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRTgxd2NBYXI5X3FPamFpYWhyVFNLd1hkazV4S0RkeXUxdDAyUHEtTC12dlplUm9IUFJsTWRlekZUc0NZcTh0dlhHT1UtYXI5MWJXa2tsVTlzeEhNV0JBQmdJYmxMRGZFdFpfMlZoSDZpOWZ1eW54T1dod3BRX00zUlBrSDQ2NkFYSWxRbWpxVWJxdkx3QVQxa1M5VERiZTBpT3Fn?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-21T21:24:03Z",
-     "source": "London Evening Standard",
-     "title": "Gary Neville explains Arsenal ‘wake-up call’ amid ‘disrespect’ claim",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2lmbTg4MGpMR0V1ajBMMk8xRmxxMS1TYjYxejNZQV9oczYtNWpHeUlMQWZhaUJ3eXZzNlAwTE8xV0tHMVRfQUNhSHBKcHVjQ3dVbXBkTXY0WW15UVdGZXVsSFY3VGdpX21rNzM4TUNUT0JVNGJUYW1uejRueDZfUmRFT2pXN1RsNmkxWUZzNHB0RHl0NkFGMGQ3aw?oc=5"
-    },
-    {
-     "lang": "en",
      "published": "2026-12-21T21:02:17Z",
      "source": "Sky Sports",
      "title": "Chelsea could become Arsenal's closest Premier League title challengers, says Paul Merson",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXBLRGZRZE5xT1psZThJQTRod0Z5MTlGdzlEcTZIcGxPNTdBalNmSDNZWFBBZGRQanFfSGJQNUZBYlFhWURka1plSTkyWFJjZV9IQzdhWlFhcXVRYi1ZZFhLVEZKWkwyMGlGRFI3YkVYcHV5TUpkNkY3Q3JBX1I4OWhhV1NrRGtsUy1JNDRkMzctQjdrT2g4RlZVOTVpMmpWdFNhNmt4bllSY0ROeEdaQVRSbm5jMkdXUVdjSkxlVTJsa0daQk1BTTlxZmthRmpySTNz?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-21T20:47:19Z",
-     "source": "Sky Sports",
-     "title": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSW1jMFAtdGV2SlVKZFNRSkgzRklHQnZmZVVnMnBoT0VqM2M0SzdQdmxQQ2hzS0JqWmRFbTFWRFUtNl9DbGc1UTF0NWRDNGU4YnZocmJ3dHlJb2tQMk9jTFQ4T3BUMm9mQkd3eVNaMHJURVZIY1NmWE5FMGxibW9oLWpLX1dzQm0zNk92ZTJadjM4ZUQ3U1MyR2dQRUVGa3pibEcwdW9fdnlPM1dXaGotWDMzXzEzSHdUdUltRjFUVWhlMTg0Y0c3RVd4aE5GamxWelc2RXl3emctbEdUd0hzbHZQZWpsVm9iQnZwMXVmbEY4bXVk?oc=5"
     },
     {
      "lang": "en",
@@ -76,13 +111,6 @@
     },
     {
      "lang": "en",
-     "published": "2026-12-21T20:40:39Z",
-     "source": "London Evening Standard",
-     "title": "Ex-Arsenal and Manchester United defender Ian Ure dies aged 87",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc0ZPNHZzWGdUUlpwR25NVE5KZXlYRWtPc1UzN1QtbkdGSFJOOTljaWxYTjZmY09kaDB1V2FVcV9Sa1NUc2czdnEtUjVXM3pjV01xLUNQTi1vWndFWEE5UUlTRVl6U0tjTkZLb3h6ZVJsUjZfcnI3UFNnajZwb3dtbXZ1ZGJqazBEblQydHdjU2t3blNWdlE?oc=5"
-    },
-    {
-     "lang": "en",
      "published": "2026-12-21T20:36:30Z",
      "source": "fc-arsenal.com",
      "title": "RIP. Former Arsenal player Ian Ure dies aged 87",
@@ -90,24 +118,10 @@
     },
     {
      "lang": "en",
-     "published": "2026-12-21T20:25:13Z",
-     "source": "London Evening Standard",
-     "title": "Arteta issues Man Utd penalty verdict as Arsenal manager slams decision",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFdSeTNzWTZLVEVLWEpKbXJfQkd4NHNjRDNqZG1PZEM0UmR0TU5jUUpNWXlqTktmQnBnLUZkVHdRdlFiS0lteGpjdEFMcEZFdWU4M3FPUGZNRHFsWk9vVVo0enVnZk9wNkdhSnVaeEJscTh4SGdaWmdkTXc0T3YtMldaZXdGOVcwVlVUYktLd3J2LWs?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-21T20:08:20Z",
+     "published": "2026-12-21T20:11:07Z",
      "source": "London Evening Standard",
      "title": "Neville, Carragher name teams of the season with just TWO Arsenal men",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0NrNFdEQlVadXh3Mjg5Q1RiVVk1MEQ3cG03OGV4Q00taTJfa3R3UlJMZFRrTDZHZmt3TUQtSm40TGJKSGozSnhkal9CbDZGOERLOVBlQlZqVEYxTFk0TDBYSG5fc2NNMmVoMHFpOTFYaW1zNGRPNEhGNnZ5UkRPeWZndi1RMkIwM3dDTXBrRXBjN0NfU045eXZqN0RRRndzNFd3OXR0RHVKemJvdjlsMFdCeWdBMFk?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-21T19:41:05Z",
-     "source": "OneFootball",
-     "title": "El Predictor Opta de la Premier League: ¿quién puede destronar al Arsenal?",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0EwZEtZV0pqbkRGQ1hTeUFod21VNWxLVE1lbnBETUdsVzdnUEFJUHhEZ3JJWUtrZ3l3WUJtQW03WHZXeV9fa3RpVzhwOUJnRGdoYkFmd29oT0VidDlaUWVUbDdGTEZ1dC1KcVdXVnM5VUxhYThUaHg4Wi1vT3VBSlJNRGZrVEtfdjZUVUl0am5sdTRPWDhKOWtjQXFFWXFSakNzcGVLM0dqUHE1MzJkYnBPbw?oc=5"
     },
     {
      "lang": "en",
@@ -132,10 +146,10 @@
     },
     {
      "lang": "en",
-     "published": "2026-12-21T19:00:08Z",
+     "published": "2026-12-21T18:39:25Z",
      "source": "London Evening Standard",
-     "title": "Arsenal player ratings: 9/10 duo immense but 5/10 miles off it",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTmZNZHZTUHRhSlh3RlloTzZnc2x3NktqbnFzZ0x5WFd6M0N4S0pXVXhFbGhoQ1ZFTk5WVURSbVB5Wmt4M1BGMVlnSDg2dEJaRE15X1I3VjI3ZVlZNnE5b090VGNaYVkzcmEzOW91OTRaeVZocVUwREw2Wi01Wmh2cHJPMl9zajdqQUR3a1E4bjU1QWd0SGkybC11WWFydXRYWk0zeUg1eXdmXzNBci1ZaW1R?oc=5"
+     "title": "Mourinho makes Vinicius Jr admission as Arsenal get new transfer update",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjQ0MnRTV1BpRlpiMTAzQU9VMGZCQjRqemVGNkxlNERrRVRZUE9ZLU1jbGtHcVplUk92QmRMQkd6MGFqazdGY1R1Yzg1QUhqU2hZYmJPLWdFUTV6YmNWbDVLaHhIaUhDdDdHOFlLUWNwVGVxZF9xSGxDWkhhczRaUDBSUmNvWi0yTjdTT3NvS1RfRHYzNXFPal9Yd0lWUzRxeDFQU3l3?oc=5"
     },
     {
      "lang": "en",
@@ -153,24 +167,10 @@
     },
     {
      "lang": "en",
-     "published": "2026-12-21T17:40:15Z",
+     "published": "2026-12-21T17:36:09Z",
      "source": "London Evening Standard",
-     "title": "Why it is time for Man Utd to panic after Arsenal defeat",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEtCM1AycWdhb1paWC1VWndHaEUzUzBCUVRpenJEVHl6MGJTdkc5RDJDeUxua1V6UzZSR0VaeE5mRV9TVzVzem9XSnE1VHhLS2t4NE8wbk9oSm9XRTFsb0l5N3JTMkFLTG5fcFBDamRka29ZV3lYM2U5b3J6NWNYLTF5TWpQWFpic25yem5LSUVrZjQ?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-21T17:22:00Z",
-     "source": "London Evening Standard",
-     "title": "Mauricio Pochettino admits Man Utd ‘disaster’ after Arsenal defeat",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWTMyVDhMUGpWbjZTTGdFcDZYZ1E3cV9pTEVnZVRWc2huS3FtU3AwWld2U2pVeklUeG9yT3VNVkxQZkhDV3E4QlpEMzRPWWVsOF9FUXZhNkJIZ3lhX2tKRUxWZXAyOUlXcU9qMzZFaUx4M0IzUEtpenN4cmp3OUFJLXZPc2dlZFhGNGdwOW15dlY4cDVJUXlFOTBJOVRYWWZaS1E?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-21T17:10:47Z",
-     "source": "Football London",
-     "title": "Declan Rice's unseen tunnel reaction to Man Utd win speaks volumes about Arsenal dressing room",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTUxSlZfWDVCU2ZqMW9pbnpaZXJpQnE0N2d4Ykx4aDNTMUtFejdXakdDb0RtQmJCeEx5LTJMeWlGMGxqWlo3S0wtZ0RldlNJQlZncl91elFzNkpqcmY3Y3dYY3hmQy1YWmpCT0ZOZzVFc3FtRG02V3pwVHhVNTlHRlVVNUdsYjDSAYwBQVVfeXFMTUF2b0tsbjFBVFpRRTJBbnBWNUktTXlMSl9sVFAzQWhYYUxJT0prLV92ZEV0T0QxVWRMNFY4T1dkajZ2QVVHZENPaG4zS1RXWl8ycWttWXdQNTFGUUFCeFVOeWFBLXJoalJDRjhZaFFzMWR1dmF4NjY3cFFFdDc0R3NqRURDbFVNd21TU2E?oc=5"
+     "title": "Arteta makes Man Utd and Pochettino claim after Arsenal win",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOekt2UnREZFM1RFQ4VnpJRzUxS3pDbGYxZlNpalpWVk1vMjU1c3ZEUzZoMC0wWlA3el9ReGdKMmxPRWxoOU9PLXFhVFZiRGNHM292Yy1LVFMtSnFiSWRPaFBQRjdRY21mcHZWQk5MRnZ3M3R6Nnk2Zl9hakR5enJ6dkU0QUYzREFJaW8zQ1FQZ2NRUG40Y3pV?oc=5"
     },
     {
      "lang": "en",
@@ -185,11 +185,102 @@
   "betis": {
    "items": [
     {
+     "lang": "es",
+     "published": "2026-12-22T06:37:30Z",
+     "source": "DAZN",
+     "title": "Watch Athletic Club - Real Betis Live Stream Online | DAZN ES",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmYwUk5WWlhNd0xaQnpjalhRdjZTZWhGSW1vTzA1Rkp5ajR6SDZLQkE1X0RRNnFlUHgtNm1jT3l6Y3l3Zkt2NF9rNElSdDI2NExaWm9MVFdaY3pBalEzcEM4VEs1RlNtRUlIQnFkMFFOYnEyZHBERGpQWXdsbW50TWxYd2IzUkNjenFQNg?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T06:20:07Z",
+     "source": "AllFootball",
+     "title": "Athletic Club 2-1 Betis: Nicole's free kick & Navarro complete the comeback, Inaki red card",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeVA3b01lRzlfQUw0QWRvWWRRdU1aNXNLVlpyaHBUVXkwektoU1BZWDl1VGYyd3FSeHZiZDVjbkNyOWdJUE02STB6OFVKN2d5ZVdlbWRnM3RWS1RmelJnZHpVdnFzUVAwY0EwTXJyWnpjdmxLM2pJVGhPR0syT0lrVlRJSG5qZw?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-22T06:05:23Z",
+     "source": "Pericos.es",
+     "title": "La grada de animación del Real Betis anuncia que no estará en el estadio del Espanyol",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnRlTm1QbjkwNTZCbkgzU2JqbDBETWhWMkdtcnlIRTNiVFNJZ3dSVnpPWFN2anVFOWctd1BEWjNmeVVxZmh2UzB6ZHpHTTBhazhvNngwV3VPSHdGR0gxOGpaejVrOEdxajZmOUlXWmpRZHk4ODlHVko1UUFoRGVXbC1LV1AtODUzSjA5SHRpN1ZReE1ZVDRjZ1FoWGpXaWtNNmwxOWJfdzZNNHhIV1RPNVJOa2IxTmM?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T06:04:25Z",
+     "source": "Sharjah24",
+     "title": "Bilbao overcome man shortage to beat Real Betis",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42bktHNTdmZjU1N3NxaVowQU1XMzRhU2RXZ0xmMFNvajNzcjRkUjBUdG11SExDWUtacXAzTDVyVEpPckZKRXVPOEJoSG4tb0h5c1JQcWlVdDIxMkk?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T05:49:45Z",
+     "source": "OneFootball",
+     "title": "LaLiga - Athletic Bilbao 2 - 1 Real Betis",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ1NrUEEwcWE3d3pJM2pzYXdfOGM5WWowMmJxWkZKSG9qNldkOXFrc1p4OXRpeVZia1VvZHhsWVVFWVpfY2l0dFg1TjVHalNBRkNnTG5MRDE2emZrVTR3WjYwYURTU3pRTG9pM0VTZjBjWUVWalpiZjZSNHpveTR5MzN1NkdNdw?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-22T05:00:44Z",
+     "source": "Diario de Sevilla",
+     "title": "Nervión vuelve a ser un fortín",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3NUZXo0aE5xclVvR0VjQlB1enpUTWpOVUdUX0dZcUtmOGFUNnVIMUp1b1FNZ0RRQkVaSGhDTzhYUGZVcHI2YlRLeE5zZWFOQ1ZjZmp4MW1wa2ZMLWRUZnBEQXdadDJTVXl3aExYcHY4SlJBS0pKX3FnQVliZDZyQ0tCRTJ6NTA?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T03:50:20Z",
+     "source": "Sofascore",
+     "title": "Zamora CF vs Real Betis live score, H2H and lineups",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83S2MxX0FZdXlHcVdycDJQZ19yUk1mMjlSM2EtQTJxMVJxNF90UGVUQlhEUXFzM3lWalFDZ2phMjEzTHJNWXB2UzIwRlY4SlhPc0VPcWszdHF3T2JOZ3JtSVRKM2p6YVdnWUJZN3VVMDBjYko1ajVQNA?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T01:31:00Z",
+     "source": "ESPN Singapore",
+     "title": "Betis vs. Alavés (5 Jan, 2027) Live Score",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pWDRFaTJzNEtSZXcweG90cmFuTzdadXh3T2s5NTIyNGU4S1Z2LVZNOTd1UHdVQUhXRlBIR2Fvdm4wY1RHa0lteEt3a1FFV1NXNHhIdWFKOTJxWFNvVzVUS2I2X0s?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T00:55:45Z",
+     "source": "Athletic Club",
+     "title": "Terzić: “We were unstoppable",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZXNjNFpTUWMxMEJlVGl3UVJ3dF81TjM4c0V0OU9wS25WS29RWjNaUGhjdlBZOHVqdzAxNlZlMjh0LUh6MUxlUHc1djBsYllSUEl6NWtxTGMzZHJxdnNkdjctTHZyNXFMNWVzYm9qYTVsdVJiczRJU2Z5WWR0c1cwRkVB?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T00:45:00Z",
+     "source": "ESPN",
+     "title": "Athletic Club vs. Real Betis - Game Highlights",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13ZWRuX29lWUZZaGJyai05UHhyNlkwc0hYU085ZVdmVWVTZnRRRWtuWWlramttSUZlZ3Vxa3N3MlhhbkdlcF9SSjdrcXdJTW5GVkozdlRVcHVwZw?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T00:31:09Z",
+     "source": "Kayo Sports",
+     "title": "Watch La liga Live",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT3Rnb2VfRnpNQVMxbXlwM2dzSzJZc0t1YS03eWRIMWtQa3NGakNtQVdpUVEwSlFiYklOWVg5S0ZmdGxYUW9DbWFVaXlQdk50cXlDY1ByVFlmUTF1aTRwTVZ0ZzBqQXZ3YjJlanRnZm5tQW8wYjYzc0Vfa2J3dEdTVks1WUw5NDVvUlIzZFVkekdBem94U1NhMXRyeGozOVVDbXNsenV2OWEwcXJYOEE1N2t6dmtCY21yR0NCajdSVmxLTUEtem0tY3BZcGFRR3M?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-22T00:25:51Z",
+     "source": "Soy Futbol",
+     "title": "Betis Lets a Golden Opportunity Slip Away: Are They Losing Their Edge in Big Games?",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWDJtLWhZbmtNVnlGam8xekpXTl96M2R2eHBscjY3OWxmamhQUWRGeUlBTjdFMzVlZGlkV2xsM1lrM3o4bFlNN3BzMEVQN3owRmNwbjRSNVZYVUZ2Tl9tWUd6dWNKTjRhQ29uUy1HMDZxZlVfQkd1Ri1kakJQSE1IM1dQcXlHWDdCTkdEZV8tSXFYRHV5d3lsazBuajg1WnVjTmg4c3FkdVpjRVVxZDhqUmJzbUhFdl8wblNNUGdLR2QxYU5VcTlhNW16Xy1GRHc?oc=5"
+    },
+    {
      "lang": "en",
      "published": "2026-12-22T00:04:24Z",
      "source": "Tapmad",
      "title": "Athletic Club Defy The Odds To Seal Thrilling Comeback Win Over Betis",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeURZSzRwNFZsT0o1LVlidVdKVmVvb3ZtbUFERm4xNmVuam16Q0tTYUk1ejRRYnA1N0xVQUs3dmJRbElnQ2xsNjlhZWR0OGtJTEoteWFYZXZranJTZHhSVjE2TV9JMnBCcUk2MzEtQkxiNW5vNGQ4cC1KWUJfM2ZqM25YZWFrcUlWWWE0S3p3?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-21T23:59:00Z",
+     "source": "Mediotiempo",
+     "title": "Fidalgo suma minutos con Betis pero no puede evitar derrota ante Athletic a pesar de tener un jugador más",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEFiSEVBcDlRQlFJdGJPOEpYVW16ZUlheFZWYzltdzhRR3ZlaUtPYjZSRlFXc1JscllHcktrNVhPT1IyU3JCMEM5OE9adERnSGprb1JHLXNQSEZfZm5qTkdNbXdMNGREcWdnQW9fT29jTUtRMlNLVHE2SXRLd3BBM2RyUC1ieXh1bzRUb1dyaHJ6NXkwY1VRbWhOQTJJUEHSAZ8BQVVfeXFMTjhnUnJQWXcyYnhEZE1rMkliNHhjNGl3Znp2UnFYLXp1bzRPNUV3aVIyMGxPcDhYc2RnY1BRNDJ3N1RxWFYzV0Z2R0lVLXB6YmVIbTd6YXFOaERYWHFmNHUwb0pXczdzMFdESHBsOXNaaW1CYVp0QVhuV1pDOEM1ZjZ0UHIweHRPaWZMNkJtMFBmUkVZcnhvLVpZTUU3cUZV?oc=5"
     },
     {
      "lang": "en",
@@ -207,17 +298,17 @@
     },
     {
      "lang": "es",
-     "published": "2026-12-21T23:51:42Z",
-     "source": "Diario de Sevilla",
-     "title": "La crónica: El Betis se fue de vacaciones con un tiempo por jugar (2-1)",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUUY3OEpobU9kM3NQdWFkS3pUMlRqVG1KaUdvWlpLeUswVkFQcllicFpneU5WUHp0VXNCeEFIUjdrTWlic0VxUkhpYXNKNlFxR2N1bXpGdzdqVWdZdERlTWR4eVBSWFVuVzl4Nk9lMGZKbFZfbGZnTUw5TE9YOGVXYTJ5V2dpNW1aeE80RXI5YkZuTlZ3QkU1NGZoWmV4ZzlJ?oc=5"
-    },
-    {
-     "lang": "es",
      "published": "2026-12-21T23:49:43Z",
      "source": "Betisweb",
      "title": "MVP: Aitor Ruibal y 10 más en la estrepitosa derrota en San Mamés 2-1. Athletic Club vs Real Betis",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSjhqV2U0OGtOUHB0N3Q2UVRNZ3AyOG5BY1Fhb0d0U3M0WVh2NFNCdVpBX09UazJzLU1DMFo3S292M0wybm43bjFkMHFUdFNTRTNQRGtyYnJETnZzRE04Mzh1djFxYlRQeVFGRFltR3FsblppVGJiMEhwa0duQnN2M1pWRS1jTmNoUm9HVXhoZjZPMFJhR1owZGVFQnJ6RjhMMy01blV0R1d0VWU5ejdlQllBbWM1MF9DUnRTTTJQRUgydXZ2?oc=5"
+    },
+    {
+     "lang": "en",
+     "published": "2026-12-21T23:49:35Z",
+     "source": "NST Online",
+     "title": "Nine-man Bilbao cling on for win over Real Betis",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHk1R0lHcl82SFRRT3d0U3BMRlFfckJvekhjdTV6dnFWbU5hYUlZUGV2VjFXX2lhYWNUdjVIbkg5WTNqSDBRT2xHRHFVZE10YjRJdkExdkx1eFNhZmRmUFJSSGZpdmY4MVpTVDVDNUtaRHl0NnBnQjRVeG44YUhCWUdmOE1tOVZEUmFMWUdGQ1p0b3BtZ05aVkI5ZXU?oc=5"
     },
     {
      "lang": "es",
@@ -225,13 +316,6 @@
      "source": "Betisweb",
      "title": "Pellegrini: Los partidos duran 90 minutos, el equipo tuvo exceso de confianza 2-1. Athletic Club vs Real Betis",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUVpYTG9kVDFLUU9HZ3Z1TnlmbnRKRWMtUmRnTVlvYVF0TFM0RF9RMHdER3dHSjRBWV9XM19OYzVZVUVlZkNxS3djcktlaG1aVkp6aDcwTWtNNFU3RHFNQmpyaVVOS0ZMYTZQbzNlTWkxYXNmTlpkaVM0X2VpeFpKaGZpXzZuQVpzb0hReFdLNmZ0UlFPS0ZZSWhVcUhHV1JSV0F0d19mTmVrcEhwLXU4b3dOSjlSaFRPSDVyXzB4WG13bXluZTJNX0I4Yy0tcmRtbHd3?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-21T23:25:22Z",
-     "source": "Soy Futbol",
-     "title": "Athletic Club Turns the Tables: Comeback Against Betis with Only Ten Men",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZzM3OTRYbFR6bmFJVWlRUk9Tb0t4d3NJS0xaQTFNQTk2ak5xbXdMbEtnV1JibERYb2FaR01XQ2M3U01nOTc2STltSG0wa1p1bXBmOG9tMTRrNmxVMWh4d0g3SnJpUHhHMXRlTU5Jd1dTWGNlQmtQN2lIVjdBUDhRREhOVXJHV3pCSFhxTVp1YkdKcm12QmhCdlBqMUo2bmFNM3RxbGNhdEtKMTdhUThBWlJra01VMWMtcTdkQjFfOHhrZw?oc=5"
     },
     {
      "lang": "es",
@@ -249,13 +333,6 @@
     },
     {
      "lang": "es",
-     "published": "2026-12-21T23:14:00Z",
-     "source": "AP News",
-     "title": "Nico Williams rescata al Athletic Bilbao tras la roja a Iñaki y tumba al Betis 2-1",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOFIxOHJSN29NYkFRVTZoZmFRYkF4UVVwbkduWFN5cUk4M1haUmpSUFRkRkdzcDFhajBHMFJ6Um8zQW92cVM1VXI3ZWc3YVF4bGlMcjJSdnFqc3JjcXNZV1NMbGhxWE9OMjAxbFV4dml2Tml5YWd1c0dXY0NtbjIzNUY0OV9kSVN5cHVCdy1GRWREcklPdUlFLVl0bm9zV3pLWE9WYw?oc=5"
-    },
-    {
-     "lang": "es",
      "published": "2026-12-21T23:12:00Z",
      "source": "Mundo Deportivo",
      "title": "El Betis firma en San Mamés una derrota inédita en su historia",
@@ -263,10 +340,17 @@
     },
     {
      "lang": "en",
-     "published": "2026-12-21T23:11:57Z",
-     "source": "Free Malaysia Today",
-     "title": "Nine-man Bilbao cling on for win over Real Betis",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX081QXN4YTdxQmVpek80UVlsY1M0QWhITUwzV0lONVo0dTUzU1Q0NFhHZHlvMXF1VnRtZmIwbzdzWWJ1cEs1eXlqUm9MMlJYYndabFQ2MndONlRzb3J0WGJxVHRwU09fM3MtdlNrRERQMVk4NDN0Zi1DV0lNSzZyLUk1Y1pJMlYwaUZTZ1BuZmNHMmFjYUM5ZGQzd2wxQjlIaW51cGxIU1V1aHlzd2c?oc=5"
+     "published": "2026-12-21T23:04:00Z",
+     "source": "247Sports",
+     "title": "Athletic Club vs. Real Betis: LaLiga Match Highlights (12/21) - Scoreline",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbnd2aHpndGFYXzJ2QzZMeXpiZDNFR25SLWNZbzJ0V1pabkJXaWN4SmdOdHBLbjVwd0NoWTd3VFVHcmxvRHpvVEhweExiM21ONUN2NEFrakVZLVZNcUFmSHphbzFrLXZLMHF2ZndvdHVtM3pCbzRiOTl2eEtpb3hFNHJIZ0hEU0lkdEMybDdIMnFPVUJQekJ0aHN4SGo2MmFNSXJXbXVlVURpVzQzWVA3NmtxNTBqSXptREMxbWM5OVpXNHN6?oc=5"
+    },
+    {
+     "lang": "es",
+     "published": "2026-12-21T23:04:00Z",
+     "source": "Mundo Deportivo",
+     "title": "El Athletic remonta con diez y resiste con nueve ante un Betis venido a menos",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQckhSYVU2Q2NianJRaHQ3VHctQW4welV4bjc2ak9jOURoblFVQk5sVTNSOFVyV0dEYldxTUpSMTB0MENYQVhtcGx5U3JLYVF1blFLRVdVc3h2d3ZWQ0NPZTgtUDlJLXQ3bWk1R0w4RGRJWlBfTExHNzkxdEhpODVPSExBWGhyMGFsMWdCQXJSZDhqeWVnNXZwbFdZOUgxVmNIUU5R0gGwAUFVX3lxTFBHLXhYSHpqcmVncEpETXF4WXNQZlk1U0M0SnpaTktoVzFNbXozdHRXeXVGVGN3dU9sNGRfTjQtV29VTDJLZS1MZ3Z5bmpLMF9oUk0zWnI2SHJ0dnd0VEVfMmRTNXdzM2ZFR0dNTXl2YmpvSl96T19HcHJlOXBmLTdIME9zNUhFbUwtX1R6ZExSMm5kVmNBQ0VzSnB2OWNmV2lvWUFNeXA0LTQ5WWhuYWha?oc=5"
     },
     {
      "lang": "es",
@@ -274,90 +358,6 @@
      "source": "Mundo Deportivo",
      "title": "Bartra: \"No nos podemos permitir esta segunda parte\"",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGxfcjdGOXRGU0VNWXo3MFRMRHU0MXhPdDJIUnFCa3NOTHlNN2xIbHQtVUJrbF9LLXAzYXdua0Ffc3FVbnhPcUhIVUc2NzNZbE1YTTdfaFVXTWFkSlphSDRmOXFHMnFMQVMzRXhsTkozUHdnUnpwd0lYQzZaRW1ScklqZTNpZTZYS1dGdXN5RWxlcDBkLUtNMTloNNIBqAFBVV95cUxNNFhHcEZvU1BmSGJkaVFYZ0Y1Q2JjQVQ2N3p5bG9XRUZsWkN2cUtwMXg4MXgtb1EzSFF4Vl9DLW5rM3o0YXNuLW1HTWF2VEVUWnZOZ3VkVGJVNXdFQXZDZ0JFWlFmOUNnZVI1cDdHQnNhWlJSUVB1WWFQdURXNmRZQ1RIaFZRZTdNU2lQTzhzZXZLaEFmYWhZWDRRcUJMX3pqaUxLaU9rSmU?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-21T22:56:25Z",
-     "source": "Tu Futbolero",
-     "title": "Ruiz de Galarreta injured as Betis score against Athletic",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcVNxRkh3WVNYdlJ1YWxCcGxVMnRNT3hHeFpvNjhpOFN5XzIxblF1ZVY3MU5KcUFZTmJJOWNqdDk5a0hwNUpacU9NNG5IXzcxdTZFdjZwYWFsTXA1bjBFRFBnZHhuemJUMXcxMF9xYU40ZTExSVVoZ2I5SG9KUGtIZzZaRzlFaVo4LS16Ym9aeklZa2lBRmdMNnRHdnhtdnI1Q0E?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-21T22:56:09Z",
-     "source": "Estrella Digital",
-     "title": "Athletic 2-1 Betis: remontada con diez y clasificación de LaLiga",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQWEwdldSWHVFZmtEaE8yOFllREdLUHI5aE5IemppUDI4LVJCOFJzN1ZRd3RhY0dBODlJVmNUZmFVUXVvV0Fwb2FoLXhhU3lpWnY4SjZrX0pSLTkyN0ZUNndabWN0c25EN05qUG1iVWpzeGNiZ0pJLVVyamwtUFNXdDB4NlRqUDkzbDJFNFZtNHQ0WFRxaGhNWnJuQm5jZHB2eTVxbTZWYWl5WU5CUEhlMlA2T255MzhuUlVHZWRCRF9sMWNXX2ZQcjFjYzBjdWxhR1NkbXFmaTZXZkpGR1V1VlZXRWxwdUtYbTBkaNIB8gFBVV95cUxOSGRNNkhvZ1dpdnFmX2JVWmRQTV9xdzRRY2pwVlhiWTdIbm1XREdBWlIzYllqenZPdG05VnZmQVhEQTc2TzdmVUc4VDBsemJMQl9kTjZhX1J5aXQyLWtsNW9zcFNDdGstVGo1NHlrNWJJcTJnSUoyRkxmbmFhNU1wMjhCak0tX0hsdGVuaFB5S0lGUjVBN00xd2xERkEtME4wc2pBSTRYamlsLXktVUcwY05NbXRNUlppNUU5VHNmQVM0cWdLc0tyLURON0t6LUhmOVVhQVpLUDlKYWI0dWZtNm5UQ2ZPLTlFdXZrWDVwODZJQQ?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-21T22:55:48Z",
-     "source": "Athletic Club",
-     "title": "Hemos estado imparables",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BUWQ2SWswbWpoenZSb09qVnpaTy16YnhwV3JDQVVGY2ZNSmdRS0pDc0N1UVlvYmxmbXVEUkctTVIxal9IdEhEdFA5ZFJLXy1iT1hlTFdoRlpSYlFFanhtNXVVQVVKdFpqNktuazFuVDNoSHBiXzNucFN6SWJPcDg?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-21T22:52:37Z",
-     "source": "Muchodeporte",
-     "title": "Pellegrini explica la caída del Betis en Bilbao: \"Fue solamente un exceso de confianza\"",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPek5BczVwSWJXV19UU2NpcEcwdU1RVXVqd2N3TWlkOW1TZk5sU0hxTnlEWnd6NDB0VEd0UlFGUEdFU0hodUl6OC1qbldzNTFSVkxUX2xwVDlwVUNreGxRN2JJMlIwRWlBME83bFJvXzFmdW1EbWd2djRGZjFGNU5BNHpSZ3EtV1FJd1JzZGxCbmJCVWplcXBWc0FhRGNLWVp2UXpZVG9GUHUzX2pmQWpMQW9ZRkZfS3pFT2RRVUUwSm9rNU0?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-21T22:51:39Z",
-     "source": "TNT Sports",
-     "title": "Today’s football games and predictions: Chelsea vs Aston Villa | Athletic Bilbao vs Real Betis | Monday, 21 December",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CVjNHNUVmcU50UTV3eVAwaWNGMnZZQjNnY2VmOTRkZXJkbmx1NW1EaTRmREF5R251QTZPZUd0Y0trY0tiVm5Odk15Y01laG51cXA2TXVLM3hvZ0ItNzhRWHA5VEVyeXJtQjV5eXVfcnhhUld0Z3NSS0lyQlFGdTA?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-21T22:51:00Z",
-     "source": "Onda Capital",
-     "title": "El Betis se derrumba en San Mamés y pierde ante un Athletic que acaba con nueve (2-1)",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMVpqS19oVTU5YURfbEtfb3hZOU1fYjAyd3FsNXdRdXV5bzNoV3Y0WDh2R0JjNm5hYmgwUU1KTzk2X25HX2RfeDZPc29sUHhDSXZheTQxamdOTU1PbF9kYzhKUW1ta1lHVFJld3JlNzExQlI1czdMbEFPV2VzallGVnpGSFFocDhMYUtWTURFZW1heGRhWGxOMV9OdGI3cVFmZ25KQTZFZXJfNnQ1WVJTdGRlSnE?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-21T22:50:47Z",
-     "source": "ABC",
-     "title": "Pellegrini: «Entramos en el segundo tiempo dormidos, con exceso de confianza»",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWWdTNEtUejV4aWloSUlGRzZ4VEJWN20zMU1ZVXpuWkZpZ0s1X05TU0c5MjQwQUQ2c01aTGZocF9HZjJhQ2I5bDlwLVdJVVVvMGhzUGY2X3ROODhfZmtRcmUzU0R6ZVUxYmotNW1TWmdvVFczbGZhTFFNWUNOazdWY2tEekltcGJqVHprSXE1NmJQbjFmUWs0cWZ4SjZFbG02MGlBUElDaVQ2ZFlDTUktamJka3V3dC1ITnF2SDNkbVdqTmtGWHN2RXB6dVdTeE1fcFZkcFF3TkJFRkhHV0VJ0gHkAUFVX3lxTE93ZXN4U044TXBmSExKV0VhMTRkZWZMLWdCbUVXTmFGbWVpMVdzUnI4ZFVESWx3ZkF6c3drb2hEMDZaSm0yWkVMOC1EWm16eVhqTUJZNGpDTmx3V3E0YVl5TzUtRlMzbG9WODBqZWpEdHR4RGdVSk8tTHFZUldEcFI0YUxjd1VvQlkyY0lGU1dydTNVTFExQURMdi1aYTMtdnc5cHg0SlBxWVlVS1pTNmhabzhQbUpZRHIwMDYwV0RkSF9MVm40YWF2V1pMN1hkbm5VMllGbjN4NFVreFZRaHgwdHFhRA?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-21T22:49:52Z",
-     "source": "MundoBetis",
-     "title": "El Betis sufre en San Mamés una derrota sin precedentes en toda su historia",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS3dFdl9Qa29rTmJtYTVhWTZVdjNIRHRZOUppa0ROVVZPbUdqVDMxdlNLQnZJOHRkd3ZSSjhCbVpGaUhja0RMX2NmMVh3WnJ2NUJjSWRjSGRVMXFteWVTYkt0RWlRQTVBV1RyT1pDcDdfSjF1WU5CUENFZE1rWEVqcVNXM2JqR1E3SW00?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-21T22:49:50Z",
-     "source": "El Desmarque",
-     "title": "La rajada de Marc Bartra tras la derrota ante el Athletic acaba en mensaje a la afición: \"Lo prometo\"",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2hhWmptWG5YUDFlc2RNT242OWhRMDFHSFYxVFFjaFpJOHlFb1Fpakw2NGlGZ2dpVVdXVzFiRXBTZkN2d0VBNWxVS05WckNxVFQwRkxEZzNCdVpybk14em1uUFFneHA0MUlJb0N1RXFpT09xdFR4eHBwZmo1U1NjZDI4Rm9HU2YxT0Rtd3pEN0RrWk5HODhWdUctcUZPTlZHaXpMUVBWWVJtX3lqZFJzZFlCOHR5OGxZOWp5bDdzNnk4bU1WZzJ5aXlGM3Z6Z1NPdnJ3aDNVcjI?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-21T22:47:24Z",
-     "source": "Mundo Deportivo",
-     "title": "Pellegrini: \"Fue un exceso de confianza\"",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa1ZBVXhYS2dCNWlsZDQtaVhKU0l6MGMyRDhsVHkzV0lUY1lJZVZiUm5BbF9kN2xSZFRlNXQzNU9Rb21ici1JQUJtN1d4R2hYY1M3QzZFUFdsQlFNRTZ2VTcwVG1zNS1GTmxCZ1ZQNy1sbkJQS1RVRVhLQ3NHOG1FVFJsNk1kM3pzemp4Sm81U2p0bTgw0gGiAUFVX3lxTE5YejhUYjFNdzlPSWY4d3hCallHMncwOWR3ZXdkOE9ZOFUtS2tFYmhIcUNNc1pqdGkzbmpXaXVFcTE0VlBrN2JodlRRS3Jjb3pYdjBKQnFVMUx1d1A0b2d0RGtZYzF2MUZBRGpuZkxPWFd3Ym5wQTg2VTJGNFNxVUtRRGM3Wk5mUVh6NDNXUjBKa042bndxaGZtcmNCNXRXR0dqdw?oc=5"
-    },
-    {
-     "lang": "es",
-     "published": "2026-12-21T22:46:48Z",
-     "source": "DAZN",
-     "title": "Marc Bartra y su contundente autocrítica tras la derrota ante el Athletic: \"Con lo que supone vestir la camiseta del Betis, no nos podemos permitir esta segunda parte\"",
-     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQTFltR3djcEN1aWJVdUVON2U4SWl3dDNNZElibWpvaDMxallYcFNWdUFDY3J3OXhkN1ZuS3JiWE5VaW85NGhuZURudmZfOTdDRDBMS3J2d2dMX1p0SV9MZmxzOUQ4VHhWVzEzdEd4TnBpbkVZbHA4cWNxZW5PUWJYNWtJLWxPUGdxOWxFVEc1a1lUQTAySGRoRGZxOG82NzVmNlZnX3VNc1BDbFhQZHh0MGloVy1LaC1zYlNUTjlzWXdGeHJzbHc4eU55UjMtTWpkNXZ5dWptX2ZDSEpEbThTaXRPUXZyVE01a3Z0QUt3ZjJjTjNQOTRFcWJrZGl4OEYyZnpNemNTcnJfU3FhUHNQR3MwWllONWV2VXhKYUFGQnlPZElJc2VUd2F4YmUyT1pR?oc=5"
-    },
-    {
-     "lang": "en",
-     "published": "2026-12-21T22:46:00Z",
-     "source": "BeSoccer Livescore",
-     "title": "Athletic 2-1 Betis: Heroic comeback against all the odds",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa2d3WnBNcVZMMzR6blFiUDFuQV9YanVqWmZqZWpkbUViYklzbzUzT2lSc0d2Qk5YZTNqLWRONVBPYjBBNGp3UzZ0MWRHbFVET1VYMXZIeHpIbmd2OEFQY2hfX3NsTXphdTYwSUNBdHI1UDZGbnV1c1VDY2cxeGx0TnluVm1QQWQ4aDVtQVAwQlNRQkYxQmhv?oc=5"
     }
    ],
    "label": "Real Betis"
