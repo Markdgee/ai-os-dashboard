@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-22T20:49:14Z",
+ "generated_at": "2026-12-23T01:17:42Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-22T22:54:35Z",
+   "source": "The Verge",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-22T21:13:30Z",
+   "source": "TechCrunch",
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+  },
   {
    "lang": "en",
    "published": "2026-12-22T20:43:51Z",
@@ -196,20 +210,6 @@
    "source": "Ars Technica",
    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
    "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-21T12:00:00Z",
-   "source": "The Verge",
-   "title": "When we look at AI all we see is ourselves",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-21T02:03:04Z",
-   "source": "The Verge",
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
   }
  ],
  "schema": 1
