@@ -1,7 +1,28 @@
 {
- "generated_at": "2026-12-22T07:00:13Z",
+ "generated_at": "2026-12-23T07:49:38Z",
  "schema": 1,
  "sightings": [
+  {
+   "first_seen": "2026-12-23T07:49:38Z",
+   "geo_precision": null,
+   "geo_src": null,
+   "id": "da9e40d2b7a0",
+   "kind": "other",
+   "lat": null,
+   "lon": null,
+   "place": {
+    "city": "NASA Curiosity Photo",
+    "country": null,
+    "region": null,
+    "text": "NASA Curiosity Photo"
+   },
+   "published": "2026-12-23T04:48:34Z",
+   "raw_title": "Mars Rat Squirrel Found On Mars In NASA Curiosity Photo, Dec 2012, UFO Sighting News.",
+   "sighting_date": null,
+   "summary": "Date of discovery: Dec 2012 (Repost Dec 23, 2026, originally posted Dec 4, 2012)Location of discovery: Rocknest, Gale Crater, MarsSource: https://science.nasa.gov/photojournal/rocknest-from-sol-52-location/This is one of the most famous discoveries I ever made, and I am bringing…",
+   "title": "Mars Rat Squirrel Found On Mars In NASA Curiosity Photo, Dec 2012",
+   "url": "https://www.ufosightingsdaily.com/2026/12/mars-rat-squirrel-found-on-mars-in-nasa.html"
+  },
   {
    "first_seen": "2026-12-22T07:00:13Z",
    "geo_precision": null,
@@ -280,6 +301,27 @@
    "summary": "Date of discovery: Dec 15, 2026Location of discovery: Mars, southern highlands near Townsend Crater, 52°12'09.12\" South 22°43'39.83\" EastSource: NASA Mars Trek https://trek.nasa.gov/marsGuys I found something incredible on Mars today while searching the NASA Mars Trek map. Look…",
    "title": "Huge White Alien Structure Found On Mars In NASA Mars Trek Map",
    "url": "https://www.ufosightingsdaily.com/2026/12/huge-white-alien-structure-found-on.html"
+  },
+  {
+   "first_seen": "2026-12-23T07:49:38Z",
+   "geo_precision": null,
+   "geo_src": null,
+   "id": "7fc3e9ad709d",
+   "kind": "other",
+   "lat": null,
+   "lon": null,
+   "place": {
+    "city": "Belvidere",
+    "country": "US",
+    "region": "South Dakota",
+    "text": "Belvidere, South Dakota"
+   },
+   "published": "2026-12-23T02:46:57Z",
+   "raw_title": "Glowing Red Sphere Half The Size Of The Moon Hovers Over Badlands Butte Near Belvidere, South Dakota, Dec 15, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-15",
+   "summary": "Actual screenshot close up from photo in report. Date of sighting: Dec 15, 2026, about 3:30 AM Mountain TimeLocation of sighting: Belvidere, South Dakota, USASource: NUFORC report 203457 via nuforc.orgGuys, look at this. In the middle of the night in very rural South Dakota, two…",
+   "title": "Glowing Red Sphere Half The Size Of The Moon Hovers Over Badlands Butte Near Belvidere, South Dakota",
+   "url": "https://www.ufosightingsdaily.com/2026/12/glowing-red-sphere-half-size-of-moon.html"
   },
   {
    "first_seen": "2026-12-22T07:00:13Z",
@@ -912,6 +954,27 @@
    "summary": "Date of sighting: Nov 29, 2026, about 6:47 AM Location of sighting: Minneapolis, Minnesota, USA Source: NUFORC 203002 Guys, a bright white UFO was spinning over Minneapolis, and then it changed shape into a cigar and zoomed off. On Nov 29, 2026, at about 6:47 AM, a witness walke…",
    "title": "White Spinning UFO Changes Into Cigar And Zooms Off Over Minneapolis, Minnesota",
    "url": "https://www.ufosightingsdaily.com/2026/12/white-spinning-ufo-changes-into-cigar.html"
+  },
+  {
+   "first_seen": "2026-12-23T07:49:38Z",
+   "geo_precision": "city",
+   "geo_src": "geonames",
+   "id": "260383bba526",
+   "kind": "sighting",
+   "lat": 43.1548,
+   "lon": -77.6156,
+   "place": {
+    "city": "Rochester",
+    "country": "US",
+    "region": "New York",
+    "text": "Rochester, New York"
+   },
+   "published": "2026-12-23T02:52:30Z",
+   "raw_title": "Black Morphing UFO Hovers 100 Feet Over Neighbour's House In Rochester, New York, Then Shoots Away Like A Bullet, Nov 28, 2026, UAP Sighting News.",
+   "sighting_date": "2026-11-28",
+   "summary": "This above photo is an ai rendering of the UFO report below.Date of sighting: Nov 28, 2026, about 4:00 PMLocation of sighting: Rochester, New York, USASource: NUFORC report 203456 via nuforc.orgGuys, this one is close and it is incredible. Two witnesses in Rochester, New York wa…",
+   "title": "Black Morphing UFO Hovers 100 Feet Over Neighbour's House In Rochester, New York, Then Shoots Away Like A Bullet",
+   "url": "https://www.ufosightingsdaily.com/2026/12/black-morphing-ufo-hovers-100-feet-over.html"
   },
   {
    "first_seen": "2026-12-01T19:30:12Z",

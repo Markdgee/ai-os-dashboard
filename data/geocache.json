@@ -175,6 +175,12 @@
    "src": "geonames",
    "ts": "2026-12-18T02:44:16Z"
   },
+  "rochester|new york|us": {
+   "lat": 43.1548,
+   "lon": -77.6156,
+   "src": "geonames",
+   "ts": "2026-12-23T07:49:38Z"
+  },
   "rotterdam||nl": {
    "lat": 51.9225,
    "lon": 4.4792,
