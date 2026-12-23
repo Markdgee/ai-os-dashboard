@@ -1,6 +1,55 @@
 {
- "generated_at": "2026-12-23T15:45:04Z",
+ "generated_at": "2026-12-23T21:17:35Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-23T18:51:10Z",
+   "source": "TechCrunch",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-23T18:30:32Z",
+   "source": "Ars Technica",
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-23T17:22:03Z",
+   "source": "Ars Technica",
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-23T16:43:29Z",
+   "source": "TechCrunch",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-23T16:07:21Z",
+   "source": "The Verge",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-23T16:01:07Z",
+   "source": "Ars Technica",
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-23T15:13:22Z",
+   "source": "The Verge",
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+  },
   {
    "lang": "en",
    "published": "2026-12-23T14:03:21Z",
@@ -108,13 +157,6 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-21T23:05:26Z",
-   "source": "The Verge",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-21T21:55:48Z",
    "source": "TechCrunch",
    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -164,52 +206,10 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-21T19:00:00Z",
-   "source": "The Verge",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-21T18:13:37Z",
    "source": "TechCrunch",
    "title": "Another AI employee leaves Google over frontier pacing concerns",
    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-21T18:05:35Z",
-   "source": "TechCrunch",
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-21T17:42:29Z",
-   "source": "TechCrunch",
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-21T17:00:00Z",
-   "source": "TechCrunch",
-   "title": "Earendil releases Pi Roam, an open source agentic operating system",
-   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-21T16:42:11Z",
-   "source": "TechCrunch",
-   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-21T14:52:36Z",
-   "source": "TechCrunch",
-   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
   }
  ],
  "schema": 1
