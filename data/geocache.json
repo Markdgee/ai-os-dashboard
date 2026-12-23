@@ -127,6 +127,13 @@
    "src": "geonames",
    "ts": "2026-12-17T08:21:09Z"
   },
+  "mount fuji||jp": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-23T15:45:04Z",
+   "v": 3
+  },
   "needles|california|us": {
    "lat": 34.8383,
    "lon": -114.6039,
