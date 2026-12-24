@@ -1,11 +1,11 @@
 {
  "current": {
   "code": 3,
-  "feels_c": 11.7,
+  "feels_c": 11.4,
   "precip_mm": 0.0,
-  "temp_c": 14.0,
-  "time": "2026-12-24T16:15:00Z",
-  "wind_kmh": 18.0
+  "temp_c": 13.8,
+  "time": "2026-12-24T21:15:00Z",
+  "wind_kmh": 18.4
  },
  "daily": [
   {
@@ -19,13 +19,13 @@
    "code": 53,
    "date": "2026-12-25",
    "max_c": 14.6,
-   "min_c": 10.3,
+   "min_c": 10.5,
    "precip_prob": 70
   },
   {
-   "code": 63,
+   "code": 61,
    "date": "2026-12-26",
-   "max_c": 11.5,
+   "max_c": 11.4,
    "min_c": 4.7,
    "precip_prob": 100
   },
@@ -37,7 +37,7 @@
    "precip_prob": 8
   }
  ],
- "generated_at": "2026-12-24T16:25:46Z",
+ "generated_at": "2026-12-24T21:29:19Z",
  "location": {
   "lat": 53.35,
   "lon": -6.26,
