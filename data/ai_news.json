@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-23T21:17:35Z",
+ "generated_at": "2026-12-24T01:51:53Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-23T22:19:38Z",
+   "source": "TechCrunch",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
   {
    "lang": "en",
    "published": "2026-12-23T18:51:10Z",
@@ -203,13 +210,6 @@
    "source": "TechCrunch",
    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-21T18:13:37Z",
-   "source": "TechCrunch",
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
   }
  ],
  "schema": 1
