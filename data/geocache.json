@@ -84,6 +84,12 @@
    "src": "nominatim",
    "ts": "2026-12-18T02:44:16Z"
   },
+  "grand island|nebraska|us": {
+   "lat": 40.925,
+   "lon": -98.342,
+   "src": "geonames",
+   "ts": "2026-12-24T08:45:30Z"
+  },
   "hot springs|arkansas|us": {
    "lat": 34.5037,
    "lon": -93.0552,
@@ -213,6 +219,12 @@
    "lon": -111.899,
    "src": "geonames",
    "ts": "2026-12-21T07:51:26Z"
+  },
+  "stahlstown|pennsylvania|us": {
+   "lat": 40.1501,
+   "lon": -79.3328,
+   "src": "nominatim",
+   "ts": "2026-12-24T08:45:30Z"
   },
   "taiwan to discuss telepathy|meditation and the mind|": {
    "lat": null,

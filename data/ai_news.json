@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:51:53Z",
+ "generated_at": "2026-12-24T08:45:30Z",
  "items": [
   {
    "lang": "en",
@@ -21,6 +21,13 @@
    "source": "Ars Technica",
    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-23T18:12:10Z",
+   "source": "TechCrunch",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
   },
   {
    "lang": "en",
@@ -203,13 +210,6 @@
    "source": "TechCrunch",
    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-21T19:30:00Z",
-   "source": "TechCrunch",
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
   }
  ],
  "schema": 1

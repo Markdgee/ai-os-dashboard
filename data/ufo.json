@@ -1,7 +1,28 @@
 {
- "generated_at": "2026-12-23T15:45:04Z",
+ "generated_at": "2026-12-24T08:45:30Z",
  "schema": 1,
  "sightings": [
+  {
+   "first_seen": "2026-12-24T08:45:30Z",
+   "geo_precision": null,
+   "geo_src": null,
+   "id": "5d9457625fb7",
+   "kind": "other",
+   "lat": null,
+   "lon": null,
+   "place": {
+    "city": "NASA Curiosity Photo",
+    "country": null,
+    "region": null,
+    "text": "NASA Curiosity Photo"
+   },
+   "published": "2026-12-24T04:48:21Z",
+   "raw_title": "Rat Lizard Creature On Mars In NASA Curiosity Photo, May 2013, UFO Sighting News.",
+   "sighting_date": null,
+   "summary": "Date of discovery: March 2013 (Repost Dec 24, 2026, original post May 15, 2013)Location of discovery: Mars, Curiosity rover Mastcam photo, sol 193Source: NASA/JPL-Caltech Curiosity Mastcam raw photo 0193MR1024018000E1_DXXXGuys, this is one of the famous creature discoveries ever…",
+   "title": "Rat Lizard Creature On Mars In NASA Curiosity Photo, May 2013",
+   "url": "https://www.ufosightingsdaily.com/2026/12/rat-lizard-creature-on-mars-in-nasa.html"
+  },
   {
    "first_seen": "2026-12-23T07:49:38Z",
    "geo_precision": null,
@@ -477,6 +498,27 @@
    "url": "https://www.ufosightingsdaily.com/2026/12/pentagon-ufo-files-release-9-fighter.html"
   },
   {
+   "first_seen": "2026-12-24T08:45:30Z",
+   "geo_precision": "city",
+   "geo_src": "geonames",
+   "id": "763737b16bbb",
+   "kind": "sighting",
+   "lat": 40.925,
+   "lon": -98.342,
+   "place": {
+    "city": "Grand Island",
+    "country": "US",
+    "region": "Nebraska",
+    "text": "Grand Island, Nebraska"
+   },
+   "published": "2026-12-24T03:24:04Z",
+   "raw_title": "Eleven Glowing UFOs In A Huge Delta Formation Cross The Sky Over Grand Island, Nebraska, Military Witness Watches, Dec 13, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-13",
+   "summary": "This is an ai image made from the description to enhance this UFO report. Date of sighting: Dec 13, 2026, about 10:51 PMLocation of sighting: Grand Island, Nebraska, USASource: NUFORC report 203413 via nuforc.orgGuys, this is a military witness, sitting in his own backyard watch…",
+   "title": "Eleven Glowing UFOs In A Huge Delta Formation Cross The Sky Over Grand Island, Nebraska, Military Witness Watches",
+   "url": "https://www.ufosightingsdaily.com/2026/12/eleven-glowing-ufos-in-huge-delta.html"
+  },
+  {
    "first_seen": "2026-12-13T02:17:47Z",
    "geo_precision": "country",
    "geo_src": "centroid",
@@ -596,6 +638,27 @@
    "summary": "Date of discovery: Dec 8, 2026Location of discovery: MarsSource photo: http://www.gigapan.com/gigapans/239699I found a few important ancient artifacts that are proof of an intelligent civilization once existing on Mars. The things I found are mostly petrified, meaning fossilized…",
    "title": "Ancient Alien Foot Found On Mars, Also Statue Of Parent Holding Child And More!!! NASA Photo",
    "url": "https://www.ufosightingsdaily.com/2026/12/ancient-alien-foot-found-on-mars-also.html"
+  },
+  {
+   "first_seen": "2026-12-24T08:45:30Z",
+   "geo_precision": "city",
+   "geo_src": "nominatim",
+   "id": "4d0c698143c1",
+   "kind": "sighting",
+   "lat": 40.1501,
+   "lon": -79.3328,
+   "place": {
+    "city": "Stahlstown",
+    "country": "US",
+    "region": "Pennsylvania",
+    "text": "Stahlstown, Pennsylvania"
+   },
+   "published": "2026-12-24T03:28:59Z",
+   "raw_title": "Bright UFO Ball Shoots Down To The Ground, Darts Left And Right And Back Up Over Stahlstown, Pennsylvania, Dec 8, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-08",
+   "summary": "Date of sighting: Dec 8, 2026, about 11:20 PMLocation of sighting: Stahlstown, Pennsylvania, USASource: NUFORC report 203378 via nuforc.orgGuys, look at the movement on this one. A witness on his back deck in Stahlstown, Pennsylvania watched a very bright ball of light for fifte…",
+   "title": "Bright UFO Ball Shoots Down To The Ground, Darts Left And Right And Back Up Over Stahlstown, Pennsylvania",
+   "url": "https://www.ufosightingsdaily.com/2026/12/bright-ufo-ball-shoots-down-to-ground.html"
   },
   {
    "first_seen": "2026-12-14T07:01:54Z",
