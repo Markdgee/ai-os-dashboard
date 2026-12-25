@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-24T21:29:19Z",
+ "generated_at": "2026-12-25T01:45:49Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-24T22:32:42Z",
+   "source": "TechCrunch",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+  },
   {
    "lang": "en",
    "published": "2026-12-24T18:00:00Z",
@@ -203,13 +210,6 @@
    "source": "TechCrunch",
    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-21T21:08:03Z",
-   "source": "Ars Technica",
-   "title": "When AI can outthink us, what still makes humans special?",
-   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/"
   }
  ],
  "schema": 1
