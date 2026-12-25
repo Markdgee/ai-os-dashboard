@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:45:49Z",
+ "generated_at": "2026-12-25T08:55:58Z",
  "schema": 1,
  "sightings": [
   {
@@ -556,6 +556,48 @@
    "url": "https://www.ufosightingsdaily.com/2026/12/ufo-researcher-makes-unexpected.html"
   },
   {
+   "first_seen": "2026-12-25T08:55:58Z",
+   "geo_precision": "region",
+   "geo_src": "centroid",
+   "id": "5dc459b6944a",
+   "kind": "sighting",
+   "lat": 42.407,
+   "lon": -71.382,
+   "place": {
+    "city": null,
+    "country": "US",
+    "region": "Massachusetts",
+    "text": "Massachusetts"
+   },
+   "published": "2026-12-25T02:36:28Z",
+   "raw_title": "Harvard messed up, its UFO Cameras Missed The Giant Black Triangle Over Massachusetts, Dec 12, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-12",
+   "summary": "Date of sighting: Dec 12, 2026Location of sighting: Winchester and Arlington, Massachusetts, USASource: Avi Loeb, The Galileo Project, Dec 22, 2026 — https://avi-loeb.medium.com/the-galileo-project-observatory-does-not-confirm-ufos-above-arlington-winchester-massachusetts-3aa004…",
+   "title": "Harvard messed up, its UFO Cameras Missed The Giant Black Triangle Over Massachusetts",
+   "url": "https://www.ufosightingsdaily.com/2026/12/harvards-ufo-cameras-missed-giant-black.html"
+  },
+  {
+   "first_seen": "2026-12-25T08:55:58Z",
+   "geo_precision": "city",
+   "geo_src": "geonames",
+   "id": "d4786324c67b",
+   "kind": "sighting",
+   "lat": 42.1584,
+   "lon": -71.1448,
+   "place": {
+    "city": "Canton",
+    "country": "US",
+    "region": "Massachusetts",
+    "text": "Canton, Massachusetts"
+   },
+   "published": "2026-12-25T02:18:30Z",
+   "raw_title": "House-Sized Cube UFO Flies Just 20 Feet Over Witnesses In Canton, Massachusetts, Dec 12, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-12",
+   "summary": "Date of sighting: Dec 12, 2026, about 6:00 PMLocation of sighting: Canton, Massachusetts, USASource: NUFORC report 203431 via nuforc.orgGuys, this one happened on the same incredible night as the Winchester and Arlington black triangle...Dec 12 in Massachusetts...and four people…",
+   "title": "House-Sized Cube UFO Flies Just 20 Feet Over Witnesses In Canton, Massachusetts",
+   "url": "https://www.ufosightingsdaily.com/2026/12/house-sized-cube-ufo-flies-just-20-feet.html"
+  },
+  {
    "first_seen": "2026-12-21T07:51:26Z",
    "geo_precision": "region",
    "geo_src": "centroid",
@@ -733,6 +775,27 @@
    "summary": "Date of discovery: Dec 6, 2026 Location of discovery: Antarctica Source: Google Earth Map Coordinates: -76.663399,161.061283 Guys was having trouble sleeping and decided to skim over Antarctic area of Google Earth map a little bit. I came across something strange...a three sided…",
    "title": "Newest Pyramid Discovered In Antarctic...Three Sided! Its 1KM Across",
    "url": "https://www.ufosightingsdaily.com/2026/12/newest-pyramid-discovered-in.html"
+  },
+  {
+   "first_seen": "2026-12-25T08:55:58Z",
+   "geo_precision": "city",
+   "geo_src": "geonames",
+   "id": "1e74c3a584fa",
+   "kind": "sighting",
+   "lat": 43.0389,
+   "lon": -87.9065,
+   "place": {
+    "city": "Milwaukee",
+    "country": "US",
+    "region": "Wisconsin",
+    "text": "Milwaukee, Wisconsin"
+   },
+   "published": "2026-12-25T02:12:35Z",
+   "raw_title": "Huge Triangle UFO, Four Buses Wide, Hovers Just 50 Feet Over Car On Interstate 43, Milwaukee, Wisconsin, Dec 7, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-07",
+   "summary": "Ai photo above based on the report below. Date of sighting: Dec 7, 2026, about 12:25 AMLocation of sighting: Milwaukee, Wisconsin, USA Source: NUFORC report 203216 via nuforc.orgGuys, two people were driving on Interstate 43 in Milwaukee in the middle of the night when a trapezo…",
+   "title": "Huge Triangle UFO, Four Buses Wide, Hovers Just 50 Feet Over Car On Interstate 43, Milwaukee, Wisconsin",
+   "url": "https://www.ufosightingsdaily.com/2026/12/huge-triangle-ufo-four-buses-wide.html"
   },
   {
    "first_seen": "2026-12-18T02:44:16Z",
