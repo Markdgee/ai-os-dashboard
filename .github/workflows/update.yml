@@ -65,6 +65,10 @@ jobs:
           mkdir -p _site
           cp -R index.html assets data _site/
           touch _site/.nojekyll
+          # Version our own CSS/JS links so a browser never pairs a new page with cached old styles
+          v=$(cat assets/* | sha256sum | cut -c1-10)
+          sed -i -E "s#(href|src)=\"(assets/[a-z]+\.(css|js))\"#\1=\"\2?v=$v\"#" _site/index.html
+          test "$(grep -c "?v=$v" _site/index.html)" -eq 5
 
       - uses: actions/configure-pages@v5
 
