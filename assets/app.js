@@ -41,7 +41,6 @@
     return a;
   }
 
-  var fmtClock = new Intl.DateTimeFormat('en-IE', { timeZone: TZ, weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
   var fmtHM = new Intl.DateTimeFormat('en-IE', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
   var fmtDM = new Intl.DateTimeFormat('en-IE', { timeZone: TZ, day: 'numeric', month: 'short' });
   var fmtAbs = new Intl.DateTimeFormat('en-IE', { timeZone: TZ, weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
@@ -56,10 +55,6 @@
   var NUM1 = new Intl.NumberFormat('en-IE', { maximumFractionDigits: 1 });
 
   function parseDate(s) { var d = s ? new Date(s) : null; return d && !isNaN(d) ? d : null; }
-  function clockText(d) {
-    var p = {}; fmtClock.formatToParts(d).forEach(function (x) { p[x.type] = x.value; });
-    return p.weekday + ' ' + p.day + ' ' + p.month + ' ' + p.year + ', ' + p.hour + ':' + p.minute;
-  }
   function rel(d) {
     var s = (Date.now() - d.getTime()) / 1000;
     if (s < 60) return 'just now';
@@ -108,7 +103,18 @@
   }
 
   /* ---------- clock + theme ---------- */
-  function tickClock() { var c = $('clock'); c.textContent = clockText(new Date()); c.setAttribute('datetime', new Date().toISOString()); }
+  var fmtLong = new Intl.DateTimeFormat('en-IE', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' });
+  function tickClock() {
+    var now = new Date();
+    $('clock-hm').textContent = fmtHM.format(now);
+    $('clock-date').textContent = fmtLong.format(now).replace(',', '');
+    $('clock').setAttribute('datetime', now.toISOString());
+    paintSky();
+  }
+  function paintSky() {
+    var w = wxView();
+    if (window.SKY) window.SKY.paint(new Date(), w && w.current ? w.current.code : null);
+  }
 
   var THEMES = ['auto', 'dark', 'light'];
   function applyTheme(t) {
@@ -154,17 +160,16 @@
     if (btc && btc.eur && btc.usd) {
       [['eur', 'EUR', EUR0], ['usd', 'USD', USD0]].forEach(function (c) {
         var q = btc[c[0]];
-        var line = el('div', { class: 'tick-line' });
-        line.appendChild(el('span', { class: 'cur' }, c[1]));
+        var line = el('div', { class: 'tick-line ' + c[0] });
         line.appendChild(el('span', { class: 'tick-price' }, isNum(q.price) ? c[2].format(q.price) : '–'));
         var p = pct(q.change_pct);
-        var basis = q.change_basis === 'since_00_utc' ? 'since 00:00 UTC' : '24h';
+        var basis = q.change_basis === 'since_00_utc' ? 'since 00:00 UTC' : 'in 24 h';
         if (p.text) line.appendChild(el('span', { class: 'chg ' + p.cls }, p.text + ' ' + basis));
         bc.appendChild(line);
       });
       var when = parseDate(btc.as_of);
-      var foot = btc.live ? 'live · ' + fmtHM.format(when || new Date())
-        : (btc.source === 'kraken' ? 'Kraken · since 00:00 UTC' : 'CoinGecko') + (when ? ' · ' + fmtHM.format(when) : '');
+      var foot = btc.live ? 'Live at ' + fmtHM.format(when || new Date())
+        : (btc.source === 'kraken' ? 'Kraken' : 'CoinGecko') + (when ? ' at ' + fmtHM.format(when) : '');
       var f = el('div', { class: 'foot' }, foot);
       if (!btc.live && statusSec.bitcoin && statusSec.bitcoin.error) f.title = statusSec.bitcoin.error;
       bc.appendChild(f);
@@ -173,7 +178,7 @@
 
     // Oil
     var oil = m && m.oil;
-    [['brent', 'Brent'], ['wti', 'WTI']].forEach(function (b) {
+    [['brent', 'Brent crude'], ['wti', 'WTI crude']].forEach(function (b) {
       var o = oil && oil[b[0]];
       var box = el('div', { class: 'tick', title: 'Front-month futures, USD per barrel' });
       box.appendChild(el('div', { class: 'tick-label' }, b[1]));
@@ -183,13 +188,13 @@
       var when = parseDate(o.as_of);
       if (o.source === 'fred') {
         box.title = 'Daily spot price, USD per barrel (FRED)';
-        line.appendChild(el('span', { class: 'foot' }, '· as of ' + (when ? fmtUTCDM.format(when) : '?') + ' (FRED daily spot)'));
+        line.appendChild(el('span', { class: 'foot' }, 'FRED daily price for ' + (when ? fmtUTCDM.format(when) : 'an unknown date')));
         box.appendChild(line);
       } else {
         var p = pct(o.change_pct);
         if (p.text) line.appendChild(el('span', { class: 'chg ' + p.cls }, p.text));
         box.appendChild(line);
-        box.appendChild(el('div', { class: 'foot' }, 'Yahoo futures' + (when ? ' · ' + fmtHM.format(when) : '')));
+        box.appendChild(el('div', { class: 'foot' }, 'Per barrel' + (when ? ', ' + fmtDM.format(when) + ' at ' + fmtHM.format(when) : '')));
       }
       body.appendChild(box);
     });
@@ -207,13 +212,13 @@
     var body = clear($('weather-body'));
     var c = w.current, info = window.WMO(c.code);
     var now = el('div', { class: 'wx-now' });
-    now.appendChild(el('span', { class: 'wx-temp' }, NUM1.format(c.temp_c) + '°C'));
-    now.appendChild(el('span', null, 'feels ' + Math.round(c.feels_c) + '°'));
-    var cond = el('span'); cond.appendChild(el('span', { 'aria-hidden': 'true' }, info.glyph + ' ')); cond.appendChild(document.createTextNode(info.text));
-    now.appendChild(cond);
-    now.appendChild(el('span', { class: 'muted' }, 'wind ' + Math.round(c.wind_kmh) + ' km/h'));
-    if (w.live) now.appendChild(el('span', { class: 'foot' }, 'live · ' + fmtHM.format(new Date(state.liveWx.at))));
+    now.appendChild(el('span', { class: 'wx-temp' }, Math.round(c.temp_c) + '°'));
+    var txt = el('span', { class: 'wx-text' });
+    txt.appendChild(el('strong', null, info.text));
+    txt.appendChild(el('span', null, 'Feels like ' + Math.round(c.feels_c) + '°, wind ' + Math.round(c.wind_kmh) + ' km/h'));
+    now.appendChild(txt);
     body.appendChild(now);
+    paintSky();
     var ul = el('ul', { class: 'wx-days', 'aria-label': 'Next four days' });
     var today = dublinYMD(new Date());
     w.daily.slice(0, 4).forEach(function (d) {
@@ -224,13 +229,14 @@
       li.appendChild(el('span', { class: 'd' }, label));
       li.appendChild(el('span', { class: 'glyph', 'aria-hidden': 'true' }, i.glyph));
       li.appendChild(el('span', { class: 'sr-only' }, i.text + ', '));
-      li.appendChild(el('span', null, Math.round(d.max_c) + '°/' + Math.round(d.min_c) + '°'));
-      var rain = el('span', { class: 'small muted' }, ' ' + (isNum(d.precip_prob) ? d.precip_prob + '%' : ''));
-      rain.appendChild(el('span', { class: 'sr-only' }, ' chance of rain'));
+      var t = el('span', { class: 't' }, Math.round(d.max_c) + '°');
+      t.appendChild(el('span', { class: 'lo' }, ' ' + Math.round(d.min_c) + '°'));
+      li.appendChild(t);
+      var rain = el('span', { class: 'rain' }, isNum(d.precip_prob) ? d.precip_prob + '% rain' : '');
       li.appendChild(rain);
       ul.appendChild(li);
     });
-    body.appendChild(ul);
+    clear($('weather-days')).appendChild(ul);
   }
 
   /* ---------- headlines ---------- */
@@ -245,7 +251,7 @@
       li.appendChild(extLink(url, it.title));
       var meta = el('div', { class: 'meta' });
       if (it.lang === 'es') meta.appendChild(el('span', { class: 'lang-chip', lang: 'en', 'aria-label': 'Spanish' }, 'ES'));
-      meta.appendChild(document.createTextNode((it.source || '') + ' · '));
+      meta.appendChild(el('span', { class: 'src' }, it.source || ''));
       meta.appendChild(timeEl(it.published));
       li.appendChild(meta);
       ul.appendChild(li);
@@ -335,14 +341,14 @@
     }
     var items = all.filter(isSighting), others = all.filter(function (s) { return !isSighting(s); });
     var nMapped = items.filter(mapped).length, nApprox = items.filter(function (s) { return mapped(s) && approx(s); }).length;
-    $('ufo-count').textContent = items.length + (items.length === 1 ? ' sighting' : ' sightings') + ' · ' + nMapped + ' on map' + (nApprox ? ' (' + nApprox + ' approximate)' : '');
+    $('ufo-count').textContent = items.length + (items.length === 1 ? ' sighting' : ' sightings') + ', ' + nMapped + ' on the map' + (nApprox ? ' (' + nApprox + ' approximate)' : '');
     if (!items.length) list.appendChild(el('li', { class: 'muted' }, 'No sightings in this period.'));
     items.forEach(function (s, idx) {
       var li = el('li', { 'data-id': s.id, class: (idx >= MOBILE_N ? 'extra ' : '') + 'age-' + ageClass(s) });
-      var where = mapped(s) ? (placeText(s) || 'mapped') + (approx(s) ? ' (approx.)' : '') : 'no location';
+      var where = mapped(s) ? (placeText(s) || 'mapped') + (approx(s) ? ' (approx.)' : '') : 'No location';
       var meta = el('span', { class: 'm' });
       meta.appendChild(el('span', { class: 'where' + (mapped(s) ? '' : ' none') }, where));
-      meta.appendChild(document.createTextNode(' · ' + seenText(s)));
+      meta.appendChild(el('span', null, seenText(s)));
       if (mapped(s)) {
         var b = el('button', { type: 'button', class: 'ufo-item', 'data-id': s.id });
         b.appendChild(el('span', { class: 't' }, s.title));
@@ -355,13 +361,21 @@
         li.appendChild(el('span', { class: 't' }, s.title));
         li.appendChild(meta);
       }
-      var url = safeUrl(s.url); if (url) li.appendChild(extLink(url, 'Read post ↗', 'post'));
+      var url = safeUrl(s.url); if (url) li.appendChild(extLink(url, 'Read post', 'post'));
       list.appendChild(li);
     });
     moreBtn.hidden = items.length <= MOBILE_N;
     moreBtn.setAttribute('aria-controls', 'ufo-list');
     renderOther(others);
+    renderSaucer();
     if (state.map) drawPins(items);
+  }
+  function renderSaucer() { // header link: how many sightings in the last 7 days, whatever the filter says
+    var u = state.data.ufo, n = !u || !Array.isArray(u.sightings) ? 0 : u.sightings.filter(function (s) {
+      var a = s && s.title ? ageDays(s) : null; return a !== null && a <= 7 && isSighting(s);
+    }).length;
+    $('saucer-text').textContent = n ? n + (n === 1 ? ' sighting' : ' sightings') + ' this week' : 'No sightings this week';
+    $('saucer').hidden = !u;
   }
   function renderOther(others) {
     var box = $('ufo-other');
@@ -414,7 +428,7 @@
     if (approx(s)) pl.appendChild(el('span', { class: 'approx-tag' }, 'approximate location'));
     d.appendChild(pl);
     if (s.summary) d.appendChild(el('p', { class: 'ufo-pop-s' }, s.summary.length > 180 ? s.summary.slice(0, 179).trim() + '…' : s.summary));
-    var url = safeUrl(s.url); if (url) d.appendChild(extLink(url, 'Read post ↗', 'ufo-pop-a'));
+    var url = safeUrl(s.url); if (url) d.appendChild(extLink(url, 'Read post', 'ufo-pop-a'));
     return d;
   }
   function fitPins(latlngs) {
@@ -542,22 +556,22 @@
       if (!liveOk && (s.ok === false || old)) stale.push({ key: k, s: s, last: last });
     });
     if (newest) {
-      upd.appendChild(document.createTextNode('Data updated ' + fmtHM.format(newest) + ' · '));
+      upd.appendChild(document.createTextNode('Updated '));
       upd.appendChild(timeEl(newest.toISOString()));
-    } else upd.textContent = 'Data updated: unknown';
+    } else upd.textContent = 'Update time unknown';
     var cards = {};
     stale.forEach(function (x) { var c = CARD_OF[x.key]; if (c) (cards[c] = cards[c] || []).push(x); });
     Object.keys(cards).forEach(function (c) {
       var slot = document.querySelector('#' + c + ' .badge-slot'); if (!slot) return;
       var xs = cards[c], last = xs.map(function (x) { return x.last; }).filter(Boolean).sort(function (a, b) { return a - b; })[0];
-      var b = el('span', { class: 'badge-stale', tabindex: '0' }, 'Stale · updated ' + (last ? rel(last) : 'never'));
+      var b = el('span', { class: 'badge-stale', tabindex: '0' }, last ? 'Last updated ' + rel(last) : 'Never updated');
       b.title = xs.map(function (x) { return x.key + ': ' + (x.s.error || 'no update for a while'); }).join('\n');
       slot.appendChild(b);
     });
     var n = Object.keys(cards).length;
     if (n) {
-      upd.appendChild(document.createTextNode(' · '));
-      upd.appendChild(el('a', { href: '#' + Object.keys(cards)[0] }, n + (n === 1 ? ' section stale' : ' sections stale')));
+      upd.appendChild(document.createTextNode(', '));
+      upd.appendChild(el('a', { href: '#' + Object.keys(cards)[0] }, n + (n === 1 ? ' section out of date' : ' sections out of date')));
     }
     var lr = parseDate(st.last_run_at);
     if (lr && now - lr.getTime() > 2 * 3600000) { warn.textContent = "Updater hasn't run since " + fmtHM.format(lr) + ' (' + fmtDM.format(lr) + ')'; warn.hidden = false; }

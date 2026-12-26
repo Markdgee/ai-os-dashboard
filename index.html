@@ -3,50 +3,101 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' https://unpkg.com; img-src 'self' data: https://tile.openstreetmap.org https://unpkg.com; connect-src 'self' https://api.coingecko.com https://api.kraken.com https://api.open-meteo.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' https://unpkg.com; font-src 'self' https://unpkg.com; img-src 'self' data: https://tile.openstreetmap.org https://unpkg.com; connect-src 'self' https://api.coingecko.com https://api.kraken.com https://api.open-meteo.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="dark light">
 <title>AI OS Dashboard</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
+<link rel="stylesheet" href="https://unpkg.com/@fontsource-variable/anybody@6.0.0/standard.css" integrity="sha256-jHS5oOcCgtVOF2JKarlKdQThfsRFmvjq62tFQKCdf1E=" crossorigin="">
+<link rel="stylesheet" href="https://unpkg.com/@fontsource-variable/hanken-grotesk@6.0.0/index.css" integrity="sha256-fsH8OjELHdCp+gntDpQgkuFzFI3Gse0g/3gr1RxxvQg=" crossorigin="">
 <link rel="stylesheet" href="assets/style.css">
 <script src="assets/theme.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <h1>AI OS Dashboard</h1>
-    <p class="clock"><time id="clock">&nbsp;</time> <span class="muted">(Dublin)</span></p>
-    <div class="header-status">
-      <p id="data-updated" class="muted">Loading data&hellip;</p>
-      <p id="updater-warn" class="warn" hidden></p>
-    </div>
-    <button type="button" id="theme-toggle" class="btn btn-quiet">Theme: Auto</button>
+<header class="sky" id="sky" data-phase="night">
+  <div class="sky-view">
+  <div class="sky-art" aria-hidden="true">
+    <div class="sky-layer sky-stars"></div>
+    <div class="sky-orb" id="sky-orb"></div>
+    <div class="sky-layer sky-clouds"><i></i><i></i><i></i></div>
+    <div class="sky-layer sky-rain"></div>
+    <!-- Dublin Bay: the Sugar Loaf hills and the Poolbeg chimneys -->
+    <svg class="skyline" viewBox="0 0 1440 160" preserveAspectRatio="xMaxYMax slice" focusable="false">
+      <path class="hill-far" d="M0 160V118L120 104L250 112L380 84L450 66L520 88L640 100L740 74L800 48L858 78L960 98L1080 90L1220 106L1330 96L1440 108V160Z"/>
+      <path class="hill-near" d="M0 160V138L200 128L420 136L640 124L860 134L1080 130L1150 132V122H1172V128H1290V118H1322V130L1440 134V160Z"/>
+      <g class="chimneys">
+        <path class="ch-body" d="M1187 132L1191 14H1203L1207 132ZM1237 132L1241 14H1253L1257 132Z"/>
+        <path class="ch-band" d="M1190.700 22H1203.300L1203.800 36H1190.200ZM1189.700 50H1204.300L1204.700 64H1189.300ZM1240.700 22H1253.300L1253.800 36H1240.200ZM1239.700 50H1254.300L1254.700 64H1239.300Z"/>
+      </g>
+    </svg>
   </div>
+
+  <div class="wrap sky-inner">
+    <div class="topbar">
+      <h1>AI OS Dashboard</h1>
+      <div class="header-status">
+        <p id="data-updated">Loading data&hellip;</p>
+        <p id="updater-warn" class="sky-warn" hidden></p>
+      </div>
+      <button type="button" id="theme-toggle" class="btn btn-sky">Theme: Auto</button>
+    </div>
+
+    <div class="sky-main">
+      <p class="clock"><time id="clock"><span id="clock-hm" class="clock-hm">&nbsp;</span> <span id="clock-date" class="clock-date"></span></time></p>
+      <section id="weather" class="sky-weather" aria-labelledby="weather-h">
+        <div class="wx-title"><h2 id="weather-h">Over Dublin now</h2><span class="badge-slot" role="status"></span></div>
+        <div id="weather-body"><p>Loading&hellip;</p></div>
+      </section>
+      <a id="saucer" class="saucer" href="#ufo" hidden>
+        <svg viewBox="0 0 120 92" width="120" height="92" aria-hidden="true" focusable="false">
+          <path class="s-beam" d="M46 40H74L98 92H22Z"/>
+          <path class="s-dome" d="M42 26C42 10 78 10 78 26Z"/>
+          <ellipse class="s-hull" cx="60" cy="32" rx="50" ry="11"/>
+          <g class="s-lights"><circle cx="28" cy="33" r="2.600"/><circle cx="49" cy="37" r="2.600"/><circle cx="71" cy="37" r="2.600"/><circle cx="92" cy="33" r="2.600"/></g>
+        </svg>
+        <span id="saucer-text" class="saucer-text"></span>
+      </a>
+    </div>
+  </div>
+
+  </div>
+
+  <div class="ground"><div class="wrap" id="weather-days"></div></div>
 </header>
 
 <main id="main" class="wrap grid" tabindex="-1">
 
-  <section id="markets" class="card c-markets" aria-labelledby="markets-h">
+  <section id="markets" class="c-markets" aria-labelledby="markets-h">
     <div class="card-head"><h2 id="markets-h">Markets</h2><span class="badge-slot" role="status"></span></div>
     <div class="card-body ticker" id="markets-body"><p class="muted">Loading&hellip;</p></div>
   </section>
 
-  <section id="weather" class="card c-weather" aria-labelledby="weather-h">
-    <div class="card-head"><h2 id="weather-h">Dublin weather</h2><span class="badge-slot" role="status"></span></div>
-    <div class="card-body" id="weather-body"><p class="muted">Loading&hellip;</p></div>
+  <section id="todo" class="card c-todo" aria-labelledby="todo-h">
+    <div class="card-head"><h2 id="todo-h">To-do</h2></div>
+    <div class="card-body">
+      <form id="todo-form" class="todo-form" autocomplete="off">
+        <label for="todo-input" class="sr-only">New task</label>
+        <input id="todo-input" type="text" maxlength="200" required placeholder="Add a task&hellip;">
+        <button type="submit" class="btn btn-primary">Add</button>
+      </form>
+      <p id="todo-storage" class="small warn" hidden>Not saved: browser storage unavailable.</p>
+      <ul id="todo-list" class="todo-list"></ul>
+      <button type="button" id="todo-clear" class="btn-link" hidden></button>
+      <div id="todo-toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
   </section>
 
-  <section id="ufo" class="card c-ufo" aria-labelledby="ufo-h">
+  <section id="ufo" class="c-ufo" aria-labelledby="ufo-h">
     <div class="card-head">
       <h2 id="ufo-h">UFO sightings</h2><span class="badge-slot" role="status"></span>
       <div class="ufo-controls">
         <div class="chips" role="group" aria-label="Show sightings from">
           <button type="button" class="chip" data-filter="7" aria-pressed="false">7 days</button>
           <button type="button" class="chip" data-filter="30" aria-pressed="true">30 days</button>
-          <button type="button" class="chip" data-filter="all" aria-pressed="false">All (180 days)</button>
+          <button type="button" class="chip" data-filter="all" aria-pressed="false">6 months</button>
         </div>
         <div class="chips views" role="group" aria-label="Map view">
           <button type="button" class="chip chip-ghost" data-view="fit">Fit pins</button>
@@ -86,59 +137,47 @@
         <a class="btn btn-outline btn-small" href="https://app.enigmalabs.io/map" target="_blank" rel="noopener noreferrer">Enigma Labs map<span class="sr-only"> (opens in new tab)</span></a>
       </div>
       <p class="small muted">Report a sighting:
-        <a href="https://nuforc.org/report/" target="_blank" rel="noopener noreferrer">NUFORC<span class="sr-only"> (opens in new tab)</span></a> &middot;
+        <a href="https://nuforc.org/report/" target="_blank" rel="noopener noreferrer">NUFORC<span class="sr-only"> (opens in new tab)</span></a> or
         <a href="https://mufon.com/cms-ifo-info/" target="_blank" rel="noopener noreferrer">MUFON<span class="sr-only"> (opens in new tab)</span></a></p>
     </div>
   </section>
 
-  <section id="arsenal" class="card c-arsenal" aria-labelledby="arsenal-h">
+  <section id="arsenal" class="kit c-arsenal" aria-labelledby="arsenal-h">
     <div class="card-head"><h2 id="arsenal-h">Arsenal</h2><span class="badge-slot" role="status"></span></div>
     <div class="card-body" id="arsenal-body"><p class="muted">Loading&hellip;</p></div>
   </section>
 
-  <section id="betis" class="card c-betis" aria-labelledby="betis-h">
+  <section id="betis" class="kit c-betis" aria-labelledby="betis-h">
     <div class="card-head"><h2 id="betis-h">Real Betis</h2><span class="badge-slot" role="status"></span></div>
     <div class="card-body" id="betis-body"><p class="muted">Loading&hellip;</p></div>
   </section>
 
-  <section id="ai_news" class="card c-ai" aria-labelledby="ai-h">
+  <section id="ai_news" class="kit c-ai" aria-labelledby="ai-h">
     <div class="card-head"><h2 id="ai-h">AI news</h2><span class="badge-slot" role="status"></span></div>
     <div class="card-body" id="ai_news-body"><p class="muted">Loading&hellip;</p></div>
-  </section>
-
-  <section id="todo" class="card c-todo" aria-labelledby="todo-h">
-    <div class="card-head"><h2 id="todo-h">To-do</h2></div>
-    <div class="card-body">
-      <form id="todo-form" class="todo-form" autocomplete="off">
-        <label for="todo-input" class="sr-only">New task</label>
-        <input id="todo-input" type="text" maxlength="200" required placeholder="Add a task&hellip;">
-        <button type="submit" class="btn btn-primary">Add</button>
-      </form>
-      <p id="todo-storage" class="small warn" hidden>Not saved: browser storage unavailable.</p>
-      <ul id="todo-list" class="todo-list"></ul>
-      <button type="button" id="todo-clear" class="btn-link" hidden></button>
-      <div id="todo-toast" class="toast" role="status" aria-live="polite"></div>
-    </div>
   </section>
 
 </main>
 
 <footer class="site-footer">
   <div class="wrap small muted">
-    <p>Bitcoin: <a href="https://www.coingecko.com/">CoinGecko</a> (fallback <a href="https://www.kraken.com/">Kraken</a>)
-    &middot; Oil: <a href="https://finance.yahoo.com/">Yahoo Finance</a> (unofficial, futures) / <a href="https://fred.stlouisfed.org/">FRED</a>
-    &middot; Weather: <a href="https://open-meteo.com/">Open-Meteo.com</a>
-    &middot; Map: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>
-    &middot; Geocoding: <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0), <a href="https://nominatim.org/">Nominatim</a>
-    &middot; UFO posts: <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a>
-    &middot; News: <a href="https://www.bbc.co.uk/sport/football/teams/arsenal">BBC Sport</a>, <a href="https://news.google.com/">Google News</a>, <a href="https://techcrunch.com/">TechCrunch</a>, <a href="https://www.theverge.com/">The Verge</a>, <a href="https://arstechnica.com/">Ars Technica</a></p>
-    <p><a href="https://github.com/Markdgee/ai-os-dashboard">Source on GitHub</a> &middot; <span id="run-link"></span></p>
+    <dl class="sources">
+      <div><dt>Bitcoin</dt><dd><a href="https://www.coingecko.com/">CoinGecko</a>, or <a href="https://www.kraken.com/">Kraken</a> as backup</dd></div>
+      <div><dt>Oil</dt><dd><a href="https://finance.yahoo.com/">Yahoo Finance</a> futures (unofficial), or <a href="https://fred.stlouisfed.org/">FRED</a> as backup</dd></div>
+      <div><dt>Weather</dt><dd><a href="https://open-meteo.com/">Open-Meteo.com</a></dd></div>
+      <div><dt>Map</dt><dd>&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></dd></div>
+      <div><dt>Place lookup</dt><dd><a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0), <a href="https://nominatim.org/">Nominatim</a></dd></div>
+      <div><dt>UFO posts</dt><dd><a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a></dd></div>
+      <div><dt>News</dt><dd><a href="https://www.bbc.co.uk/sport/football/teams/arsenal">BBC Sport</a>, <a href="https://news.google.com/">Google News</a>, <a href="https://techcrunch.com/">TechCrunch</a>, <a href="https://www.theverge.com/">The Verge</a>, <a href="https://arstechnica.com/">Ars Technica</a></dd></div>
+      <div><dt>This page</dt><dd><a href="https://github.com/Markdgee/ai-os-dashboard">Source on GitHub</a> <span id="run-link"></span></dd></div>
+    </dl>
   </div>
 </footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
 <script src="assets/wmo.js"></script>
+<script src="assets/sky.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>

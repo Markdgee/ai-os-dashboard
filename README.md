@@ -93,7 +93,8 @@ Data rules:
 
 | Path | What |
 |---|---|
-| `index.html`, `assets/` | The static page (vanilla JS, no build step). Leaflet 1.9.4 and Leaflet.markercluster 1.5.3 are loaded from unpkg with SRI |
+| `index.html`, `assets/` | The static page (vanilla JS, no build step). Leaflet 1.9.4 and Leaflet.markercluster 1.5.3 are loaded from unpkg with SRI, as are the Anybody and Hanken Grotesk fonts (Fontsource 6.0.0, OFL) |
+| `assets/sky.js` | The header sky: works out the sun's position over Dublin for day, twilight or night, and shows clouds and rain from the current weather code |
 | `data/*.json` | Generated data. `geocache.json` is the committed geocoding cache |
 | `scripts/fetch.py` | The updater |
 | `scripts/centroids.json` | Approximate country and US state centres (Google DSPL canonical lists) used for approximate UFO pins |
