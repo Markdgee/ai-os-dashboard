@@ -12,6 +12,12 @@
    "src": "geonames",
    "ts": "2026-12-17T08:21:09Z"
   },
+  "benton|pennsylvania|us": {
+   "lat": 41.1951,
+   "lon": -76.3836,
+   "src": "nominatim",
+   "ts": "2026-12-26T08:34:24Z"
+  },
   "berlin|new york|us": {
    "lat": 42.6931,
    "lon": -73.3721,
@@ -95,6 +101,13 @@
    "lon": -98.342,
    "src": "geonames",
    "ts": "2026-12-24T08:45:30Z"
+  },
+  "guanabara bay||br": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2026-12-26T08:34:24Z",
+   "v": 3
   },
   "hot springs|arkansas|us": {
    "lat": 34.5037,

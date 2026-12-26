@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:45:18Z",
+ "generated_at": "2026-12-26T08:34:24Z",
  "schema": 1,
  "sightings": [
   {
@@ -593,6 +593,27 @@
    "url": "https://www.ufosightingsdaily.com/2026/12/ufo-researcher-makes-unexpected.html"
   },
   {
+   "first_seen": "2026-12-26T08:34:24Z",
+   "geo_precision": "country",
+   "geo_src": "centroid",
+   "id": "e0fea20c01df",
+   "kind": "sighting",
+   "lat": -14.235,
+   "lon": -51.925,
+   "place": {
+    "city": "Guanabara Bay",
+    "country": "BR",
+    "region": null,
+    "text": "Guanabara Bay, Brazil"
+   },
+   "published": "2026-12-26T01:57:40Z",
+   "raw_title": "Three Disc UFOs Shine Lights Into Water Over Guanabara Bay, Brazil, Phones All Die, Dec 12, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-12",
+   "summary": "The photo above was created by ai based on this UFO report.Date: Dec 12, 2026Location: São Domingos, Rio de Janeiro, BrazilSource: NUFORC report 203350 via nuforc.orgGuys, three flying discs hovered over Guanabara Bay and shone their lights straight down into the water, as if th…",
+   "title": "Three Disc UFOs Shine Lights Into Water Over Guanabara Bay, Brazil, Phones All Die",
+   "url": "https://www.ufosightingsdaily.com/2026/12/three-disc-ufos-shine-lights-into-water.html"
+  },
+  {
    "first_seen": "2026-12-25T08:55:58Z",
    "geo_precision": "region",
    "geo_src": "centroid",
@@ -733,6 +754,27 @@
    "summary": "Date of discovery: Dec 8, 2026Location of discovery: MarsSource photo: http://www.gigapan.com/gigapans/239699I found a few important ancient artifacts that are proof of an intelligent civilization once existing on Mars. The things I found are mostly petrified, meaning fossilized…",
    "title": "Ancient Alien Foot Found On Mars, Also Statue Of Parent Holding Child And More!!! NASA Photo",
    "url": "https://www.ufosightingsdaily.com/2026/12/ancient-alien-foot-found-on-mars-also.html"
+  },
+  {
+   "first_seen": "2026-12-26T08:34:24Z",
+   "geo_precision": "city",
+   "geo_src": "nominatim",
+   "id": "b45ea3511d60",
+   "kind": "sighting",
+   "lat": 41.1951,
+   "lon": -76.3836,
+   "place": {
+    "city": "Benton",
+    "country": "US",
+    "region": "Pennsylvania",
+    "text": "Benton, Pennsylvania"
+   },
+   "published": "2026-12-26T01:54:47Z",
+   "raw_title": "Huge Football Field Sized Triangle UFO Flies Just 200 Feet Over Witnesses In Benton, Pennsylvania, Dec 9, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-09",
+   "summary": "UFO ai Photo above was created to enhance this report. Date: Dec 9, 2026Location: Benton, Pennsylvania, USASource: NUFORC report 203303 via nuforc.orgGuys, a triangle UFO at least the size of a football field, maybe bigger, flew just 200 feet over three witnesses in Benton, Penn…",
+   "title": "Huge Football Field Sized Triangle UFO Flies Just 200 Feet Over Witnesses In Benton, Pennsylvania",
+   "url": "https://www.ufosightingsdaily.com/2026/12/huge-football-field-sized-triangle-ufo.html"
   },
   {
    "first_seen": "2026-12-24T08:45:30Z",
