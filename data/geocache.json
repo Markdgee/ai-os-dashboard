@@ -60,6 +60,12 @@
    "src": "geonames",
    "ts": "2026-12-16T18:27:31Z"
   },
+  "chocolay township|michigan|us": {
+   "lat": 46.4633,
+   "lon": -87.2407,
+   "src": "nominatim",
+   "ts": "2026-12-27T05:33:35Z"
+  },
   "danbury|connecticut|us": {
    "lat": 41.3948,
    "lon": -73.454,
@@ -145,6 +151,12 @@
    "lon": -89.4012,
    "src": "geonames",
    "ts": "2026-12-16T18:27:31Z"
+  },
+  "medellin||co": {
+   "lat": 6.245,
+   "lon": -75.5715,
+   "src": "geonames",
+   "ts": "2026-12-27T05:33:35Z"
   },
   "milwaukee|wisconsin|us": {
    "lat": 43.0389,
