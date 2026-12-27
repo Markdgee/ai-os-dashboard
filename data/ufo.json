@@ -1,7 +1,23 @@
 {
- "generated_at": "2026-12-27T05:33:35Z",
+ "generated_at": "2026-12-27T12:04:02Z",
  "schema": 1,
  "sightings": [
+  {
+   "first_seen": "2026-12-27T12:04:02Z",
+   "geo_precision": null,
+   "geo_src": null,
+   "id": "3b6defbb7f24",
+   "kind": "sighting",
+   "lat": null,
+   "lon": null,
+   "place": null,
+   "published": "2026-12-27T07:39:46Z",
+   "raw_title": "UFO Sightings Daily Makes Hungarian News Today, Dec 27, 2026, UFO Sighting News.",
+   "sighting_date": "2026-12-27",
+   "summary": "Some cool news today, UFO Sightings Daily made the news in Hungary. Origo, one of Hungary's biggest news sites, wrote about my Mars discovery, the doorway and the fallen alien statue I found in NASA's Perseverance rover panorama of Jezero Crater. It is kind of rare and pretty co…",
+   "title": "UFO Sightings Daily Makes Hungarian News Today",
+   "url": "https://www.ufosightingsdaily.com/2026/12/ufo-sightings-daily-makes-hungarian.html"
+  },
   {
    "first_seen": "2026-12-26T01:45:18Z",
    "geo_precision": null,
