@@ -36,6 +36,12 @@
    "src": "nominatim",
    "ts": "2026-12-16T18:27:31Z"
   },
+  "brewer|maine|us": {
+   "lat": 44.7968,
+   "lon": -68.7622,
+   "src": "nominatim",
+   "ts": "2026-12-28T21:06:51Z"
+  },
   "buckeye|arizona|us": {
    "lat": 33.3703,
    "lon": -112.5838,
@@ -326,6 +332,12 @@
    "lon": -99.0542,
    "src": "nominatim",
    "ts": "2026-12-20T07:58:39Z"
+  },
+  "young|michigan|us": {
+   "lat": 42.364,
+   "lon": -83.0812,
+   "src": "nominatim",
+   "ts": "2026-12-28T21:06:51Z"
   }
  },
  "schema": 1
