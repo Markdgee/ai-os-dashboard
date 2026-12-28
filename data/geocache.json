@@ -308,6 +308,12 @@
    "ts": "2026-12-16T18:29:22Z",
    "v": 3
   },
+  "vejalpur|gujarat|in": {
+   "lat": 22.6902,
+   "lon": 73.563,
+   "src": "geonames",
+   "ts": "2026-12-28T02:22:14Z"
+  },
   "winchester and arlington|massachusetts|us": {
    "lat": null,
    "lon": null,
