@@ -1,6 +1,41 @@
 {
- "generated_at": "2026-12-29T12:23:08Z",
+ "generated_at": "2026-12-29T20:27:26Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-29T16:05:00Z",
+   "source": "TechCrunch",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-29T15:45:00Z",
+   "source": "TechCrunch",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-29T13:57:14Z",
+   "source": "The Verge",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-29T13:00:00Z",
+   "source": "The Verge",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-29T13:00:00Z",
+   "source": "The Verge",
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+  },
   {
    "lang": "en",
    "published": "2026-12-29T11:11:29Z",
@@ -143,27 +178,6 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-24T13:08:03Z",
-   "source": "The Verge",
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-24T12:00:00Z",
-   "source": "The Verge",
-   "title": "The night sky is not your server farm",
-   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-24T10:50:37Z",
-   "source": "The Verge",
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-23T22:19:38Z",
    "source": "TechCrunch",
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -196,20 +210,6 @@
    "source": "Ars Technica",
    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
    "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-23T16:43:29Z",
-   "source": "TechCrunch",
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-23T16:01:07Z",
-   "source": "Ars Technica",
-   "title": "US AI regulations, from principles to (a lack of) actions",
-   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
   }
  ],
  "schema": 1
