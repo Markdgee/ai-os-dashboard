@@ -1,6 +1,13 @@
 {
- "generated_at": "2026-12-29T03:42:00Z",
+ "generated_at": "2026-12-29T12:23:08Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-29T11:11:29Z",
+   "source": "The Verge",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+  },
   {
    "lang": "en",
    "published": "2026-12-28T22:30:28Z",
@@ -196,13 +203,6 @@
    "source": "TechCrunch",
    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-23T16:07:21Z",
-   "source": "The Verge",
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
   },
   {
    "lang": "en",
