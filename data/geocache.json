@@ -6,6 +6,12 @@
    "src": "nominatim",
    "ts": "2026-12-01T19:30:12Z"
   },
+  "aktau||kz": {
+   "lat": 43.6611,
+   "lon": 51.1739,
+   "src": "geonames",
+   "ts": "2026-12-30T01:35:04Z"
+  },
   "alamogordo|new mexico|us": {
    "lat": 32.8995,
    "lon": -105.9603,
@@ -262,6 +268,12 @@
    "lon": -111.899,
    "src": "geonames",
    "ts": "2026-12-21T07:51:26Z"
+  },
+  "seoul||kr": {
+   "lat": 37.566,
+   "lon": 126.9784,
+   "src": "geonames",
+   "ts": "2026-12-30T01:35:04Z"
   },
   "stahlstown|pennsylvania|us": {
    "lat": 40.1501,

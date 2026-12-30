@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-29T20:27:26Z",
+ "generated_at": "2026-12-30T01:35:04Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-30T00:02:26Z",
+   "source": "TechCrunch",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-29T23:23:56Z",
+   "source": "TechCrunch",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-29T22:44:41Z",
+   "source": "The Verge",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-29T20:15:00Z",
+   "source": "TechCrunch",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+  },
   {
    "lang": "en",
    "published": "2026-12-29T16:05:00Z",
@@ -157,13 +185,6 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-24T18:00:00Z",
-   "source": "The Verge",
-   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-24T16:01:28Z",
    "source": "TechCrunch",
    "title": "Why tech made us feel insane this year",
@@ -189,27 +210,6 @@
    "source": "TechCrunch",
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-23T18:30:32Z",
-   "source": "Ars Technica",
-   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-23T18:12:10Z",
-   "source": "TechCrunch",
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-23T17:22:03Z",
-   "source": "Ars Technica",
-   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
   }
  ],
  "schema": 1
