@@ -72,6 +72,12 @@
    "src": "geonames",
    "ts": "2026-12-16T18:27:31Z"
   },
+  "cerro azul|veracruz|mx": {
+   "lat": 21.192,
+   "lon": -97.7409,
+   "src": "geonames",
+   "ts": "2026-12-30T22:45:03Z"
+  },
   "chocolay township|michigan|us": {
    "lat": 46.4633,
    "lon": -87.2407,
