@@ -1,6 +1,41 @@
 {
- "generated_at": "2026-12-30T01:35:04Z",
+ "generated_at": "2026-12-30T16:57:17Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-30T15:27:00Z",
+   "source": "TechCrunch",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-30T14:28:47Z",
+   "source": "The Verge",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-30T13:00:00Z",
+   "source": "The Verge",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-30T12:00:00Z",
+   "source": "The Verge",
+   "title": "The year AI hacked it all",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-30T11:00:48Z",
+   "source": "The Verge",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+  },
   {
    "lang": "en",
    "published": "2026-12-30T00:02:26Z",
@@ -108,27 +143,6 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-28T13:00:00Z",
-   "source": "The Verge",
-   "title": "I’m ready to hand my inbox over to AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-28T12:30:00Z",
-   "source": "The Verge",
-   "title": "The year AI broke our faith in the written world",
-   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-28T12:00:00Z",
-   "source": "The Verge",
-   "title": "The AI race to where?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-27T22:15:00Z",
    "source": "TechCrunch",
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -171,13 +185,6 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-25T12:00:00Z",
-   "source": "The Verge",
-   "title": "Jensen Huang and the dark side of the founder myth",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-24T22:32:42Z",
    "source": "TechCrunch",
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -203,13 +210,6 @@
    "source": "TechCrunch",
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-23T18:51:10Z",
-   "source": "TechCrunch",
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
   }
  ],
  "schema": 1
