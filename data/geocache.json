@@ -188,6 +188,12 @@
    "src": "geonames",
    "ts": "2026-12-17T08:21:09Z"
   },
+  "mount airy|north carolina|us": {
+   "lat": 36.4994,
+   "lon": -80.6072,
+   "src": "nominatim",
+   "ts": "2026-12-31T03:40:09Z"
+  },
   "mount fuji||jp": {
    "lat": null,
    "lon": null,
