@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-31T12:11:34Z",
+ "generated_at": "2026-12-31T20:12:07Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2026-12-31T19:27:58Z",
+   "source": "TechCrunch",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+  },
+  {
+   "lang": "en",
+   "published": "2026-12-31T18:30:00Z",
+   "source": "TechCrunch",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+  },
   {
    "lang": "en",
    "published": "2026-12-31T12:00:00Z",
@@ -196,20 +210,6 @@
    "source": "TechCrunch",
    "title": "Why tech made us feel insane this year",
    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-24T15:00:00Z",
-   "source": "TechCrunch",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-23T22:19:38Z",
-   "source": "TechCrunch",
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
   }
  ],
  "schema": 1
