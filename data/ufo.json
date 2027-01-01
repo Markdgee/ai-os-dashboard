@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:11:34Z",
+ "generated_at": "2027-01-01T01:38:33Z",
  "schema": 1,
  "sightings": [
   {
@@ -33,6 +33,48 @@
    "summary": "UFO Sightings Daily has made the news in Colombia. Blu Radio, the national news radio network of Caracol Televisión, one of the biggest media groups in Colombia, has published an article about my discovery of a 900 meter dome UFO sticking out of the ice in Antarctica near the Ve…",
    "title": "UFO Sightings Daily Makes Colombia News",
    "url": "https://www.ufosightingsdaily.com/2026/12/ufo-sightings-daily-makes-colombia-news.html"
+  },
+  {
+   "first_seen": "2027-01-01T01:38:33Z",
+   "geo_precision": "city",
+   "geo_src": "geonames",
+   "id": "68787f9726ec",
+   "kind": "sighting",
+   "lat": 21.1463,
+   "lon": 79.0849,
+   "place": {
+    "city": "Nagpur",
+    "country": "IN",
+    "region": null,
+    "text": "Nagpur, India"
+   },
+   "published": "2026-12-31T20:35:41Z",
+   "raw_title": "Huge Orange UFO Crosses The Sky Over Nagpur, India, Houses Shake And Police Search Finds Nothing, Dec 30, 2026, UAP Sighting News.",
+   "sighting_date": "2026-12-30",
+   "summary": "Date: Dec 30, 2026, 9:30 PMLocation: Khapa, Parseoni and Saoner, near Nagpur, Maharashtra, IndiaSource: Lokmat Times report — https://www.lokmattimes.com/social-viral/ufo-spotted-in-nagpur-residents-report-bright-streaks-of-light-and-vibrations-across-khapa-parseoni-and-saoner-a…",
+   "title": "Huge Orange UFO Crosses The Sky Over Nagpur, India, Houses Shake And Police Search Finds Nothing",
+   "url": "https://www.ufosightingsdaily.com/2026/12/huge-orange-ufo-crosses-sky-over-nagpur.html"
+  },
+  {
+   "first_seen": "2027-01-01T01:38:33Z",
+   "geo_precision": "country",
+   "geo_src": "centroid",
+   "id": "d52926499014",
+   "kind": "sighting",
+   "lat": 15.783,
+   "lon": -90.231,
+   "place": {
+    "city": "Volcan de Fuego",
+    "country": "GT",
+    "region": null,
+    "text": "Volcan de Fuego, Guatemala"
+   },
+   "published": "2026-12-31T20:30:34Z",
+   "raw_title": "Bright UFO Streaks Down Into Erupting Volcano Crater Over Volcan de Fuego, Guatemala, Dec 30, 2026, UAP Sighting News. VIDEO!!!",
+   "sighting_date": "2026-12-30",
+   "summary": "Date: Dec 30, 2026, 3:06 AMLocation: Volcan de Fuego, GuatemalaSource: TV Azteca Guatemala report of the Afar TV volcano camera video — https://tvaztecaguate.com/viral/2026/12/30/video-momento-en-que-supuesto-meteoro-cae-sobre-el-volcan-de-fuego-este-miercoles/A bright UFO came…",
+   "title": "Bright UFO Streaks Down Into Erupting Volcano Crater Over Volcan de Fuego, Guatemala",
+   "url": "https://www.ufosightingsdaily.com/2026/12/bright-ufo-streaks-down-into-erupting.html"
   },
   {
    "first_seen": "2026-12-30T16:57:17Z",

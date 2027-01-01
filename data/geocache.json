@@ -201,6 +201,12 @@
    "ts": "2026-12-23T15:45:04Z",
    "v": 3
   },
+  "nagpur||in": {
+   "lat": 21.1463,
+   "lon": 79.0849,
+   "src": "geonames",
+   "ts": "2027-01-01T01:38:33Z"
+  },
   "needles|california|us": {
    "lat": 34.8383,
    "lon": -114.6039,
@@ -343,6 +349,13 @@
    "lon": 73.563,
    "src": "geonames",
    "ts": "2026-12-28T02:22:14Z"
+  },
+  "volcan de fuego||gt": {
+   "lat": null,
+   "lon": null,
+   "src": "miss",
+   "ts": "2027-01-01T01:38:33Z",
+   "v": 3
   },
   "winchester and arlington|massachusetts|us": {
    "lat": null,
