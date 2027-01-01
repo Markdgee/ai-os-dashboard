@@ -1,7 +1,28 @@
 {
- "generated_at": "2027-01-01T01:38:33Z",
+ "generated_at": "2027-01-01T18:08:22Z",
  "schema": 1,
  "sightings": [
+  {
+   "first_seen": "2027-01-01T18:08:22Z",
+   "geo_precision": "country",
+   "geo_src": "centroid",
+   "id": "55821b65ceea",
+   "kind": "sighting",
+   "lat": -75.251,
+   "lon": -0.071,
+   "place": {
+    "city": null,
+    "country": "AQ",
+    "region": null,
+    "text": "Antarctica"
+   },
+   "published": "2027-01-01T13:04:00Z",
+   "raw_title": "40-Meter Elongated UFO Found Landed On The Ice In Antarctica, Jan 1, 2027, UAP Sighting News. VIDEO!!!",
+   "sighting_date": "2027-01-01",
+   "summary": "Date: January 1, 2027Location: Antarctica, 71°05'29.57\"S 69°00'59.37\"WSource: Google Earth, found by Scott C. WaringI found a 40 meter elongated UFO in Antarctica today, and it is one of the most important finds I have ever made. The craft sits half inside a dark opening in the…",
+   "title": "40-Meter Elongated UFO Found Landed On The Ice In Antarctica",
+   "url": "https://www.ufosightingsdaily.com/2027/01/40-meter-elongated-ufo-found-landed-on.html"
+  },
   {
    "first_seen": "2026-12-31T12:11:34Z",
    "geo_precision": null,

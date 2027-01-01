@@ -1,58 +1,58 @@
 {
- "last_run_at": "2027-01-01T09:40:26Z",
- "run_url": "https://github.com/Markdgee/ai-os-dashboard/actions/runs/53120631314",
+ "last_run_at": "2027-01-01T18:08:22Z",
+ "run_url": "https://github.com/Markdgee/ai-os-dashboard/actions/runs/53178130760",
  "schema": 1,
  "sections": {
   "ai_news": {
    "error": null,
-   "last_success_at": "2027-01-01T09:40:26Z",
+   "last_success_at": "2027-01-01T18:08:22Z",
    "ok": true,
    "source_used": "techcrunch+verge+ars"
   },
   "arsenal": {
    "error": null,
-   "last_success_at": "2027-01-01T09:40:26Z",
+   "last_success_at": "2027-01-01T18:08:22Z",
    "ok": true,
    "source_used": "bbc+gnews"
   },
   "betis": {
    "error": null,
-   "last_success_at": "2027-01-01T09:40:26Z",
+   "last_success_at": "2027-01-01T18:08:22Z",
    "ok": true,
    "source_used": "gnews"
   },
   "bitcoin": {
    "error": null,
-   "last_success_at": "2027-01-01T09:40:26Z",
+   "last_success_at": "2027-01-01T18:08:22Z",
    "ok": true,
    "source_used": "coingecko"
   },
   "oil": {
    "error": null,
-   "last_success_at": "2027-01-01T09:40:26Z",
+   "last_success_at": "2027-01-01T18:08:22Z",
    "ok": true,
    "source_used": "yahoo"
   },
   "ufo": {
    "error": null,
    "geocode": {
-    "mapped": 68,
+    "mapped": 69,
     "nominatim_calls": 0,
     "other": 36,
     "precision": {
      "city": 51,
-     "country": 8,
+     "country": 9,
      "region": 9
     },
     "unmapped": 11
    },
-   "last_success_at": "2027-01-01T09:40:26Z",
+   "last_success_at": "2027-01-01T18:08:22Z",
    "ok": true,
    "source_used": "ufosightingsdaily"
   },
   "weather": {
    "error": null,
-   "last_success_at": "2027-01-01T09:40:26Z",
+   "last_success_at": "2027-01-01T18:08:22Z",
    "ok": true,
    "source_used": "open-meteo"
   }

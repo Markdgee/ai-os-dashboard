@@ -1,6 +1,27 @@
 {
- "generated_at": "2026-12-31T20:12:07Z",
+ "generated_at": "2027-01-01T18:08:22Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2027-01-01T16:56:47Z",
+   "source": "The Verge",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "lang": "en",
+   "published": "2027-01-01T13:00:00Z",
+   "source": "The Verge",
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+  },
+  {
+   "lang": "en",
+   "published": "2027-01-01T12:00:59Z",
+   "source": "Ars Technica",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+  },
   {
    "lang": "en",
    "published": "2026-12-31T19:27:58Z",
@@ -115,20 +136,6 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-29T13:00:00Z",
-   "source": "The Verge",
-   "title": "A guide to Congress’ big plans for Big Tech",
-   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-29T11:11:29Z",
-   "source": "The Verge",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-28T22:30:28Z",
    "source": "TechCrunch",
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -203,13 +210,6 @@
    "source": "TechCrunch",
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-24T16:01:28Z",
-   "source": "TechCrunch",
-   "title": "Why tech made us feel insane this year",
-   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
   }
  ],
  "schema": 1
