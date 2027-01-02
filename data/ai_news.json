@@ -1,6 +1,20 @@
 {
- "generated_at": "2027-01-01T18:08:22Z",
+ "generated_at": "2027-01-02T00:07:08Z",
  "items": [
+  {
+   "lang": "en",
+   "published": "2027-01-01T21:08:31Z",
+   "source": "The Verge",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+  },
+  {
+   "lang": "en",
+   "published": "2027-01-01T18:00:00Z",
+   "source": "TechCrunch",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+  },
   {
    "lang": "en",
    "published": "2027-01-01T16:56:47Z",
@@ -129,13 +143,6 @@
   },
   {
    "lang": "en",
-   "published": "2026-12-29T13:00:00Z",
-   "source": "The Verge",
-   "title": "Claude’s office suite is a logical step toward workplace slopification",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
-  },
-  {
-   "lang": "en",
    "published": "2026-12-28T22:30:28Z",
    "source": "TechCrunch",
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -203,13 +210,6 @@
    "source": "TechCrunch",
    "title": "2026 was the year AI pace-quitting became a thing",
    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
-  },
-  {
-   "lang": "en",
-   "published": "2026-12-24T22:32:42Z",
-   "source": "TechCrunch",
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
   }
  ],
  "schema": 1
